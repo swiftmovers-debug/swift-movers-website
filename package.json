@@ -9,11 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "lucide-react": "^1.87.0",
+    "mongoose": "^9.13.2",
     "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/turbopack": "4.3.3",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
