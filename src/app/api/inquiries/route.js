@@ -1,7 +1,10 @@
 ﻿import crypto from "node:crypto";
 import { NextResponse } from "next/server";
+import nodemailer from "nodemailer";
 import { connectToDatabase } from "@/lib/mongodb";
 import Inquiry from "@/models/Inquiry";
+
+const DEFAULT_WHATSAPP_TO = "254113769913";
 
 const ALLOWED_SERVICES = new Set([
   "relocation",
@@ -79,55 +82,154 @@ function generateReferenceCode() {
   return `SWF-${randomNum}`;
 }
 
+function formatWhatsAppPhone(raw) {
+  const digits = String(raw || DEFAULT_WHATSAPP_TO).replace(/\D/g, "");
+  if (!digits) return DEFAULT_WHATSAPP_TO;
+  if (digits.startsWith("0") && digits.length === 10) {
+    return `254${digits.slice(1)}`;
+  }
+  return digits;
+}
+
+function buildInquirySummaryLines(inquiryDoc) {
+  const formattedDate = inquiryDoc.preferredDate
+    ? new Date(inquiryDoc.preferredDate).toISOString().slice(0, 10)
+    : "Not specified";
+
+  return [
+    `New Swift Relocation Movers Inquiry: ${inquiryDoc.referenceCode}`,
+    `Name: ${inquiryDoc.fullName}`,
+    `Phone / WhatsApp: ${inquiryDoc.phone}`,
+    `Email: ${inquiryDoc.email || "Not provided"}`,
+    `Service: ${inquiryDoc.serviceType} (${inquiryDoc.moveCategory})`,
+    `House / Property Type: ${inquiryDoc.propertySize || "Not specified"}`,
+    `Pickup: ${inquiryDoc.pickupLocation}${inquiryDoc.pickupFloor ? ` (${inquiryDoc.pickupFloor})` : ""}`,
+    `Drop-off: ${inquiryDoc.dropoffLocation || "Not specified"}${inquiryDoc.dropoffFloor ? ` (${inquiryDoc.dropoffFloor})` : ""}`,
+    `Preferred Date: ${formattedDate}`,
+    inquiryDoc.bedCount ? `Number of Beds: ${inquiryDoc.bedCount}` : null,
+    inquiryDoc.tvSize ? `TV Size: ${inquiryDoc.tvSize}` : null,
+    inquiryDoc.selectedItems?.length ? `Key Items: ${inquiryDoc.selectedItems.join(", ")}` : null,
+    `Notes: ${inquiryDoc.notes || "None"}`
+  ].filter(Boolean);
+}
+
 async function sendOptionalEmailAlert(inquiryDoc) {
-  const smtpHost = process.env.SMTP_HOST;
+  const smtpHost = process.env.SMTP_HOST?.trim();
   const smtpPort = Number(process.env.SMTP_PORT || 587);
-  const smtpUser = process.env.SMTP_USER;
-  const smtpPass = process.env.SMTP_PASS;
-  const alertTo = process.env.ALERT_EMAIL_TO;
+  const smtpUser = process.env.SMTP_USER?.trim();
+  const smtpPass = process.env.SMTP_PASS?.trim();
+  const alertTo = process.env.ALERT_EMAIL_TO?.trim();
 
   if (!smtpHost || !smtpUser || !smtpPass || !alertTo) {
     return;
   }
 
-  try {
-    const loadMailer = new Function("m", "return import(m);"); const nodemailer = await loadMailer("nodemailer");
-    const transporter = nodemailer.createTransport({
-      host: smtpHost,
-      port: smtpPort,
-      secure: smtpPort === 465,
-      auth: { user: smtpUser, pass: smtpPass }
+  const loadMailer = new Function("m", "return import(m);");
+  const nodemailer = await loadMailer("nodemailer");
+  const transporter = nodemailer.createTransport({
+    host: smtpHost,
+    port: smtpPort,
+    secure: smtpPort === 465,
+    auth: { user: smtpUser, pass: smtpPass }
+  });
+
+  const lines = buildInquirySummaryLines(inquiryDoc);
+
+  await transporter.sendMail({
+    from: `"Swift Movers Inquiries" <${smtpUser}>`,
+    to: alertTo,
+    subject: `[${inquiryDoc.referenceCode}] New Inquiry — ${inquiryDoc.fullName} (${inquiryDoc.pickupLocation})`,
+    text: lines.join("\n")
+  });
+}
+
+async function sendOptionalWhatsAppAlert(inquiryDoc) {
+  const recipient = formatWhatsAppPhone(process.env.WHATSAPP_ALERT_TO || DEFAULT_WHATSAPP_TO);
+  const summaryText = buildInquirySummaryLines(inquiryDoc).join("\n");
+
+  const metaToken = process.env.WHATSAPP_TOKEN;
+  const phoneNumberId = process.env.WHATSAPP_PHONE_NUMBER_ID;
+  const webhookUrl = process.env.WHATSAPP_WEBHOOK_URL;
+
+  if (metaToken && phoneNumberId) {
+    const res = await fetch(`https://graph.facebook.com/v21.0/${phoneNumberId}/messages`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${metaToken}`,
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        messaging_product: "whatsapp",
+        recipient_type: "individual",
+        to: recipient,
+        type: "text",
+        text: {
+          preview_url: false,
+          body: summaryText
+        }
+      })
     });
 
-    const lines = [
-      `New Swift Relocation Movers Inquiry: ${inquiryDoc.referenceCode}`,
-      `Name: ${inquiryDoc.fullName}`,
-      `Phone / WhatsApp: ${inquiryDoc.phone}`,
-      `Email: ${inquiryDoc.email || "Not provided"}`,
-      `Service: ${inquiryDoc.serviceType} (${inquiryDoc.moveCategory})`,
-      `House / Property Type: ${inquiryDoc.propertySize || "Not specified"}`,
-      `Pickup: ${inquiryDoc.pickupLocation}${inquiryDoc.pickupFloor ? ` (${inquiryDoc.pickupFloor})` : ""}`,
-      `Drop-off: ${inquiryDoc.dropoffLocation || "Not specified"}${inquiryDoc.dropoffFloor ? ` (${inquiryDoc.dropoffFloor})` : ""}`,
-      `Preferred Date: ${
-        inquiryDoc.preferredDate
-          ? new Date(inquiryDoc.preferredDate).toISOString().slice(0, 10)
-          : "Not specified"
-      }`,
-      inquiryDoc.bedCount ? `Number of Beds: ${inquiryDoc.bedCount}` : null,
-      inquiryDoc.tvSize ? `TV Size: ${inquiryDoc.tvSize}` : null,
-      inquiryDoc.selectedItems?.length ? `Key Items: ${inquiryDoc.selectedItems.join(", ")}` : null,
-      `Notes: ${inquiryDoc.notes || "None"}`
-    ].filter(Boolean);
-
-    await transporter.sendMail({
-      from: `"Swift Movers Inquiries" <${smtpUser}>`,
-      to: alertTo,
-      subject: `[${inquiryDoc.referenceCode}] New Inquiry — ${inquiryDoc.fullName} (${inquiryDoc.pickupLocation})`,
-      text: lines.join("\n")
-    });
-  } catch (err) {
-    console.error("Optional email alert failed (inquiry still saved):", err.message);
+    if (!res.ok) {
+      const errBody = await res.text().catch(() => "");
+      throw new Error(`WhatsApp Cloud API ${res.status}: ${errBody.slice(0, 300)}`);
+    }
+    return;
   }
+
+  if (webhookUrl) {
+    const headers = { "Content-Type": "application/json" };
+    if (process.env.WHATSAPP_WEBHOOK_TOKEN) {
+      headers.Authorization = `Bearer ${process.env.WHATSAPP_WEBHOOK_TOKEN}`;
+    }
+
+    const res = await fetch(webhookUrl, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({
+        to: recipient,
+        referenceCode: inquiryDoc.referenceCode,
+        message: summaryText,
+        inquiry: {
+          fullName: inquiryDoc.fullName,
+          phone: inquiryDoc.phone,
+          email: inquiryDoc.email,
+          serviceType: inquiryDoc.serviceType,
+          moveCategory: inquiryDoc.moveCategory,
+          propertySize: inquiryDoc.propertySize,
+          pickupLocation: inquiryDoc.pickupLocation,
+          pickupFloor: inquiryDoc.pickupFloor,
+          dropoffLocation: inquiryDoc.dropoffLocation,
+          dropoffFloor: inquiryDoc.dropoffFloor,
+          preferredDate: inquiryDoc.preferredDate,
+          selectedItems: inquiryDoc.selectedItems,
+          bedCount: inquiryDoc.bedCount,
+          tvSize: inquiryDoc.tvSize,
+          notes: inquiryDoc.notes,
+          sourcePage: inquiryDoc.sourcePage
+        }
+      })
+    });
+
+    if (!res.ok) {
+      const errBody = await res.text().catch(() => "");
+      throw new Error(`WhatsApp webhook ${res.status}: ${errBody.slice(0, 300)}`);
+    }
+  }
+}
+
+async function dispatchLeadNotifications(inquiryDoc) {
+  const results = await Promise.allSettled([
+    sendOptionalEmailAlert(inquiryDoc),
+    sendOptionalWhatsAppAlert(inquiryDoc)
+  ]);
+
+  results.forEach((result, idx) => {
+    if (result.status === "rejected") {
+      const channel = idx === 0 ? "email" : "WhatsApp";
+      console.error(`Optional ${channel} alert failed (inquiry still saved):`, result.reason?.message || result.reason);
+    }
+  });
 }
 
 export async function POST(request) {
@@ -266,7 +368,7 @@ export async function POST(request) {
       }
     }
 
-    await sendOptionalEmailAlert(created);
+    await dispatchLeadNotifications(created);
 
     return NextResponse.json(
       {
@@ -284,4 +386,3 @@ export async function POST(request) {
     );
   }
 }
-
