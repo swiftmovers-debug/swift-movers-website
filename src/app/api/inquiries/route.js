@@ -113,6 +113,251 @@ function buildInquirySummaryLines(inquiryDoc) {
   ].filter(Boolean);
 }
 
+const SERVICE_LABELS = {
+  relocation: "Relocation / House Moving",
+  cleaning: "Professional Cleaning",
+  fumigation: "Fumigation & Pest Control",
+  relocation_and_cleaning: "Relocation + Cleaning",
+  full_package: "Full Package (Moving + Cleaning + Fumigation)"
+};
+
+const CATEGORY_LABELS = {
+  local_naivasha: "Local (Naivasha)",
+  cross_country: "Cross-Country (Kenya)",
+  commercial_office: "Commercial / Office Move",
+  other: "Other"
+};
+
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function formatServiceLabel(serviceType) {
+  return SERVICE_LABELS[serviceType] || serviceType || "Relocation";
+}
+
+function formatCategoryLabel(moveCategory) {
+  return CATEGORY_LABELS[moveCategory] || moveCategory || "Local (Naivasha)";
+}
+
+function buildInquiryEmailHtml(inquiryDoc) {
+  const formattedDate = inquiryDoc.preferredDate
+    ? new Date(inquiryDoc.preferredDate).toLocaleDateString("en-KE", {
+        weekday: "short",
+        year: "numeric",
+        month: "short",
+        day: "numeric"
+      })
+    : "Flexible / Not specified";
+
+  const submittedAt = new Date(inquiryDoc.createdAt || Date.now()).toLocaleString("en-KE", {
+    timeZone: "Africa/Nairobi",
+    dateStyle: "medium",
+    timeStyle: "short"
+  });
+
+  const waDigits = formatWhatsAppPhone(inquiryDoc.phone);
+  const waGreeting = encodeURIComponent(
+    `Hello ${inquiryDoc.fullName}, thank you for contacting Swift Relocation Movers (Ref: ${inquiryDoc.referenceCode}). We have received your inquiry and would love to assist you.`
+  );
+  const waLink = `https://wa.me/${waDigits}?text=${waGreeting}`;
+  const telDigits = String(inquiryDoc.phone || "").replace(/[^\d+]/g, "");
+
+  const serviceDisplay = `${formatServiceLabel(inquiryDoc.serviceType)} — ${formatCategoryLabel(inquiryDoc.moveCategory)}`;
+  const pickupDisplay = `${inquiryDoc.pickupLocation}${inquiryDoc.pickupFloor ? ` (${inquiryDoc.pickupFloor})` : ""}`;
+  const dropoffDisplay = inquiryDoc.dropoffLocation
+    ? `${inquiryDoc.dropoffLocation}${inquiryDoc.dropoffFloor ? ` (${inquiryDoc.dropoffFloor})` : ""}`
+    : "Not specified";
+
+  const inventoryRows = [];
+  if (inquiryDoc.bedCount) {
+    inventoryRows.push(`
+      <tr>
+        <td style="padding:8px 0;color:#64748b;font-size:13px;width:38%;vertical-align:top;">Number of Beds</td>
+        <td style="padding:8px 0;color:#0f172a;font-size:14px;font-weight:600;">${escapeHtml(inquiryDoc.bedCount)}</td>
+      </tr>
+    `);
+  }
+  if (inquiryDoc.tvSize) {
+    inventoryRows.push(`
+      <tr>
+        <td style="padding:8px 0;color:#64748b;font-size:13px;width:38%;vertical-align:top;">TV Size</td>
+        <td style="padding:8px 0;color:#0f172a;font-size:14px;font-weight:600;">${escapeHtml(inquiryDoc.tvSize)}</td>
+      </tr>
+    `);
+  }
+  if (inquiryDoc.selectedItems?.length) {
+    const badges = inquiryDoc.selectedItems
+      .map(
+        (item) =>
+          `<span style="display:inline-block;background:#f1f5f9;border:1px solid #cbd5e1;color:#1e293b;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;margin:2px 4px 2px 0;">${escapeHtml(item)}</span>`
+      )
+      .join("");
+    inventoryRows.push(`
+      <tr>
+        <td style="padding:8px 0;color:#64748b;font-size:13px;width:38%;vertical-align:top;">Key Items</td>
+        <td style="padding:8px 0;">${badges}</td>
+      </tr>
+    `);
+  }
+
+  const inventorySection = inventoryRows.length
+    ? `
+      <div style="margin-top:20px;padding-top:16px;border-top:1px solid #e2e8f0;">
+        <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#0f766e;margin-bottom:8px;">
+          Inventory &amp; Appliances
+        </div>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;">
+          ${inventoryRows.join("")}
+        </table>
+      </div>
+    `
+    : "";
+
+  const notesText = inquiryDoc.notes ? escapeHtml(inquiryDoc.notes).replace(/\r?\n/g, "<br />") : "None provided";
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Lead ${escapeHtml(inquiryDoc.referenceCode)}</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#0f172a;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f1f5f9;padding:20px 12px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background-color:#ffffff;border-radius:14px;overflow:hidden;border:1px solid #e2e8f0;">
+          <!-- Header -->
+          <tr>
+            <td style="background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);padding:22px 24px;color:#ffffff;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td>
+                    <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#93c5fd;font-weight:700;">
+                      Swift Relocation Movers
+                    </div>
+                    <div style="font-size:20px;font-weight:700;margin-top:4px;color:#ffffff;">
+                      New Quote Inquiry
+                    </div>
+                  </td>
+                  <td align="right" style="vertical-align:middle;">
+                    <span style="display:inline-block;background-color:#f59e0b;color:#0f172a;font-weight:800;font-size:13px;padding:6px 12px;border-radius:8px;letter-spacing:0.04em;">
+                      ${escapeHtml(inquiryDoc.referenceCode)}
+                    </span>
+                  </td>
+                </tr>
+              </table>
+              <div style="margin-top:10px;font-size:12px;color:#cbd5e1;">
+                Received ${escapeHtml(submittedAt)} EAT &bull; Source: ${escapeHtml(inquiryDoc.sourcePage || "/")}
+              </div>
+            </td>
+          </tr>
+
+          <!-- Quick Action Bar -->
+          <tr>
+            <td style="background-color:#f8fafc;padding:16px 24px;border-bottom:1px solid #e2e8f0;">
+              <table role="presentation" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="padding-right:10px;">
+                    <a href="${escapeHtml(waLink)}" style="display:inline-block;background-color:#16a34a;color:#ffffff;text-decoration:none;font-size:13px;font-weight:700;padding:10px 16px;border-radius:8px;">
+                      WhatsApp Client
+                    </a>
+                  </td>
+                  <td>
+                    <a href="tel:${escapeHtml(telDigits)}" style="display:inline-block;background-color:#0f172a;color:#ffffff;text-decoration:none;font-size:13px;font-weight:700;padding:10px 16px;border-radius:8px;">
+                      Call ${escapeHtml(inquiryDoc.phone)}
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Main Body -->
+          <tr>
+            <td style="padding:22px 24px;">
+              <!-- Client Details -->
+              <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#1d4ed8;margin-bottom:8px;">
+                Client Contact
+              </div>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;">
+                <tr>
+                  <td style="padding:7px 0;color:#64748b;font-size:13px;width:38%;">Full Name</td>
+                  <td style="padding:7px 0;color:#0f172a;font-size:15px;font-weight:700;">${escapeHtml(inquiryDoc.fullName)}</td>
+                </tr>
+                <tr>
+                  <td style="padding:7px 0;color:#64748b;font-size:13px;">Phone / WhatsApp</td>
+                  <td style="padding:7px 0;color:#0f172a;font-size:14px;font-weight:600;">${escapeHtml(inquiryDoc.phone)}</td>
+                </tr>
+                <tr>
+                  <td style="padding:7px 0;color:#64748b;font-size:13px;">Email Address</td>
+                  <td style="padding:7px 0;color:#0f172a;font-size:14px;">${escapeHtml(inquiryDoc.email || "Not provided")}</td>
+                </tr>
+              </table>
+
+              <!-- Move & Route -->
+              <div style="margin-top:20px;padding-top:16px;border-top:1px solid #e2e8f0;">
+                <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#1d4ed8;margin-bottom:8px;">
+                  Service &amp; Route Details
+                </div>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;">
+                  <tr>
+                    <td style="padding:7px 0;color:#64748b;font-size:13px;width:38%;vertical-align:top;">Service Requested</td>
+                    <td style="padding:7px 0;color:#0f172a;font-size:14px;font-weight:600;">${escapeHtml(serviceDisplay)}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:7px 0;color:#64748b;font-size:13px;">Property Size</td>
+                    <td style="padding:7px 0;color:#0f172a;font-size:14px;font-weight:600;">${escapeHtml(inquiryDoc.propertySize || "Not specified")}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:7px 0;color:#64748b;font-size:13px;vertical-align:top;">Pickup Location</td>
+                    <td style="padding:7px 0;color:#0f172a;font-size:14px;font-weight:600;">${escapeHtml(pickupDisplay)}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:7px 0;color:#64748b;font-size:13px;vertical-align:top;">Drop-off Location</td>
+                    <td style="padding:7px 0;color:#0f172a;font-size:14px;font-weight:600;">${escapeHtml(dropoffDisplay)}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:7px 0;color:#64748b;font-size:13px;">Preferred Date</td>
+                    <td style="padding:7px 0;color:#0f172a;font-size:14px;font-weight:600;">${escapeHtml(formattedDate)}</td>
+                  </tr>
+                </table>
+              </div>
+
+              ${inventorySection}
+
+              <!-- Notes -->
+              <div style="margin-top:20px;padding-top:16px;border-top:1px solid #e2e8f0;">
+                <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#1d4ed8;margin-bottom:8px;">
+                  Additional Notes
+                </div>
+                <div style="background-color:#f8fafc;border-left:4px solid #1e3a8a;padding:12px 14px;border-radius:6px;font-size:14px;line-height:1.5;color:#1e293b;">
+                  ${notesText}
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#f8fafc;padding:14px 24px;border-top:1px solid #e2e8f0;font-size:12px;color:#64748b;text-align:center;">
+              Swift Relocation Movers &bull; Naivasha, Kenya &bull; Saved in MongoDB Atlas (${escapeHtml(inquiryDoc.referenceCode)})
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>`;
+}
+
 async function sendOptionalEmailAlert(inquiryDoc) {
   const smtpHost = process.env.SMTP_HOST?.trim();
   const smtpPort = Number(process.env.SMTP_PORT || 587);
@@ -139,7 +384,9 @@ async function sendOptionalEmailAlert(inquiryDoc) {
     from: `"Swift Movers Inquiries" <${smtpUser}>`,
     to: alertTo,
     subject: `[${inquiryDoc.referenceCode}] New Inquiry — ${inquiryDoc.fullName} (${inquiryDoc.pickupLocation})`,
-    text: lines.join("\n")
+    text: lines.join("\n"),
+    ...(inquiryDoc.email ? { replyTo: inquiryDoc.email } : {}),
+    html: buildInquiryEmailHtml(inquiryDoc)
   });
 }
 
@@ -386,3 +633,4 @@ export async function POST(request) {
     );
   }
 }
+
