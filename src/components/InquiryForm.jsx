@@ -302,21 +302,21 @@ export default function InquiryForm({
       >
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div className="flex items-start gap-3">
-            <div className="rounded-xl bg-[#F7941D]/20 p-2.5 text-[#F7941D] shrink-0">
+            <div className="rounded-xl bg-[#F7941D]/20 p-2.5 text-[#b45309] shrink-0">
               <CheckCircle2 className="h-6 w-6" />
             </div>
             <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
                 Relocation Inquiry Confirmed
               </p>
               <div className="flex flex-wrap items-center gap-2 mt-0.5">
                 <h3 className="text-base sm:text-lg font-extrabold text-[#1E4976]">
-                  Ref: <span className="font-mono text-[#F7941D]">{submittedRef}</span> — {submittedSummary?.fullName}
+                  Ref: <span className="font-mono text-[#b45309]">{submittedRef}</span> — {submittedSummary?.fullName}
                 </h3>
                 <button
                   type="button"
                   onClick={copyReferenceCode}
-                  className="inline-flex items-center rounded-md border border-slate-300 bg-slate-50 px-2 py-0.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
+                  className="inline-flex items-center rounded-md border border-slate-300 bg-slate-50 min-h-[44px] px-3 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-100 transition-colors cursor-pointer"
                 >
                   {copiedRef ? "Copied!" : "Copy Ref"}
                 </button>
@@ -384,7 +384,7 @@ export default function InquiryForm({
                 setError("");
                 setHeroStep(1);
               }}
-              className={`cursor-pointer ${heroStep === 1 ? "font-extrabold text-[#F7941D]" : "text-slate-600 hover:text-[#1E4976]"}`}
+              className={`cursor-pointer ${heroStep === 1 ? "font-extrabold text-[#b45309]" : "text-slate-600 hover:text-[#1E4976]"}`}
             >
               1. Basics
             </button>
@@ -392,7 +392,7 @@ export default function InquiryForm({
             <button
               type="button"
               onClick={handleHeroNext}
-              className={`cursor-pointer ${heroStep === 2 ? "font-extrabold text-[#F7941D]" : "text-slate-600 hover:text-[#1E4976]"}`}
+              className={`cursor-pointer ${heroStep === 2 ? "font-extrabold text-[#b45309]" : "text-slate-600 hover:text-[#1E4976]"}`}
             >
               2. Route &amp; Floors
             </button>
@@ -421,11 +421,11 @@ export default function InquiryForm({
         {heroStep === 1 ? (
           <div className="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-end">
             <div className="sm:col-span-3">
-              <label htmlFor="{${id}-field-1}" className="block text-[10px] font-bold uppercase tracking-wider text-slate-800 mb-1">
+              <label htmlFor={`${id}-field-1`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-800 mb-1">
                 Full Name *
               </label>
               <input
-                id="{${id}-field-1}"
+                id={`${id}-field-1`}
                 name="fullName"
                 type="text"
                 required
@@ -437,11 +437,11 @@ export default function InquiryForm({
             </div>
 
             <div className="sm:col-span-3">
-              <label htmlFor="{${id}-field-2}" className="block text-[10px] font-bold uppercase tracking-wider text-slate-800 mb-1">
+              <label htmlFor={`${id}-field-2`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-800 mb-1">
                 Phone / WhatsApp *
               </label>
               <input
-                id="{${id}-field-2}"
+                id={`${id}-field-2`}
                 name="phone"
                 type="tel"
                 required
@@ -453,7 +453,7 @@ export default function InquiryForm({
             </div>
 
             <div className="sm:col-span-3">
-              <label htmlFor={`${id}-property-size-compact`} className="block text-[10px] font-bold uppercase tracking-wider text-slate-800 mb-1">
+              <label htmlFor={`${id}-property-size-compact`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-800 mb-1">
                 House / Space Type
               </label>
               <select
@@ -486,11 +486,11 @@ export default function InquiryForm({
           <div className="space-y-2.5">
             <div className="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
               <div className="sm:col-span-4">
-                <label htmlFor="{${id}-field-3}" className="block text-[10px] font-bold uppercase tracking-wider text-slate-800 mb-1">
+                <label htmlFor={`${id}-field-3`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-800 mb-1">
                   Moving From (Pickup) *
                 </label>
                 <input
-                  id="{${id}-field-3}"
+                  id={`${id}-field-3`}
                   name="pickupLocation"
                   type="text"
                   required
@@ -502,11 +502,11 @@ export default function InquiryForm({
               </div>
 
               <div className="sm:col-span-2">
-                <label htmlFor="{${id}-field-4}" className="block text-[10px] font-bold uppercase tracking-wider text-slate-800 mb-1">
+                <label htmlFor={`${id}-field-4`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-800 mb-1">
                   From Floor
                 </label>
                 <select
-                  id="{${id}-field-4}"
+                  id={`${id}-field-4`}
                   name="pickupFloor"
                   value={form.pickupFloor}
                   onChange={handleChange}
@@ -521,11 +521,11 @@ export default function InquiryForm({
               </div>
 
               <div className="sm:col-span-4">
-                <label htmlFor="{${id}-field-5}" className="block text-[10px] font-bold uppercase tracking-wider text-slate-800 mb-1">
+                <label htmlFor={`${id}-field-5`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-800 mb-1">
                   Moving To (Destination)
                 </label>
                 <input
-                  id="{${id}-field-5}"
+                  id={`${id}-field-5`}
                   name="dropoffLocation"
                   type="text"
                   placeholder="e.g. Lake View or Nairobi"
@@ -536,11 +536,11 @@ export default function InquiryForm({
               </div>
 
               <div className="sm:col-span-2">
-                <label htmlFor="{${id}-field-6}" className="block text-[10px] font-bold uppercase tracking-wider text-slate-800 mb-1">
+                <label htmlFor={`${id}-field-6`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-800 mb-1">
                   To Floor
                 </label>
                 <select
-                  id="{${id}-field-6}"
+                  id={`${id}-field-6`}
                   name="dropoffFloor"
                   value={form.dropoffFloor}
                   onChange={handleChange}
@@ -568,7 +568,7 @@ export default function InquiryForm({
               <p className="text-[11px] text-slate-700">
                 Want item checklist?{" "}
                 <a href="#detailed-quote" className="inline-flex items-center gap-0.5 font-extrabold text-[#1E4976] underline">
-                  <Sparkles className="h-3 w-3 text-[#F7941D]" />
+                  <Sparkles className="h-3 w-3 text-[#b45309]" />
                   Guided quote below
                 </a>
               </p>
@@ -616,7 +616,7 @@ export default function InquiryForm({
               Get a Tailored Moving Quote Without the Clutter
             </h3>
           </div>
-          <span className="text-xs font-bold text-slate-500">
+          <span className="text-xs font-bold text-slate-600">
             Step {detailStep} of 3
           </span>
         </div>
@@ -689,11 +689,11 @@ export default function InquiryForm({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label htmlFor="{${id}-field-7}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-7`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Your Full Name *
               </label>
               <input
-                id="{${id}-field-7}"
+                id={`${id}-field-7`}
                 name="fullName"
                 type="text"
                 required
@@ -705,11 +705,11 @@ export default function InquiryForm({
             </div>
 
             <div>
-              <label htmlFor="{${id}-field-8}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-8`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Phone or WhatsApp Number *
               </label>
               <input
-                id="{${id}-field-8}"
+                id={`${id}-field-8`}
                 name="phone"
                 type="tel"
                 required
@@ -742,11 +742,11 @@ export default function InquiryForm({
             </div>
 
             <div>
-              <label htmlFor="{${id}-field-9}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-9`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 What Kind of Move Is This?
               </label>
               <select
-                id="{${id}-field-9}"
+                id={`${id}-field-9`}
                 name="moveFocus"
                 value={form.moveFocus}
                 onChange={handleChange}
@@ -762,7 +762,7 @@ export default function InquiryForm({
           </div>
 
           <div className="pt-2 flex items-center justify-between gap-4 border-t border-slate-100">
-            <span className="text-xs text-slate-500">
+            <span className="text-xs text-slate-600">
               Takes less than a minute — next up is your route and floor levels.
             </span>
             <button
@@ -782,11 +782,11 @@ export default function InquiryForm({
         <div className="space-y-5">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label htmlFor="{${id}-field-10}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-10`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Route Scope
               </label>
               <select
-                id="{${id}-field-10}"
+                id={`${id}-field-10`}
                 name="moveCategory"
                 value={form.moveCategory}
                 onChange={handleChange}
@@ -800,11 +800,11 @@ export default function InquiryForm({
             </div>
 
             <div>
-              <label htmlFor="{${id}-field-11}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-11`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Preferred Moving Date (Optional)
               </label>
               <input
-                id="{${id}-field-11}"
+                id={`${id}-field-11`}
                 name="preferredDate"
                 type="date"
                 value={form.preferredDate}
@@ -816,11 +816,11 @@ export default function InquiryForm({
 
           <div className="grid grid-cols-1 sm:grid-cols-12 gap-4">
             <div className="sm:col-span-7">
-              <label htmlFor="{${id}-field-12}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-12`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Moving From (Pickup Location) *
               </label>
               <input
-                id="{${id}-field-12}"
+                id={`${id}-field-12`}
                 name="pickupLocation"
                 type="text"
                 required
@@ -832,11 +832,11 @@ export default function InquiryForm({
             </div>
 
             <div className="sm:col-span-5">
-              <label htmlFor="{${id}-field-13}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-13`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Pickup Floor Level
               </label>
               <select
-                id="{${id}-field-13}"
+                id={`${id}-field-13`}
                 name="pickupFloor"
                 value={form.pickupFloor}
                 onChange={handleChange}
@@ -853,11 +853,11 @@ export default function InquiryForm({
 
           <div className="grid grid-cols-1 sm:grid-cols-12 gap-4">
             <div className="sm:col-span-7">
-              <label htmlFor="{${id}-field-14}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-14`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Moving To (Destination)
               </label>
               <input
-                id="{${id}-field-14}"
+                id={`${id}-field-14`}
                 name="dropoffLocation"
                 type="text"
                 placeholder="e.g. Lake View, Naivasha or Nairobi"
@@ -868,11 +868,11 @@ export default function InquiryForm({
             </div>
 
             <div className="sm:col-span-5">
-              <label htmlFor="{${id}-field-15}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-15`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Destination Floor Level
               </label>
               <select
-                id="{${id}-field-15}"
+                id={`${id}-field-15`}
                 name="dropoffFloor"
                 value={form.dropoffFloor}
                 onChange={handleChange}
@@ -895,7 +895,7 @@ export default function InquiryForm({
               className="w-full flex items-center justify-between gap-3 px-4 py-3 text-left hover:bg-slate-100 transition-colors cursor-pointer"
             >
               <div className="flex items-center gap-2.5">
-                <ClipboardList className="h-4 w-4 text-[#F7941D] shrink-0" />
+                <ClipboardList className="h-4 w-4 text-[#b45309] shrink-0" />
                 <div>
                   <span className="text-sm font-bold text-[#1E4976]">
                     Optional: Add Key Furniture, Beds, TV Size or Appliances
@@ -908,9 +908,9 @@ export default function InquiryForm({
                 </div>
               </div>
               {showChecklist ? (
-                <ChevronUp className="h-4 w-4 text-slate-500 shrink-0" />
+                <ChevronUp className="h-4 w-4 text-slate-600 shrink-0" />
               ) : (
-                <ChevronDown className="h-4 w-4 text-slate-500 shrink-0" />
+                <ChevronDown className="h-4 w-4 text-slate-600 shrink-0" />
               )}
             </button>
 
@@ -919,11 +919,11 @@ export default function InquiryForm({
                 {/* Beds & TV Size */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
-                    <label htmlFor="{${id}-field-16}" className="block text-[11px] font-bold uppercase tracking-wider text-slate-700 mb-1">
+                    <label htmlFor={`${id}-field-16`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-700 mb-1">
                       Number of Beds
                     </label>
                     <select
-                      id="{${id}-field-16}"
+                      id={`${id}-field-16`}
                       name="bedCount"
                       value={form.bedCount}
                       onChange={handleChange}
@@ -938,11 +938,11 @@ export default function InquiryForm({
                   </div>
 
                   <div>
-                    <label htmlFor="{${id}-field-17}" className="block text-[11px] font-bold uppercase tracking-wider text-slate-700 mb-1">
+                    <label htmlFor={`${id}-field-17`} className="block text-[11px] font-bold uppercase tracking-wider text-slate-700 mb-1">
                       TV Size (If Moving a TV)
                     </label>
                     <select
-                      id="{${id}-field-17}"
+                      id={`${id}-field-17`}
                       name="tvSize"
                       value={form.tvSize}
                       onChange={handleChange}
@@ -964,7 +964,7 @@ export default function InquiryForm({
                       key={tab.id}
                       type="button"
                       onClick={() => setActiveTab(tab.id)}
-                      className={`rounded-lg px-3 py-1.5 text-xs font-bold transition-colors cursor-pointer ${
+                      className={`min-h-[44px] rounded-lg px-3.5 py-2 text-xs font-bold transition-colors cursor-pointer ${
                         activeTab === tab.id
                           ? "bg-[#1E4976] text-white"
                           : "bg-slate-100 text-slate-700 hover:bg-slate-200"
@@ -1056,11 +1056,11 @@ export default function InquiryForm({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label htmlFor="{${id}-field-18}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-18`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Email for Quote Copy (Optional)
               </label>
               <input
-                id="{${id}-field-18}"
+                id={`${id}-field-18`}
                 name="email"
                 type="email"
                 placeholder="you@example.com"
@@ -1071,11 +1071,11 @@ export default function InquiryForm({
             </div>
 
             <div>
-              <label htmlFor="{${id}-field-19}" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              <label htmlFor={`${id}-field-19`} className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                 Special Instructions or Extra Items
               </label>
               <input
-                id="{${id}-field-19}"
+                id={`${id}-field-19`}
                 name="notes"
                 type="text"
                 placeholder="e.g. Fragile glass, gate code, weekend move..."
@@ -1100,7 +1100,7 @@ export default function InquiryForm({
             </button>
 
             <div className="flex flex-col sm:flex-row sm:items-center gap-3">
-              <span className="inline-flex items-center gap-1 text-xs text-slate-500">
+              <span className="inline-flex items-center gap-1 text-xs text-slate-600">
                 <ShieldCheck className="h-4 w-4 text-[#1E4976] shrink-0" />
                 <span>No obligation quote</span>
               </span>

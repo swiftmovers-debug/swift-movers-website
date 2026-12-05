@@ -113,7 +113,7 @@ export default function HomePage() {
                 href={WHATSAPP_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#122d49]/80 backdrop-blur-xs px-3 py-1.5 text-[#FDB913] hover:bg-[#122d49]"
+                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-[#122d49]/80 backdrop-blur-xs px-3.5 py-2 text-[#FDB913] hover:bg-[#122d49]"
               >
                 <MessageCircle className="h-3.5 w-3.5" />
                 WhatsApp {PHONE_DISPLAY}
@@ -136,7 +136,7 @@ export default function HomePage() {
 
         <section id="services" className="py-14 sm:py-18 mx-auto max-w-6xl px-4 sm:px-6">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
               Relocation Services
             </p>
             <h2 className="mt-1 text-2xl sm:text-3xl font-extrabold text-[#1E4976]">
@@ -176,7 +176,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
               <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
                   Our Team in Action
                 </p>
                 <h2 className="mt-1 text-2xl sm:text-3xl font-extrabold text-[#1E4976]">
@@ -185,7 +185,7 @@ export default function HomePage() {
               </div>
               <a
                 href="#detailed-quote"
-                className="text-sm font-bold text-[#1E4976] hover:text-[#F7941D] transition-colors"
+                className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] hover:text-[#b45309] transition-colors"
               >
                 Open itemized moving checklist →
               </a>
@@ -212,7 +212,7 @@ export default function HomePage() {
         <section id="how-it-works" className="border-y border-slate-200 bg-white py-14">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-6 space-y-5">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
                 Simple Process
               </p>
               <h2 className="text-2xl font-extrabold text-[#1E4976]">How Moving With Us Works</h2>
@@ -254,7 +254,7 @@ export default function HomePage() {
             </div>
 
             <div id="coverage" className="lg:col-span-6 rounded-2xl border border-[#1E4976]/15 bg-slate-50 p-6">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
                 Service Areas
               </p>
               <h3 className="mt-1 text-xl font-extrabold text-[#1E4976]">
@@ -277,7 +277,7 @@ export default function HomePage() {
                 </span>
                 <a
                   href={PHONE_TEL}
-                  className="inline-flex items-center gap-1.5 text-sm font-extrabold text-[#1E4976] hover:text-[#F7941D]"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-extrabold text-[#1E4976] hover:text-[#b45309]"
                 >
                   <PhoneCall className="h-4 w-4 text-[#F7941D]" />
                   Call / WhatsApp {PHONE_DISPLAY}
