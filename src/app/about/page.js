@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import { ShieldCheck, Truck, Sparkles, MapPin, PhoneCall, ArrowRight } from "lucide-react";
+import { ShieldCheck, Truck, Users, MapPin, PhoneCall, ArrowRight } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import InquiryForm from "@/components/InquiryForm";
 
@@ -9,7 +9,7 @@ const PHONE_TEL = "tel:+254113769913";
 export const metadata = {
   title: "About Us | Swift Relocation Movers in Naivasha & Kenya",
   description:
-    "Learn about Swift Relocation Movers in Naivasha, Nakuru County—our vetted crew, protective packing, moving, cleaning, and fumigation services, and popular inter-town routes."
+    "Learn about Swift Relocation Movers in Naivasha, Nakuru County—our uniformed crew standards, protective wrapping, home and office relocation, and direct contact on 0113 769 913."
 };
 
 const POPULAR_ROUTES = [
@@ -35,7 +35,7 @@ export default function AboutPage() {
               About Swift Relocation Movers
             </h1>
             <p className="mt-3 text-sm sm:text-base text-slate-200 max-w-3xl leading-relaxed">
-              Operating from Naivasha in Nakuru County, Swift Relocation Movers helps families, apartments, and businesses relocate cleanly and on schedule—both within Naivasha estates and along high-demand routes to Nairobi, Nakuru, Ruiru, Kiambu, and beyond.
+              Rooted in Naivasha, Nakuru County, Swift Relocation Movers delivers organized home, apartment, and office relocation—both across Naivasha estates and along high-demand routes to Nairobi, Nakuru, Ruiru, Kiambu, and across Kenya.
             </p>
           </div>
         </section>
@@ -45,9 +45,19 @@ export default function AboutPage() {
             <div className="inline-flex rounded-xl bg-[#1E4976]/10 p-2.5 text-[#1E4976]">
               <ShieldCheck className="h-5 w-5" />
             </div>
-            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Careful Wrapping &amp; Handling</h2>
+            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Protective Wrapping &amp; Packing</h2>
             <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-              We protect TVs, glass dining pieces, sofas, mattresses, and kitchen appliances before loading so items arrive intact.
+              We wrap TVs, glass tables, sofas, mattresses, and kitchen appliances carefully before loading so items stay protected in transit.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs">
+            <div className="inline-flex rounded-xl bg-[#1E4976]/10 p-2.5 text-[#1E4976]">
+              <Users className="h-5 w-5" />
+            </div>
+            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Uniformed Crew Standards</h2>
+            <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+              Our uniformed crew follows structured loading, stair and lift handling, and room-by-room placement from pickup through drop-off.
             </p>
           </div>
 
@@ -55,19 +65,9 @@ export default function AboutPage() {
             <div className="inline-flex rounded-xl bg-[#1E4976]/10 p-2.5 text-[#1E4976]">
               <Truck className="h-5 w-5" />
             </div>
-            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Local &amp; Highway Coordination</h2>
+            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Naivasha &amp; Inter-Town Dispatch</h2>
             <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-              From Lake View, Mirera, Karagita, and Kayole to Nairobi, Nakuru, Ruiru, and Kiambu, we plan routes, floors, and timing upfront.
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs">
-            <div className="inline-flex rounded-xl bg-[#1E4976]/10 p-2.5 text-[#1E4976]">
-              <Sparkles className="h-5 w-5" />
-            </div>
-            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Moving, Cleaning &amp; Fumigation</h2>
-            <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-              Alongside home and office moving, we support move-in/move-out cleaning and fumigation needs so your new space is ready.
+              From local Naivasha estates to Nairobi, Nakuru, Ruiru, and Kiambu, we size the truck and crew to your property size and schedule.
             </p>
           </div>
         </section>
