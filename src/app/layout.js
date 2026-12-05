@@ -14,6 +14,13 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
+  icons: {
+    icon: [
+      { url: "/Images/Swift Movers Logo.jpeg", type: "image/jpeg" }
+    ],
+    shortcut: "/Images/Swift Movers Logo.jpeg",
+    apple: "/Images/Swift Movers Logo.jpeg"
+  },
   title: "Swift Relocation Movers | Home & Office Relocation in Naivasha & Across Kenya",
   description:
     "Trusted home, apartment, and office relocation movers in Naivasha, Nakuru County, and nationwide across Kenya. Careful packing, floor-to-floor moving, and fast online quotes.",
@@ -60,3 +67,4 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
