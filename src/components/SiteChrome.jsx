@@ -79,7 +79,7 @@ export function SiteFooter() {
             <div>
               <p className="text-sm font-extrabold">Swift Relocation Movers</p>
               <p className="text-xs text-slate-300">
-                Naivasha, Nakuru County, Kenya • Moving, Cleaning &amp; Fumigation
+                Naivasha, Nakuru County, Kenya • Home &amp; Office Relocation
               </p>
             </div>
           </div>
@@ -116,3 +116,4 @@ export function SiteFooter() {
     </footer>
   );
 }
+
