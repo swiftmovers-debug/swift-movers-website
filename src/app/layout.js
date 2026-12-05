@@ -16,10 +16,14 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata = {
   icons: {
     icon: [
-      { url: "/Images/Swift Movers Logo.jpeg", type: "image/jpeg" }
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/Images/Swift Movers Logo.png", type: "image/png" }
     ],
-    shortcut: "/Images/Swift Movers Logo.jpeg",
-    apple: "/Images/Swift Movers Logo.jpeg"
+    shortcut: "/favicon.ico",
+    apple: [
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" }
+    ]
   },
   title: "Swift Relocation Movers | Home & Office Relocation in Naivasha & Across Kenya",
   description:
@@ -67,4 +71,6 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+
 
