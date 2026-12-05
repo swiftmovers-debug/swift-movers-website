@@ -8,6 +8,7 @@ export const metadata = {
 export default function Page() {
   return (
     <RouteLandingPage
+      heroImage="/Images/Swift Movers Truck 1.jpeg"
       origin="Naivasha"
       destination="Nakuru"
       headline="Movers From Naivasha to Nakuru"
@@ -31,3 +32,4 @@ export default function Page() {
     />
   );
 }
+
