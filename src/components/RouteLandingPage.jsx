@@ -72,7 +72,15 @@ export default function RouteLandingPage({
         name: `Does Swift Relocation Movers help with packing and room arrangement on ${origin} ↔ ${destination} moves?`,
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Yes. Our services cover wrapping, packing, loading, transport, unloading, unpacking, and room arranging—including curtain fitting, kitchen arrangement, spreading beds, and closet arrangement where requested.`
+          text: `Yes. Our house moving and house shifting services cover wrapping, packing, loading, canter or truck transport, unloading, unpacking, and room arranging—including curtain fitting, kitchen arrangement, spreading beds, and closet arrangement where requested.`
+        }
+      },
+      {
+        "@type": "Question",
+        name: `Can I book same-day or short-notice house moving between ${origin} and ${destination}?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: `Yes, subject to truck and crew availability. Submit the quote form or call/WhatsApp us directly to check same-day or scheduled two-way slots between ${origin} and ${destination}.`
         }
       }
     ]
@@ -123,7 +131,7 @@ export default function RouteLandingPage({
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs space-y-4">
-              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b45309]">
                 <Truck className="h-4 w-4" />
                 Two-Way Corridor Overview
               </div>
@@ -156,7 +164,7 @@ export default function RouteLandingPage({
                     alt={photo.alt}
                     className="h-24 w-full object-cover object-center"
                   />
-                  <figcaption className="px-2 py-1.5 text-[10px] font-bold text-[#1E4976] leading-tight">
+                  <figcaption className="px-2.5 py-2 text-[11px] font-bold text-[#1E4976] leading-tight">
                     {photo.label}
                   </figcaption>
                 </figure>
@@ -164,7 +172,7 @@ export default function RouteLandingPage({
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-3">
-              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b45309]">
                 <ShieldCheck className="h-4 w-4" />
                 Areas Covered on This Route
               </div>
