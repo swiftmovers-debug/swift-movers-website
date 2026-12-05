@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import { ChevronDown, PhoneCall, MessageCircle } from "lucide-react";
 
 const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
@@ -8,10 +8,10 @@ const WHATSAPP_LINK =
   encodeURIComponent("Hello Swift Relocation Movers, I would like a moving quote.");
 
 const COVERAGE_ROUTES = [
-  { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi" },
-  { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru" },
-  { href: "/naivasha-to-ruiru-movers", label: "Naivasha to Ruiru" },
-  { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu" }
+  { href: "/naivasha-to-nairobi-movers", label: "Naivasha ↔ Nairobi" },
+  { href: "/naivasha-to-nakuru-movers", label: "Naivasha ↔ Nakuru" },
+  { href: "/naivasha-to-ruiru-movers", label: "Naivasha ↔ Ruiru" },
+  { href: "/naivasha-to-kiambu-movers", label: "Naivasha ↔ Kiambu" }
 ];
 
 export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
@@ -20,7 +20,7 @@ export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 h-18 flex items-center justify-between gap-3">
         <Link href="/" className="flex items-center gap-2.5 shrink-0">
           <img
-            src="/Images/Swift Movers Logo.jpeg"
+            src={encodeURI("/Images/Swift Movers Logo.jpeg")}
             alt="Swift Relocation Movers Logo"
             className="h-10 w-10 rounded-full object-cover border border-slate-200 shadow-2xs"
           />
@@ -29,7 +29,7 @@ export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
               Swift Relocation Movers
             </span>
             <span className="block text-[11px] font-semibold text-[#F7941D] whitespace-nowrap">
-              Home &amp; Office Relocation
+              To &amp; From Naivasha • Kenya-Wide
             </span>
           </div>
         </Link>
@@ -55,7 +55,7 @@ export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
                 href="/#coverage"
                 className="block rounded-lg px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#1E4976]"
               >
-                Naivasha Estates &amp; Kenya
+                Naivasha &amp; Anywhere in Kenya
               </Link>
               <div className="my-1 border-t border-slate-100" />
               {COVERAGE_ROUTES.map((route) => (
@@ -105,14 +105,14 @@ export function SiteFooter() {
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <img
-              src="/Images/Swift Movers Logo.jpeg"
+              src={encodeURI("/Images/Swift Movers Logo.jpeg")}
               alt="Swift Relocation Movers Logo"
               className="h-10 w-10 rounded-full object-cover border border-white/20"
             />
             <div>
               <p className="text-sm font-extrabold">Swift Relocation Movers</p>
               <p className="text-xs text-slate-300">
-                Naivasha, Nakuru County, Kenya • Wrapping, Packing, Moving &amp; Room Setup
+                Naivasha, Nakuru County • Two-Way Moves To &amp; From Anywhere in Kenya • Wrapping, Packing &amp; Room Setup
               </p>
             </div>
           </div>
