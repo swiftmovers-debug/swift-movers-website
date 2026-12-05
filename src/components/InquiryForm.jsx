@@ -102,8 +102,19 @@ const INITIAL_FORM = {
   companyWebsite: "" // Honeypot
 };
 
-export default function InquiryForm({ compact = false, id }) {
-  const [form, setForm] = useState(INITIAL_FORM);
+export default function InquiryForm({
+  compact = false,
+  id,
+  initialPickup = "",
+  initialDropoff = "",
+  initialMoveCategory = "local_naivasha"
+}) {
+  const [form, setForm] = useState(() => ({
+    ...INITIAL_FORM,
+    pickupLocation: initialPickup || INITIAL_FORM.pickupLocation,
+    dropoffLocation: initialDropoff || INITIAL_FORM.dropoffLocation,
+    moveCategory: initialMoveCategory || INITIAL_FORM.moveCategory
+  }));
   const [heroStep, setHeroStep] = useState(1);
   const [detailStep, setDetailStep] = useState(1);
   const [showChecklist, setShowChecklist] = useState(false);
@@ -228,7 +239,12 @@ export default function InquiryForm({ compact = false, id }) {
 
       setSubmittedRef(data.referenceCode);
       setSubmittedSummary({ ...form, notes: combinedNotes });
-      setForm(INITIAL_FORM);
+      setForm({
+        ...INITIAL_FORM,
+        pickupLocation: initialPickup || INITIAL_FORM.pickupLocation,
+        dropoffLocation: initialDropoff || INITIAL_FORM.dropoffLocation,
+        moveCategory: initialMoveCategory || INITIAL_FORM.moveCategory
+      });
       setHeroStep(1);
       setDetailStep(1);
       setShowChecklist(false);
@@ -1092,4 +1108,5 @@ export default function InquiryForm({ compact = false, id }) {
     </form>
   );
 }
+
 

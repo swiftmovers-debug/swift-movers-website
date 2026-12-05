@@ -9,6 +9,7 @@
   Building2,
   Route
 } from "lucide-react";
+import Link from "next/link";
 import InquiryForm from "@/components/InquiryForm";
 import MoveSlideshow from "@/components/MoveSlideshow";
 
@@ -383,4 +384,5 @@ export default function HomePage() {
     </div>
   );
 }
+
 
