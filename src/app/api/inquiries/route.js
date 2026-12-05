@@ -398,7 +398,7 @@ async function sendOptionalWhatsAppAlert(inquiryDoc) {
   const phoneNumberId = process.env.WHATSAPP_PHONE_NUMBER_ID;
   const webhookUrl = process.env.WHATSAPP_WEBHOOK_URL;
 
-  if (metaToken && phoneNumberId) {
+  if (provider !== "webhook" && metaToken && phoneNumberId) {
     const res = await fetch(`https://graph.facebook.com/v21.0/${phoneNumberId}/messages`, {
       method: "POST",
       headers: {
@@ -424,7 +424,7 @@ async function sendOptionalWhatsAppAlert(inquiryDoc) {
     return;
   }
 
-  if (webhookUrl) {
+  if (webhookUrl && provider !== "meta") {
     const headers = { "Content-Type": "application/json" };
     if (process.env.WHATSAPP_WEBHOOK_TOKEN) {
       headers.Authorization = `Bearer ${process.env.WHATSAPP_WEBHOOK_TOKEN}`;
@@ -633,4 +633,5 @@ export async function POST(request) {
     );
   }
 }
+
 
