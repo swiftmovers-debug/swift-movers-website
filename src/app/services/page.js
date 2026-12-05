@@ -108,8 +108,53 @@ const ARRANGING_PILLARS = [
 ];
 
 export default function ServicesPage() {
+  const servicesJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Full Relocation, Packing & Room Arrangement Services",
+    serviceType: "Wrapping, Packing, Loading, Transport, Unloading, Unpacking & Room Arranging",
+    provider: {
+      "@type": "MovingCompany",
+      name: "Swift Relocation Movers",
+      telephone: "+254113769913",
+      url: "https://swiftmovers.co.ke"
+    },
+    areaServed: "Naivasha and Kenya"
+  };
+
+  const servicesFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What does room arranging include after moving?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Where requested, room arranging covers curtain fitting, kitchen arrangement, spreading beds, and closet arrangement so your home is settled faster."
+        }
+      },
+      {
+        "@type": "Question",
+        name: "Can I request specific stages like wrapping, packing, or unloading?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes. You can book full relocation or specify wrapping, packing, loading, transport, unloading, unpacking, and room setup when requesting your quote."
+        }
+      }
+    ]
+  };
+
   return (
     <div className="min-h-screen flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesFaqJsonLd) }}
+      />
       <SiteHeader quoteHref="#services-quote-form" />
 
       <main className="flex-1">
@@ -224,3 +269,4 @@ export default function ServicesPage() {
     </div>
   );
 }
+

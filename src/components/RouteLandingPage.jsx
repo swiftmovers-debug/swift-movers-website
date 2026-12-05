@@ -16,8 +16,57 @@ export default function RouteLandingPage({
   destinationsList,
   formId
 }) {
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: `${origin} to ${destination} Relocation Service`,
+    serviceType: "Home and Office Relocation",
+    provider: {
+      "@type": "MovingCompany",
+      name: "Swift Relocation Movers",
+      telephone: "+254113769913",
+      url: "https://swiftmovers.co.ke"
+    },
+    areaServed: [
+      { "@type": "City", name: origin },
+      { "@type": "City", name: destination }
+    ],
+    description: subheadline
+  };
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: `How do I book movers from ${origin} to ${destination}?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: `Complete the quote form on this page with your property size, pickup and drop-off floors, and preferred date to get an instant reference code, or call/WhatsApp 0113 769 913.`
+        }
+      },
+      {
+        "@type": "Question",
+        name: `Does Swift Relocation Movers help with packing and room arrangement on ${origin} to ${destination} moves?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: `Yes. Our services cover wrapping, packing, loading, transport, unloading, unpacking, and room arranging—including curtain fitting, kitchen arrangement, spreading beds, and closet arrangement where requested.`
+        }
+      }
+    ]
+  };
+
   return (
     <div className="min-h-screen flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       <SiteHeader quoteHref={`#${formId}`} />
 
       <main className="flex-1">
@@ -76,11 +125,15 @@ export default function RouteLandingPage({
                   </span>
                 ))}
               </div>
-              <div className="pt-3 border-t border-slate-200 flex items-center justify-between gap-2 text-xs">
+              <div className="pt-3 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs">
                 <Link href="/about" className="font-bold text-[#1E4976] hover:text-[#F7941D]">
-                  About Us →</Link>
-                <Link href="/services" className="font-bold text-[#1E4976] hover:text-[#F7941D]">Services →</Link>
-                <Link href="/contact" className="font-bold text-[#1E4976] hover:text-[#F7941D]">Contact Us →
+                  About Us →
+                </Link>
+                <Link href="/services" className="font-bold text-[#1E4976] hover:text-[#F7941D]">
+                  Services →
+                </Link>
+                <Link href="/contact" className="font-bold text-[#1E4976] hover:text-[#F7941D]">
+                  Contact Us →
                 </Link>
                 <a href={PHONE_TEL} className="inline-flex items-center gap-1 font-bold text-[#1E4976] hover:text-[#F7941D]">
                   <PhoneCall className="h-3.5 w-3.5 text-[#F7941D]" />
@@ -105,4 +158,3 @@ export default function RouteLandingPage({
     </div>
   );
 }
-
