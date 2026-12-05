@@ -37,6 +37,7 @@ const securityHeaders = [
 ];
 
 const nextConfig = {
+  serverExternalPackages: ["nodemailer"],
   poweredByHeader: false,
   async headers() {
     return [
