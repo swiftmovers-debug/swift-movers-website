@@ -112,6 +112,7 @@ export default function InquiryForm({ compact = false, id }) {
   const [error, setError] = useState("");
   const [submittedRef, setSubmittedRef] = useState("");
   const [submittedSummary, setSubmittedSummary] = useState(null);
+  const [copiedRef, setCopiedRef] = useState(false);
 
   function handleChange(e) {
     const { name, value } = e.target;
@@ -238,6 +239,17 @@ export default function InquiryForm({ compact = false, id }) {
     }
   }
 
+    async function copyReferenceCode() {
+    if (!submittedRef || typeof navigator === "undefined" || !navigator.clipboard) return;
+    try {
+      await navigator.clipboard.writeText(submittedRef);
+      setCopiedRef(true);
+      setTimeout(() => setCopiedRef(false), 2000);
+    } catch {
+      setCopiedRef(false);
+    }
+  }
+
   function buildWhatsAppUrl() {
     const summary = submittedSummary || form;
     const lines = [
@@ -270,7 +282,7 @@ export default function InquiryForm({ compact = false, id }) {
     return (
       <div
         id={id}
-        className="rounded-2xl border-2 border-[#1E4976]/25 bg-white/95 backdrop-blur-md p-5 sm:p-7 shadow-2xl"
+        className="rounded-2xl border-2 border-[#1E4976]/25 bg-white/95 backdrop-blur-md p-5 sm:p-7 shadow-2xl space-y-4"
       >
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div className="flex items-start gap-3">
@@ -281,10 +293,19 @@ export default function InquiryForm({ compact = false, id }) {
               <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
                 Relocation Inquiry Confirmed
               </p>
-              <h3 className="text-base sm:text-lg font-extrabold text-[#1E4976]">
-                Ref: <span className="font-mono text-[#F7941D]">{submittedRef}</span> — {submittedSummary?.fullName}
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-700">
+              <div className="flex flex-wrap items-center gap-2 mt-0.5">
+                <h3 className="text-base sm:text-lg font-extrabold text-[#1E4976]">
+                  Ref: <span className="font-mono text-[#F7941D]">{submittedRef}</span> — {submittedSummary?.fullName}
+                </h3>
+                <button
+                  type="button"
+                  onClick={copyReferenceCode}
+                  className="inline-flex items-center rounded-md border border-slate-300 bg-slate-50 px-2 py-0.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
+                >
+                  {copiedRef ? "Copied!" : "Copy Ref"}
+                </button>
+              </div>
+              <p className="text-xs sm:text-sm text-slate-700 mt-1">
                 We will call or WhatsApp you from <span className="font-bold text-[#1E4976]">0113 769 913</span> with your quote.
               </p>
             </div>
@@ -295,7 +316,7 @@ export default function InquiryForm({ compact = false, id }) {
               href={buildWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F7941D] px-4 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-[#e08212] transition-colors"
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#16A34A] px-4 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-[#15803D] transition-colors"
             >
               <MessageCircle className="h-4 w-4" />
               WhatsApp Now
@@ -305,6 +326,7 @@ export default function InquiryForm({ compact = false, id }) {
               onClick={() => {
                 setSubmittedRef("");
                 setSubmittedSummary(null);
+                setCopiedRef(false);
               }}
               className="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-slate-50 transition-colors cursor-pointer"
             >
@@ -312,6 +334,10 @@ export default function InquiryForm({ compact = false, id }) {
             </button>
           </div>
         </div>
+
+        <p className="text-xs text-slate-600 border-t border-slate-200/80 pt-3">
+          Tap <span className="font-semibold text-slate-800">WhatsApp Now</span> and hit <span className="font-semibold text-slate-800">Send</span> to share your pre-filled details—you can also attach photos or a short video of bulky items, stairs, or rooms in the chat for faster quote confirmation.
+        </p>
       </div>
     );
   }
@@ -1066,3 +1092,4 @@ export default function InquiryForm({ compact = false, id }) {
     </form>
   );
 }
+
