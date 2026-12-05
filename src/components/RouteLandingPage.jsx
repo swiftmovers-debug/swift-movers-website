@@ -78,7 +78,9 @@ export default function RouteLandingPage({
               </div>
               <div className="pt-3 border-t border-slate-200 flex items-center justify-between gap-2 text-xs">
                 <Link href="/about" className="font-bold text-[#1E4976] hover:text-[#F7941D]">
-                  About Swift Movers →
+                  About Us →</Link>
+                <Link href="/services" className="font-bold text-[#1E4976] hover:text-[#F7941D]">Services →</Link>
+                <Link href="/contact" className="font-bold text-[#1E4976] hover:text-[#F7941D]">Contact Us →
                 </Link>
                 <a href={PHONE_TEL} className="inline-flex items-center gap-1 font-bold text-[#1E4976] hover:text-[#F7941D]">
                   <PhoneCall className="h-3.5 w-3.5 text-[#F7941D]" />
@@ -103,3 +105,4 @@ export default function RouteLandingPage({
     </div>
   );
 }
+

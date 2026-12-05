@@ -10,6 +10,7 @@
   Route
 } from "lucide-react";
 import Link from "next/link";
+import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import InquiryForm from "@/components/InquiryForm";
 import MoveSlideshow from "@/components/MoveSlideshow";
 
@@ -82,56 +83,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col">
       {/* Top Bar */}
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 h-18 flex items-center justify-between gap-3">
-          <a href="#" className="flex items-center gap-3">
-            <img
-              src="/Images/Swift Movers Logo.jpeg"
-              alt="Swift Relocation Movers Logo"
-              className="h-11 w-11 rounded-full object-cover border border-slate-200 shadow-2xs"
-            />
-            <div>
-              <span className="block text-sm sm:text-base font-extrabold tracking-tight text-[#1E4976]">
-                Swift Relocation Movers
-              </span>
-              <span className="block text-[11px] font-semibold text-[#F7941D]">
-                Home &amp; Office Relocation Specialists
-              </span>
-            </div>
-          </a>
-
-          <nav className="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600">
-            <a href="#services" className="hover:text-[#1E4976] transition-colors">
-              Moving Services
-            </a>
-            <a href="#our-work" className="hover:text-[#1E4976] transition-colors">
-              Our Crew
-            </a>
-            <a href="#how-it-works" className="hover:text-[#1E4976] transition-colors">
-              How It Works
-            </a>
-            <a href="#coverage" className="hover:text-[#1E4976] transition-colors">
-              Coverage
-            </a>
-          </nav>
-
-          <div className="flex items-center gap-2 sm:gap-3">
-            <a
-              href={PHONE_TEL}
-              className="hidden sm:inline-flex items-center gap-1.5 rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-3.5 py-2 text-xs sm:text-sm font-bold text-[#1E4976] hover:bg-[#1E4976]/10 transition-colors"
-            >
-              <PhoneCall className="h-3.5 w-3.5 text-[#F7941D]" />
-              {PHONE_DISPLAY}
-            </a>
-            <a
-              href="#hero-quote-form"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#F7941D] px-4 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-[#e08212] transition-colors shadow-2xs"
-            >
-              Get Free Quote
-            </a>
-          </div>
-        </div>
-      </header>
+      <SiteHeader quoteHref="#hero-quote-form" />
 
       <main className="flex-1">
         {/* Viewport-Only Hero: Clear Center & Trucks, Two-Step Form Docked at Bottom */}
@@ -355,34 +307,10 @@ export default function HomePage() {
         </section>
       </main>
 
-      <footer className="bg-[#1E4976] text-white py-10">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <img
-              src="/Images/Swift Movers Logo.jpeg"
-              alt="Swift Relocation Movers Logo"
-              className="h-10 w-10 rounded-full object-cover border border-white/20"
-            />
-            <div>
-              <p className="text-sm font-extrabold">Swift Relocation Movers</p>
-              <p className="text-xs text-slate-300">
-                Naivasha, Nakuru County, Kenya • Home &amp; Office Relocation
-              </p>
-            </div>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-4 text-xs font-semibold">
-            <a href={PHONE_TEL} className="text-[#FDB913] hover:underline">
-              Call / WhatsApp: {PHONE_DISPLAY}
-            </a>
-            <span className="text-slate-300">
-              © {new Date().getFullYear()} Swift Relocation Movers
-            </span>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
+
 
 
