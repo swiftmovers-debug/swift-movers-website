@@ -1,4 +1,4 @@
-﻿import {
+import {
   Truck,
   PackageCheck,
   MapPin,
@@ -43,9 +43,9 @@ const SERVICES = [
     icon: Building2
   },
   {
-    title: "Naivasha & Cross-Country Routes",
+    title: "To & From Naivasha & Kenya-Wide",
     description:
-      "Rapid local moves across Naivasha estates as well as scheduled long-distance trips across Kenya.",
+      "Moves within Naivasha estates, from Naivasha across Kenya, and from anywhere in Kenya into Naivasha.",
     image: "/Images/Swift Movers Team Naivasha.jpeg",
     icon: Route
   }
@@ -61,12 +61,12 @@ const GALLERY_PHOTOS = [
     caption: "Organized Loading & Secure Cargo Arrangement"
   },
   {
-    src: "/Images/Swift Movers Team Naivasha.jpeg",
-    caption: "Protective Wrapping for Furniture & Appliances"
+    src: "/Images/Swift Movers Truck.jpeg",
+    caption: "Dedicated Fleet for Naivasha & Highway Routes"
   },
   {
-    src: "/Images/Swift Movers Packaging.jpeg",
-    caption: "Careful Packing & Inventory Prep"
+    src: "/Images/Swift Movers Team Uniform 1.jpeg",
+    caption: "Hands-On Care From Packing to Room Setup"
   }
 ];
 
@@ -76,20 +76,18 @@ const COVERAGE_AREAS = [
   "Upper & Lower Kayole",
   "Maili Mbili & Longonot",
   "Naivasha Town & Moi South Lake",
-  "Cross-Country (Nairobi, Nakuru, Eldoret & beyond)"
+  "Both Ways: Anywhere in Kenya ↔ Naivasha (Nairobi, Nakuru, Mombasa, Eldoret, Kisumu & beyond)"
 ];
 
 export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col">
-      {/* Top Bar */}
       <SiteHeader quoteHref="#hero-quote-form" />
 
       <main className="flex-1">
-        {/* Viewport-Only Hero: Clear Center & Trucks, Two-Step Form Docked at Bottom */}
         <section className="relative overflow-hidden bg-[#163759] text-white h-[calc(100svh-4.5rem)] min-h-[540px] max-h-[820px] flex flex-col justify-between py-4 sm:py-6">
           <img
-            src="/Images/Swift Movers Hero Image.jpg"
+            src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
             alt="Swift Relocation Movers trucks and relocation crew"
             className="absolute inset-0 h-full w-full object-cover object-[58%_center]"
           />
@@ -99,15 +97,14 @@ export default function HomePage() {
             aria-hidden="true"
           />
 
-          {/* Top Compact Hero Headline Bar */}
           <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
             <div>
               <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/75 backdrop-blur-xs px-3 py-0.5 text-[11px] font-semibold text-[#FDB913]">
                 <MapPin className="h-3 w-3" />
-                Naivasha &amp; Nationwide Relocation
+                To &amp; From Naivasha • Anywhere in Kenya
               </div>
               <h1 className="mt-1 text-lg sm:text-3xl font-extrabold tracking-tight text-white drop-shadow-md">
-                Reliable Relocation Across Naivasha &amp; Kenya
+                Two-Way Relocation Across Naivasha &amp; Kenya
               </h1>
             </div>
 
@@ -132,13 +129,11 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Bottom Docked Two-Step Quote Bar */}
           <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6">
             <InquiryForm compact id="hero-quote-form" />
           </div>
         </section>
 
-        {/* Moving Services */}
         <section id="services" className="py-14 sm:py-18 mx-auto max-w-6xl px-4 sm:px-6">
           <div className="max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
@@ -158,7 +153,7 @@ export default function HomePage() {
                   className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs flex flex-col"
                 >
                   <img
-                    src={service.image}
+                    src={encodeURI(service.image)}
                     alt={service.title}
                     className="h-44 w-full object-cover"
                   />
@@ -177,7 +172,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Crew in Action Gallery */}
         <section id="our-work" className="border-t border-slate-200 bg-slate-100/70 py-14">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
@@ -204,7 +198,7 @@ export default function HomePage() {
                   className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs"
                 >
                   <img
-                    src={photo.src}
+                    src={encodeURI(photo.src)}
                     alt={photo.caption}
                     className="h-52 w-full object-cover"
                   />
@@ -215,7 +209,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* How It Works & Coverage */}
         <section id="how-it-works" className="border-y border-slate-200 bg-white py-14">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-6 space-y-5">
@@ -265,10 +258,10 @@ export default function HomePage() {
                 Service Areas
               </p>
               <h3 className="mt-1 text-xl font-extrabold text-[#1E4976]">
-                Local Naivasha &amp; Cross-Country Routes
+                Local Naivasha &amp; Two-Way Countrywide Routes
               </h3>
               <p className="mt-2 text-sm text-slate-600">
-                Fast dispatch across Naivasha estates and scheduled long-distance relocations countrywide:
+                Fast dispatch across Naivasha estates plus two-way moves from Naivasha nationwide and from anywhere in Kenya into Naivasha:
               </p>
               <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-800">
                 {COVERAGE_AREAS.map((area) => (
@@ -294,7 +287,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Paired Slideshow (Left) + Guided Detailed Quote Form (Right) */}
         <section className="py-14 sm:py-18 mx-auto max-w-6xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
             <div className="lg:col-span-5">
@@ -311,6 +303,3 @@ export default function HomePage() {
     </div>
   );
 }
-
-
-

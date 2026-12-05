@@ -1,21 +1,21 @@
 "use client";
 
 import { useState } from "react";
-import { MapPin, PhoneCall, MessageCircle, ArrowRight, CheckCircle2 } from "lucide-react";
+import { MapPin, PhoneCall, MessageCircle, ArrowRight, ArrowLeftRight, CheckCircle2 } from "lucide-react";
 
 const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
 const PHONE_TEL = "tel:+254113769913";
 
 export default function HeroWithFloatingQuote({
-  badgeText = "Naivasha & Nationwide Relocation",
+  badgeText = "To & From Naivasha • Anywhere in Kenya",
   title,
   subtitle,
   heroImage = "/Images/Swift Movers Hero Image.jpg",
   heroAlt = "Swift Relocation Movers fleet and relocation team",
-  initialPickup = "Naivasha",
+  initialPickup = "",
   initialDropoff = "",
   initialHouseType = "2 Bedroom Apartment",
-  initialMoveCategory = "local_naivasha",
+  initialMoveCategory = "cross_country",
   fullFormAnchor = "#quote-form"
 }) {
   const [step, setStep] = useState(1);
@@ -32,8 +32,14 @@ export default function HeroWithFloatingQuote({
   const whatsappUrl =
     "https://wa.me/254113769913?text=" +
     encodeURIComponent(
-      `Hello Swift Relocation Movers, I need a moving quote.\nName: ${fullName || "-"}\nPhone: ${phone || "-"}\nHouse Type: ${houseType}\nRoute: ${pickup || "Naivasha"} to ${dropoff || "Destination"}\nDate: ${moveDate || "Flexible"}`
+      `Hello Swift Relocation Movers, I need a moving quote.\nName: ${fullName || "-"}\nPhone: ${phone || "-"}\nHouse Type: ${houseType}\nRoute: ${pickup || "Pickup Location"} to ${dropoff || "Drop-off Location"}\nDate: ${moveDate || "Flexible"}`
     );
+
+  function handleSwapLocations() {
+    const prevPickup = pickup;
+    setPickup(dropoff);
+    setDropoff(prevPickup);
+  }
 
   function handleNext(e) {
     e.preventDefault();
@@ -54,6 +60,12 @@ export default function HeroWithFloatingQuote({
       return;
     }
 
+    const cleanPickup = pickup.trim() || "To be confirmed";
+    const cleanDropoff = dropoff.trim() || "To be confirmed";
+    const bothNaivasha =
+      cleanPickup.toLowerCase().includes("naivasha") &&
+      cleanDropoff.toLowerCase().includes("naivasha");
+
     setSubmitting(true);
     try {
       const res = await fetch("/api/inquiries", {
@@ -63,13 +75,10 @@ export default function HeroWithFloatingQuote({
           fullName: fullName.trim(),
           phone: phone.trim(),
           houseType,
-          pickupLocation: pickup.trim() || "Naivasha",
-          dropoffLocation: dropoff.trim() || "To be confirmed",
+          pickupLocation: cleanPickup,
+          dropoffLocation: cleanDropoff,
           moveDate: moveDate || undefined,
-          moveCategory:
-            dropoff.trim() && dropoff.trim().toLowerCase() !== "naivasha"
-              ? "cross_country"
-              : initialMoveCategory,
+          moveCategory: bothNaivasha ? "local_naivasha" : initialMoveCategory,
           source: "hero_floating_quick_quote"
         })
       });
@@ -89,28 +98,28 @@ export default function HeroWithFloatingQuote({
 
   return (
     <section className="relative pb-24 sm:pb-20">
-      <div className="relative min-h-[420px] sm:min-h-[460px] w-full overflow-hidden bg-[#163759] text-white flex items-center">
+      <div className="relative min-h-[430px] sm:min-h-[480px] w-full overflow-hidden bg-[#163759] text-white flex items-center">
         <img
-          src={heroImage}
+          src={encodeURI(heroImage)}
           alt={heroAlt}
-          className="absolute inset-0 h-full w-full object-cover object-center opacity-45"
+          className="absolute inset-0 h-full w-full object-cover object-center opacity-65"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#102842]/90 via-[#163759]/80 to-[#163759]/55"
+          className="absolute inset-0 bg-gradient-to-r from-[#0e2238]/90 via-[#163759]/75 to-[#163759]/40"
         />
 
         <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 pt-10 pb-28 sm:pb-24">
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/85 px-3 py-1 text-xs font-semibold text-[#FDB913]">
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/60 bg-[#122d49]/90 px-3 py-1 text-xs font-semibold text-[#FDB913]">
             <MapPin className="h-3.5 w-3.5" />
             {badgeText}
           </div>
 
-          <h1 className="mt-3 text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight max-w-3xl leading-tight">
+          <h1 className="mt-3 text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight max-w-3xl leading-tight drop-shadow-xs">
             {title}
           </h1>
 
-          <p className="mt-3 text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+          <p className="mt-3 text-sm sm:text-base text-slate-100 max-w-2xl leading-relaxed">
             {subtitle}
           </p>
 
@@ -119,21 +128,21 @@ export default function HeroWithFloatingQuote({
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600/90 hover:bg-emerald-600 px-3.5 py-1.5 text-white transition-colors"
+              className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 hover:bg-emerald-500 px-3.5 py-1.5 text-white transition-colors shadow-xs"
             >
               <MessageCircle className="h-3.5 w-3.5" />
               WhatsApp {PHONE_DISPLAY}
             </a>
             <a
               href={PHONE_TEL}
-              className="inline-flex items-center gap-1.5 rounded-full border border-white/25 bg-white/10 hover:bg-white/15 px-3.5 py-1.5 text-white transition-colors"
+              className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-[#122d49]/75 hover:bg-[#122d49] px-3.5 py-1.5 text-white transition-colors"
             >
               <PhoneCall className="h-3.5 w-3.5 text-[#FDB913]" />
               Call {PHONE_DISPLAY}
             </a>
             <a
               href={fullFormAnchor}
-              className="inline-flex items-center gap-1 rounded-full border border-[#FDB913]/40 bg-[#122d49]/75 hover:bg-[#122d49] px-3.5 py-1.5 text-[#FDB913] transition-colors"
+              className="inline-flex items-center gap-1 rounded-full border border-[#FDB913]/50 bg-[#122d49]/85 hover:bg-[#122d49] px-3.5 py-1.5 text-[#FDB913] transition-colors"
             >
               Full Moving Details ↓
             </a>
@@ -149,7 +158,7 @@ export default function HeroWithFloatingQuote({
                 STEP {step} OF 2
               </span>
               <span>
-                Quick Get a Quote — {step === 1 ? "Your Contact & House Type" : "Route & Preferred Date"}
+                Quick Get a Quote — {step === 1 ? "Your Contact & House Type" : "Pickup, Drop-Off & Date"}
               </span>
             </div>
 
@@ -268,27 +277,38 @@ export default function HeroWithFloatingQuote({
           ) : (
             <form onSubmit={handleSubmit} className="pt-3.5 grid grid-cols-1 sm:grid-cols-12 gap-3 items-end">
               <div className="sm:col-span-3">
-                <label className="block text-[11px] font-bold uppercase tracking-wide text-slate-600 mb-1">
-                  Pickup Area
-                </label>
+                <div className="flex items-center justify-between mb-1">
+                  <label className="block text-[11px] font-bold uppercase tracking-wide text-slate-600">
+                    Moving From (Pickup)
+                  </label>
+                  <button
+                    type="button"
+                    onClick={handleSwapLocations}
+                    className="inline-flex items-center gap-1 text-[10px] font-bold text-[#1E4976] hover:text-[#F7941D] cursor-pointer"
+                    title="Swap pickup and drop-off locations"
+                  >
+                    <ArrowLeftRight className="h-3 w-3" />
+                    Swap
+                  </button>
+                </div>
                 <input
                   type="text"
                   value={pickup}
                   onChange={(e) => setPickup(e.target.value)}
-                  placeholder="e.g. Naivasha / Lake View"
+                  placeholder="e.g. Nairobi, Nakuru, or Naivasha"
                   className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-[#1E4976] focus:outline-none"
                 />
               </div>
 
               <div className="sm:col-span-3">
                 <label className="block text-[11px] font-bold uppercase tracking-wide text-slate-600 mb-1">
-                  Drop-Off Destination
+                  Moving To (Drop-Off)
                 </label>
                 <input
                   type="text"
                   value={dropoff}
                   onChange={(e) => setDropoff(e.target.value)}
-                  placeholder="e.g. Nairobi / Nakuru / Ruiru / Kiambu"
+                  placeholder="e.g. Naivasha or Any Town in Kenya"
                   className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-[#1E4976] focus:outline-none"
                 />
               </div>

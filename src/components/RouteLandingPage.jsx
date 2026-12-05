@@ -1,11 +1,29 @@
 import Link from "next/link";
-import { Truck, ShieldCheck, CheckCircle2, PhoneCall } from "lucide-react";
+import { Truck, ShieldCheck, CheckCircle2, PhoneCall, ArrowLeftRight } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
 const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
 const PHONE_TEL = "tel:+254113769913";
+
+const CORRIDOR_GALLERY = [
+  {
+    src: "/Images/Swift Movers Packaging.jpeg",
+    alt: "Swift Relocation Movers protective wrapping for highway relocation",
+    label: "Protective Wrapping"
+  },
+  {
+    src: "/Images/Swift Movers Team Loading Lorry.jpeg",
+    alt: "Swift Relocation Movers crew loading a truck for inter-town transit",
+    label: "Disciplined Loading"
+  },
+  {
+    src: "/Images/Swift Movers Team Unloading a Truck.jpeg",
+    alt: "Swift Relocation Movers crew unloading carefully at the destination",
+    label: "Careful Unloading"
+  }
+];
 
 export default function RouteLandingPage({
   origin,
@@ -21,8 +39,8 @@ export default function RouteLandingPage({
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: `${origin} to ${destination} Relocation Service`,
-    serviceType: "Home and Office Relocation",
+    name: `${origin} to ${destination} & ${destination} to ${origin} Relocation Service`,
+    serviceType: "Two-Way Home and Office Relocation",
     provider: {
       "@type": "MovingCompany",
       name: "Swift Relocation Movers",
@@ -31,7 +49,8 @@ export default function RouteLandingPage({
     },
     areaServed: [
       { "@type": "City", name: origin },
-      { "@type": "City", name: destination }
+      { "@type": "City", name: destination },
+      { "@type": "Country", name: "Kenya" }
     ],
     description: subheadline
   };
@@ -42,15 +61,15 @@ export default function RouteLandingPage({
     mainEntity: [
       {
         "@type": "Question",
-        name: `How do I book movers from ${origin} to ${destination}?`,
+        name: `Do you handle moves both ways between ${origin} and ${destination}?`,
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Use the quick quote form at the top or complete the full moving details below with your property size, pickup and drop-off floors, and preferred date, or call/WhatsApp 0113 769 913.`
+          text: `Yes. We handle relocations from ${origin} to ${destination}, from ${destination} back into ${origin}, and from any town across Kenya into Naivasha. Use the Swap button in the quick quote bar to flip pickup and drop-off.`
         }
       },
       {
         "@type": "Question",
-        name: `Does Swift Relocation Movers help with packing and room arrangement on ${origin} to ${destination} moves?`,
+        name: `Does Swift Relocation Movers help with packing and room arrangement on ${origin} ↔ ${destination} moves?`,
         acceptedAnswer: {
           "@type": "Answer",
           text: `Yes. Our services cover wrapping, packing, loading, transport, unloading, unpacking, and room arranging—including curtain fitting, kitchen arrangement, spreading beds, and closet arrangement where requested.`
@@ -73,11 +92,11 @@ export default function RouteLandingPage({
 
       <main className="flex-1">
         <HeroWithFloatingQuote
-          badgeText={`${origin} → ${destination} Relocation Corridor`}
+          badgeText={`${origin} ↔ ${destination} Two-Way Corridor`}
           title={headline}
           subtitle={subheadline}
           heroImage={heroImage}
-          heroAlt={`${origin} to ${destination} relocation movers`}
+          heroAlt={`${origin} and ${destination} two-way relocation movers`}
           initialPickup={origin}
           initialDropoff={destination}
           initialMoveCategory="cross_country"
@@ -86,15 +105,35 @@ export default function RouteLandingPage({
 
         <section className="py-10 sm:py-12 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-5 space-y-6">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
+              <img
+                src={encodeURI(heroImage)}
+                alt={`Swift Relocation Movers fleet serving ${origin} and ${destination}`}
+                className="h-52 w-full object-cover object-center"
+              />
+              <div className="p-4 flex items-center justify-between gap-2 bg-slate-50 border-t border-slate-100">
+                <span className="text-xs font-extrabold text-[#1E4976]">
+                  {origin} ↔ {destination} &amp; Nationwide
+                </span>
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#F7941D]/15 px-2.5 py-0.5 text-[11px] font-bold text-[#1E4976]">
+                  <ArrowLeftRight className="h-3 w-3 text-[#F7941D]" />
+                  Both Directions
+                </span>
+              </div>
+            </div>
+
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#F7941D]">
                 <Truck className="h-4 w-4" />
-                Corridor Overview
+                Two-Way Corridor Overview
               </div>
               <h2 className="text-xl font-extrabold text-[#1E4976]">
-                Moving From {origin} to {destination}
+                Moving Between {origin} &amp; {destination} (Both Ways)
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed">{corridorSummary}</p>
+              <p className="text-xs text-slate-600 leading-relaxed rounded-xl bg-slate-50 border border-slate-200/80 p-3">
+                <strong className="text-[#1E4976]">Relocating into Naivasha?</strong> We also handle inbound moves from {destination} and any other town in Kenya directly into Naivasha estates. Use the <strong>Swap</strong> button in the quick quote bar above or enter your pickup town below.
+              </p>
 
               <ul className="space-y-2.5 text-sm text-slate-800 pt-1">
                 {highlights.map((item) => (
@@ -106,13 +145,31 @@ export default function RouteLandingPage({
               </ul>
             </div>
 
+            <div className="grid grid-cols-3 gap-2.5">
+              {CORRIDOR_GALLERY.map((photo) => (
+                <figure
+                  key={photo.label}
+                  className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-2xs"
+                >
+                  <img
+                    src={encodeURI(photo.src)}
+                    alt={photo.alt}
+                    className="h-24 w-full object-cover object-center"
+                  />
+                  <figcaption className="px-2 py-1.5 text-[10px] font-bold text-[#1E4976] leading-tight">
+                    {photo.label}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-3">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#F7941D]">
                 <ShieldCheck className="h-4 w-4" />
-                Drop-Off Areas Covered
+                Areas Covered on This Route
               </div>
               <p className="text-xs text-slate-600">
-                Common {destination} destinations we serve on this route:
+                {destination} neighborhoods &amp; all Naivasha estates (Lake View, Mirera, Karagita, Kayole, Kabati, Kihoto &amp; Longonot):
               </p>
               <div className="flex flex-wrap gap-2 pt-1">
                 {destinationsList.map((area) => (

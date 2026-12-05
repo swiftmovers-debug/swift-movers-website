@@ -11,9 +11,9 @@ const WHATSAPP_LINK =
   encodeURIComponent("Hello Swift Relocation Movers, I would like to ask about a relocation quote.");
 
 export const metadata = {
-  title: "Contact Us | Swift Relocation Movers — Call or WhatsApp 0113 769 913",
+  title: "Contact Us | Swift Relocation Movers — To & From Naivasha & Across Kenya",
   description:
-    "Contact Swift Relocation Movers in Naivasha, Nakuru County. Call or WhatsApp 0113 769 913 or submit your relocation inquiry online."
+    "Contact Swift Relocation Movers in Naivasha, Nakuru County. Call or WhatsApp 0113 769 913 for local Naivasha moves, outbound relocations nationwide, or moves from anywhere in Kenya into Naivasha."
 };
 
 export default function ContactPage() {
@@ -23,17 +23,40 @@ export default function ContactPage() {
 
       <main className="flex-1">
         <HeroWithFloatingQuote
-          badgeText="Direct Relocation Desk"
+          badgeText="Direct Relocation Desk • To & From Naivasha"
           title="Contact Swift Relocation Movers"
-          subtitle="Call or WhatsApp 0113 769 913 or start a quick quote above for local Naivasha moves and corridor relocations to Nairobi, Nakuru, Ruiru, Kiambu, and across Kenya."
+          subtitle="Call or WhatsApp 0113 769 913 or start a quick quote above for local Naivasha moves, outbound relocations nationwide, and moves from anywhere in Kenya into Naivasha."
           heroImage="/Images/Swift Movers Team Uniform 1.jpeg"
           heroAlt="Swift Relocation Movers uniformed crew ready for relocation inquiries"
-          initialPickup="Naivasha"
+          initialMoveCategory="cross_country"
           fullFormAnchor="#contact-quote-form"
         />
 
         <section className="py-12 sm:py-14 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-5 space-y-5">
+            <div className="grid grid-cols-2 gap-3">
+              <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
+                <img
+                  src={encodeURI("/Images/Swift Movers Team Uniform 1.jpeg")}
+                  alt="Swift Relocation Movers uniformed crew"
+                  className="h-36 w-full object-cover object-center"
+                />
+                <figcaption className="px-3 py-2 text-[11px] font-bold text-[#1E4976]">
+                  Uniformed Moving Crew
+                </figcaption>
+              </figure>
+              <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
+                <img
+                  src={encodeURI("/Images/Swift Movers Team Unloading a Truck.jpeg")}
+                  alt="Swift Relocation Movers team unloading a relocation truck"
+                  className="h-36 w-full object-cover object-center"
+                />
+                <figcaption className="px-3 py-2 text-[11px] font-bold text-[#1E4976]">
+                  Careful Doorstep Unloading
+                </figcaption>
+              </figure>
+            </div>
+
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs space-y-4">
               <div className="flex items-start gap-3">
                 <PhoneCall className="h-5 w-5 text-[#F7941D] shrink-0 mt-0.5" />
@@ -66,9 +89,9 @@ export default function ContactPage() {
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-[#F7941D] shrink-0 mt-0.5" />
                 <div>
-                  <h2 className="text-sm font-extrabold text-[#1E4976]">Base &amp; Corridors</h2>
+                  <h2 className="text-sm font-extrabold text-[#1E4976]">Base &amp; Two-Way Coverage</h2>
                   <p className="text-xs text-slate-600 mt-0.5">
-                    Naivasha, Nakuru County • Serving Nairobi, Nakuru, Ruiru, Kiambu &amp; nationwide.
+                    Based in Naivasha, Nakuru County • Moving within Naivasha, from Naivasha nationwide, and from anywhere in Kenya (Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, Ruiru, Kiambu &amp; beyond) into Naivasha.
                   </p>
                 </div>
               </div>
@@ -91,7 +114,7 @@ export default function ContactPage() {
           </div>
 
           <div className="lg:col-span-7">
-            <InquiryForm id="contact-quote-form" initialPickup="Naivasha" />
+            <InquiryForm id="contact-quote-form" initialMoveCategory="cross_country" />
           </div>
         </section>
       </main>
