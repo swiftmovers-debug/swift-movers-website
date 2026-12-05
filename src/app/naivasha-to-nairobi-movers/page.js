@@ -1,36 +1,34 @@
-﻿import RouteLandingPage from "@/components/RouteLandingPage";
+import RouteLandingPage from "@/components/RouteLandingPage";
 
 export const metadata = {
-  title: "Naivasha to Nairobi Movers | Home & Office Relocation — Swift Movers",
-  description: "Reliable movers from Naivasha to Nairobi. Protective packing, floor-to-floor loading, and fast quotes for bedsitters, apartments, homes, and offices along A104."
+  title: "Movers From Naivasha to Nairobi | Swift Relocation Movers",
+  description:
+    "Reliable home, apartment, and office relocation from Naivasha to Nairobi with protective wrapping, packing, transport, and room setup."
 };
 
-export default function Page() {
+export default function NaivashaToNairobiMoversPage() {
   return (
     <RouteLandingPage
-      heroImage="/Images/Swift Movers Truck.jpeg"
       origin="Naivasha"
       destination="Nairobi"
       headline="Movers From Naivasha to Nairobi"
-      subheadline="Smooth residential and commercial relocation from Naivasha to Nairobi estates and apartments, with careful furniture wrapping and organized highway transport."
-      corridorSummary="We regularly handle moves from Naivasha towns and estates to Nairobi along the A104 corridor—coordinating loading times, stair/lift access, and safe placement at your new address."
+      subheadline="Reliable home, apartment, and office relocation from Naivasha to Nairobi with protective wrapping, packing, transport, and room setup."
+      corridorSummary="Whether relocating from Naivasha to Nairobi apartments, gated estates, or office spaces, our crew handles wrapping, packing, highway transport, unloading, unpacking, and room arranging cleanly."
       highlights={[
-    "Protective wrapping for TVs, glass tables, sofas, and appliances",
-    "Bedsitters, 1–4+ bedroom homes, maisonettes, and offices",
-    "Transparent pickup-to-drop-off floor and item planning",
-    "Instant reference code with optional WhatsApp photo/video sharing"
+        "Protective wrapping for TVs, glass tables, appliances, and furniture",
+        "Floor-to-floor coordination for apartments with stairs or lifts",
+        "Optional unpacking and room arranging—curtain fitting, kitchen setup, bed spreading & closet organization"
       ]}
       destinationsList={[
-    "Westlands & Kilimani",
-    "Kileleshwa & Lavington",
-    "Kasarani & Roysambu",
-    " Embakasi & Tassia",
-    "South B & South C",
-    "CBD & Upper Hill"
+        "Westlands",
+        "Kilimani",
+        "Kileleshwa",
+        "Kasavani / Kasarani",
+        "South B & South C",
+        "Roysambu & Thika Road"
       ]}
-      formId="naivasha-nairobi-quote-form"
+      formId="nairobi-quote-form"
+      heroImage="/Images/Swift Movers Truck.jpeg"
     />
   );
 }
-
-

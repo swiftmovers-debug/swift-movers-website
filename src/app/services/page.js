@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import {
   ShieldCheck,
   Package,
@@ -11,12 +11,13 @@ import {
   ArrowRight
 } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
+import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
 export const metadata = {
   title: "Moving Services | Wrapping, Packing, Transport & Room Setup — Swift Movers",
   description:
-    "Explore Swift Relocation Movers services in Naivasha and across Kenya: wrapping, packing, loading, transport, unloading, unpacking, and room arranging including curtain fitting, kitchen setup, spreading beds, and closet arrangement."
+    "Swift Relocation Movers services in Naivasha and across Kenya: wrapping, packing, loading, transport, unloading, unpacking, and room arranging including curtain fitting, kitchen setup, spreading beds, and closet arrangement."
 };
 
 const CORE_STAGES = [
@@ -24,7 +25,7 @@ const CORE_STAGES = [
     title: "Wrapping",
     icon: ShieldCheck,
     summary:
-      "We protect high-value and delicate household or office items before they leave the room so edges, glass, and screens stay guarded in transit.",
+      "We protect fragile and high-value household or office pieces before they leave the room so glass, screens, edges, and upholstery stay guarded in transit.",
     details: [
       "TVs, mirrors, and glass dining or coffee tables wrapped carefully",
       "Sofas, armchairs, and mattresses protected against dust and scuffs",
@@ -35,11 +36,11 @@ const CORE_STAGES = [
     title: "Packing",
     icon: Package,
     summary:
-      "Systematic packing of loose household items, kitchenware, books, and office gear so boxes stack cleanly and unpack in logical order.",
+      "Systematic packing of loose household items, kitchenware, books, and office gear so cartons stack cleanly and unpack in logical room order.",
     details: [
-      "Room-aware boxing for bedrooms, living areas, and home/office workspaces",
+      "Room-aware boxing for bedrooms, living areas, and home or office workspaces",
       "Fragile items separated and cushioned inside cartons",
-      "Clear readiness for fast truck loading"
+      "Ready for organized loading onto the truck"
     ]
   },
   {
@@ -50,36 +51,36 @@ const CORE_STAGES = [
     details: [
       "Heavy appliances and furniture anchored securely",
       "Careful navigation through doorways, corridors, and stairwells",
-      "Weight distribution planned for smooth highway handling"
+      "Weight distribution planned for steady highway handling"
     ]
   },
   {
     title: "Transport",
     icon: Truck,
     summary:
-      "Reliable local relocation across Naivasha and scheduled highway trips along major corridors including Nairobi, Nakuru, Ruiru, and Kiambu.",
+      "Scheduled local relocation across Naivasha estates and highway transport along major corridors including Nairobi, Nakuru, Ruiru, Kiambu, and across Kenya.",
     details: [
       "Direct coordination from pickup estate to destination address",
       "Dedicated route planning for inter-town and cross-country moves",
-      "Updates aligned with your moving date and arrival window"
+      "Schedule updates aligned with your moving day"
     ]
   },
   {
     title: "Unloading",
     icon: ArrowDownToLine,
     summary:
-      "Disciplined unloading at your new property so heavy and delicate pieces move off the truck without rushing or bumping walls.",
+      "Disciplined unloading at your new property so heavy and delicate pieces move off the truck safely without rushing or bumping walls.",
     details: [
       "Careful handling down steps, ramps, or into building lifts",
       "Sorted placement toward the right rooms from the start",
-      "Clear staging before unpacking and room arrangement"
+      "Clean staging before unpacking and room arrangement"
     ]
   },
   {
     title: "Unpacking",
     icon: PackageOpen,
     summary:
-      "We unbox and unwrap your packed items at the destination so you are not left surrounded by unopened boxes on moving day.",
+      "We unbox and unwrap your packed items at the destination so you are not left surrounded by unopened cartons on moving day.",
     details: [
       "Unwrapping protected furniture and appliances",
       "Opening packed boxes by room category",
@@ -99,7 +100,7 @@ const ARRANGING_PILLARS = [
   },
   {
     title: "Spreading Beds",
-    desc: "Setting up beds, positioning mattresses, and spreading sheets/bedding so bedrooms are ready to rest in."
+    desc: "Setting up beds, positioning mattresses, and spreading sheets and bedding so bedrooms are ready to rest in."
   },
   {
     title: "Arranging Closets",
@@ -112,7 +113,8 @@ export default function ServicesPage() {
     "@context": "https://schema.org",
     "@type": "Service",
     name: "Full Relocation, Packing & Room Arrangement Services",
-    serviceType: "Wrapping, Packing, Loading, Transport, Unloading, Unpacking & Room Arranging",
+    serviceType:
+      "Wrapping, Packing, Loading, Transport, Unloading, Unpacking & Room Arranging",
     provider: {
       "@type": "MovingCompany",
       name: "Swift Relocation Movers",
@@ -158,19 +160,15 @@ export default function ServicesPage() {
       <SiteHeader quoteHref="#services-quote-form" />
 
       <main className="flex-1">
-        <section className="bg-[#163759] text-white py-12 sm:py-16">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">
-              End-to-End Relocation Workflow
-            </p>
-            <h1 className="mt-2 text-2xl sm:text-4xl font-extrabold tracking-tight max-w-3xl">
-              Wrapping, Packing, Transport &amp; Full Room Arranging
-            </h1>
-            <p className="mt-3 text-sm sm:text-base text-slate-200 max-w-3xl leading-relaxed">
-              Every move has distinct stages. Whether you need full door-to-door help or specific stages—wrapping, packing, loading, transport, unloading, unpacking, or settling rooms—we tailor the crew to your move.
-            </p>
-          </div>
-        </section>
+        <HeroWithFloatingQuote
+          badgeText="End-to-End Relocation Workflow"
+          title="Wrapping, Packing, Transport & Full Room Arranging"
+          subtitle="From protective wrapping and packing to loading, transport, unloading, unpacking, and room setup—including curtain fitting, kitchen arrangement, spreading beds, and closet arrangement."
+          heroImage="/Images/Swift Movers Packaging.jpeg"
+          heroAlt="Swift Relocation Movers packing and protecting household goods"
+          initialPickup="Naivasha"
+          fullFormAnchor="#services-quote-form"
+        />
 
         <section className="py-12 sm:py-14 mx-auto max-w-6xl px-4 sm:px-6">
           <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
@@ -188,8 +186,12 @@ export default function ServicesPage() {
                     <div className="inline-flex rounded-xl bg-[#1E4976]/10 p-2.5 text-[#1E4976]">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <h3 className="mt-3 text-lg font-extrabold text-[#1E4976]">{stage.title}</h3>
-                    <p className="mt-2 text-sm text-slate-600 leading-relaxed">{stage.summary}</p>
+                    <h3 className="mt-3 text-lg font-extrabold text-[#1E4976]">
+                      {stage.title}
+                    </h3>
+                    <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                      {stage.summary}
+                    </p>
                     <ul className="mt-4 space-y-2 text-xs sm:text-sm text-slate-700">
                       {stage.details.map((d) => (
                         <li key={d} className="flex items-start gap-2">
@@ -215,7 +217,7 @@ export default function ServicesPage() {
               Arranging Your New Home: Curtains, Kitchen, Beds &amp; Closets
             </h2>
             <p className="mt-2 text-sm text-slate-600 max-w-3xl">
-              Moving should not end at dumping boxes by the door. Where requested, our crew helps settle your space so your first night in the new home feels livable.
+              Moving should not end at leaving boxes by the door. Where requested, our crew helps settle your space so your first night in the new home feels livable.
             </p>
 
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -225,22 +227,36 @@ export default function ServicesPage() {
                   className="rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs"
                 >
                   <h3 className="text-base font-bold text-[#1E4976]">{item.title}</h3>
-                  <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">{item.desc}</p>
+                  <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {item.desc}
+                  </p>
                 </div>
               ))}
             </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-4 text-xs font-bold">
-              <Link href="/naivasha-to-nairobi-movers" className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]">
+              <Link
+                href="/naivasha-to-nairobi-movers"
+                className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
+              >
                 Naivasha to Nairobi <ArrowRight className="h-3.5 w-3.5" />
               </Link>
-              <Link href="/naivasha-to-nakuru-movers" className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]">
+              <Link
+                href="/naivasha-to-nakuru-movers"
+                className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
+              >
                 Naivasha to Nakuru <ArrowRight className="h-3.5 w-3.5" />
               </Link>
-              <Link href="/naivasha-to-ruiru-movers" className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]">
+              <Link
+                href="/naivasha-to-ruiru-movers"
+                className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
+              >
                 Naivasha to Ruiru <ArrowRight className="h-3.5 w-3.5" />
               </Link>
-              <Link href="/naivasha-to-kiambu-movers" className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]">
+              <Link
+                href="/naivasha-to-kiambu-movers"
+                className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
+              >
                 Naivasha to Kiambu <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
@@ -269,6 +285,3 @@ export default function ServicesPage() {
     </div>
   );
 }
-
-
-

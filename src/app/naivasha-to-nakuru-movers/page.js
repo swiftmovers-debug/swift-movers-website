@@ -1,36 +1,34 @@
-﻿import RouteLandingPage from "@/components/RouteLandingPage";
+import RouteLandingPage from "@/components/RouteLandingPage";
 
 export const metadata = {
-  title: "Naivasha to Nakuru Movers | Fast Inter-Town Relocation — Swift Movers",
-  description: "Fast, careful house and office movers from Naivasha to Nakuru. Reliable inter-town shifting across Nakuru County with protective wrapping and floor-to-floor service."
+  title: "Movers From Naivasha to Nakuru | Swift Relocation Movers",
+  description:
+    "Fast, structured house and office moving from Naivasha to Nakuru along the Rift Valley corridor with careful packing and room setup."
 };
 
-export default function Page() {
+export default function NaivashaToNakuruMoversPage() {
   return (
     <RouteLandingPage
-      heroImage="/Images/Swift Movers Truck 1.jpeg"
       origin="Naivasha"
       destination="Nakuru"
       headline="Movers From Naivasha to Nakuru"
-      subheadline="Dependable inter-town moving between Naivasha and Nakuru for families, apartments, and businesses requiring careful handling and punctual arrival."
-      corridorSummary="Moving between Naivasha and Nakuru is one of our frequent regional routes. We size the truck and crew to your bedrooms, appliances, and floor levels for a straightforward move."
+      subheadline="Fast, structured house and office moving from Naivasha to Nakuru along the Rift Valley corridor with careful packing and room setup."
+      corridorSummary="Moving between Naivasha and Nakuru is a direct highway run—we make sure your household goods, fragile items, and furniture are wrapped, loaded securely, and placed in the right rooms on arrival."
       highlights={[
-    "Direct inter-town scheduling between Naivasha and Nakuru",
-    "Careful handling of beds, wardrobes, fridges, and fragile items",
-    "Support for ground-floor compounds, walk-ups, and lift apartments",
-    "Quick quote confirmation via phone or WhatsApp on 0113 769 913"
+        "Direct Naivasha to Nakuru scheduling for homes and offices",
+        "Careful wrapping and loading to prevent shifting in transit",
+        "Room-by-room placement plus curtain fitting, kitchen setup, bed spreading & closet arrangement on request"
       ]}
       destinationsList={[
-    "Milimani & Section 58",
-    "Naka & Pipeline",
-    "Kiamunyi & Lanet",
-    "London & Shabab",
-    "Barnabas & Njoro Road",
-    "Nakuru Town & Industrial"
+        "Nakuru CBD",
+        "Milimani",
+        "Section 58",
+        "Kiamunyi",
+        "Lanet",
+        "Njoro & Pipeline"
       ]}
-      formId="naivasha-nakuru-quote-form"
+      formId="nakuru-quote-form"
+      heroImage="/Images/Swift Movers Truck 1.jpeg"
     />
   );
 }
-
-

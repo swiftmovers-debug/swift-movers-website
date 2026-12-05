@@ -1,6 +1,7 @@
-﻿import Link from "next/link";
-import { MapPin, Truck, ShieldCheck, CheckCircle2, PhoneCall } from "lucide-react";
+import Link from "next/link";
+import { Truck, ShieldCheck, CheckCircle2, PhoneCall } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
+import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
 const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
@@ -14,7 +15,8 @@ export default function RouteLandingPage({
   corridorSummary,
   highlights,
   destinationsList,
-  formId
+  formId,
+  heroImage = "/Images/Swift Movers Truck.jpeg"
 }) {
   const serviceJsonLd = {
     "@context": "https://schema.org",
@@ -43,7 +45,7 @@ export default function RouteLandingPage({
         name: `How do I book movers from ${origin} to ${destination}?`,
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Complete the quote form on this page with your property size, pickup and drop-off floors, and preferred date to get an instant reference code, or call/WhatsApp 0113 769 913.`
+          text: `Use the quick quote form at the top or complete the full moving details below with your property size, pickup and drop-off floors, and preferred date, or call/WhatsApp 0113 769 913.`
         }
       },
       {
@@ -70,22 +72,19 @@ export default function RouteLandingPage({
       <SiteHeader quoteHref={`#${formId}`} />
 
       <main className="flex-1">
-        <section className="bg-[#163759] text-white py-12 sm:py-16">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/80 px-3 py-1 text-xs font-semibold text-[#FDB913]">
-              <MapPin className="h-3.5 w-3.5" />
-              {origin} → {destination} Relocation Corridor
-            </div>
-            <h1 className="mt-3 text-2xl sm:text-4xl font-extrabold tracking-tight max-w-3xl">
-              {headline}
-            </h1>
-            <p className="mt-3 text-sm sm:text-base text-slate-200 max-w-3xl leading-relaxed">
-              {subheadline}
-            </p>
-          </div>
-        </section>
+        <HeroWithFloatingQuote
+          badgeText={`${origin} → ${destination} Relocation Corridor`}
+          title={headline}
+          subtitle={subheadline}
+          heroImage={heroImage}
+          heroAlt={`${origin} to ${destination} relocation movers`}
+          initialPickup={origin}
+          initialDropoff={destination}
+          initialMoveCategory="cross_country"
+          fullFormAnchor={`#${formId}`}
+        />
 
-        <section className="py-12 sm:py-14 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <section className="py-10 sm:py-12 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-5 space-y-6">
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#F7941D]">

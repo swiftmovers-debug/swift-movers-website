@@ -1,22 +1,20 @@
-﻿import Link from "next/link";
-import { ShieldCheck, Truck, Users, MapPin, PhoneCall, ArrowRight } from "lucide-react";
+import Link from "next/link";
+import { MapPin, Truck, ShieldCheck, ArrowRight } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
+import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
-const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
-const PHONE_TEL = "tel:+254113769913";
-
 export const metadata = {
-  title: "About Us | Swift Relocation Movers in Naivasha & Kenya",
+  title: "About Us | Swift Relocation Movers — Naivasha & Across Kenya",
   description:
-    "Learn about Swift Relocation Movers in Naivasha, Nakuru County—our uniformed crew standards, protective wrapping, home and office relocation, and direct contact on 0113 769 913."
+    "Learn about Swift Relocation Movers based in Naivasha, Nakuru County—providing structured home, apartment, and office relocation across Naivasha and corridors to Nairobi, Nakuru, Ruiru, Kiambu, and nationwide."
 };
 
-const POPULAR_ROUTES = [
-  { href: "/naivasha-to-nairobi-movers", title: "Naivasha to Nairobi Movers", desc: "A104 residential & office moves" },
-  { href: "/naivasha-to-nakuru-movers", title: "Naivasha to Nakuru Movers", desc: "Fast inter-town moves across Nakuru County" },
-  { href: "/naivasha-to-ruiru-movers", title: "Naivasha to Ruiru Movers", desc: "Smooth moves toward Ruiru & Thika corridor" },
-  { href: "/naivasha-to-kiambu-movers", title: "Naivasha to Kiambu Movers", desc: "Careful home & commercial moves to Kiambu" }
+const CORRIDOR_LINKS = [
+  { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
+  { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
+  { href: "/naivasha-to-ruiru-movers", label: "Naivasha to Ruiru Movers" },
+  { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" }
 ];
 
 export default function AboutPage() {
@@ -25,72 +23,61 @@ export default function AboutPage() {
       <SiteHeader quoteHref="#about-quote-form" />
 
       <main className="flex-1">
-        <section className="bg-[#163759] text-white py-12 sm:py-16">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/80 px-3 py-1 text-xs font-semibold text-[#FDB913]">
-              <MapPin className="h-3.5 w-3.5" />
-              Based in Naivasha • Serving All of Kenya
-            </div>
-            <h1 className="mt-3 text-2xl sm:text-4xl font-extrabold tracking-tight max-w-3xl">
-              About Swift Relocation Movers
-            </h1>
-            <p className="mt-3 text-sm sm:text-base text-slate-200 max-w-3xl leading-relaxed">
-              Rooted in Naivasha, Nakuru County, Swift Relocation Movers delivers organized home, apartment, and office relocation—both across Naivasha estates and along high-demand routes to Nairobi, Nakuru, Ruiru, Kiambu, and across Kenya.
-            </p>
-          </div>
-        </section>
+        <HeroWithFloatingQuote
+          badgeText="Based in Naivasha • Serving All of Kenya"
+          title="About Swift Relocation Movers"
+          subtitle="Rooted in Naivasha, Nakuru County, Swift Relocation Movers delivers organized home, apartment, and office relocation—across Naivasha estates and along corridors to Nairobi, Nakuru, Ruiru, Kiambu, and nationwide."
+          heroImage="/Images/Swift Movers Team Naivasha.jpeg"
+          heroAlt="Swift Relocation Movers team in Naivasha"
+          initialPickup="Naivasha"
+          initialMoveCategory="cross_country"
+          fullFormAnchor="#about-quote-form"
+        />
 
-        <section className="py-12 sm:py-14 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-5">
+        <section className="py-12 sm:py-14 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs">
             <div className="inline-flex rounded-xl bg-[#1E4976]/10 p-2.5 text-[#1E4976]">
-              <ShieldCheck className="h-5 w-5" />
+              <MapPin className="h-5 w-5" />
             </div>
-            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Protective Wrapping &amp; Packing</h2>
+            <h2 className="mt-3 text-lg font-extrabold text-[#1E4976]">Naivasha Roots</h2>
             <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-              We wrap TVs, glass tables, sofas, mattresses, and kitchen appliances carefully before loading so items stay protected in transit.
+              Operating out of Naivasha with practical knowledge of local estates, compounds, access roads, and schedules from Lake View and Mirera to Karagita, Kayole, and Longonot.
             </p>
           </div>
 
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs">
-            <div className="inline-flex rounded-xl bg-[#1E4976]/10 p-2.5 text-[#1E4976]">
-              <Users className="h-5 w-5" />
-            </div>
-            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Uniformed Crew Standards</h2>
-            <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-              Our uniformed crew follows structured loading, stair and lift handling, and room-by-room placement from pickup through drop-off.
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs">
-            <div className="inline-flex rounded-xl bg-[#1E4976]/10 p-2.5 text-[#1E4976]">
+            <div className="inline-flex rounded-xl bg-[#F7941D]/15 p-2.5 text-[#F7941D]">
               <Truck className="h-5 w-5" />
             </div>
-            <h2 className="mt-3 text-base font-bold text-[#1E4976]">Naivasha &amp; Inter-Town Dispatch</h2>
+            <h2 className="mt-3 text-lg font-extrabold text-[#1E4976]">Corridor &amp; Nationwide Moves</h2>
             <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-              From local Naivasha estates to Nairobi, Nakuru, Ruiru, and Kiambu, we size the truck and crew to your property size and schedule.
+              Structured relocations along high-demand routes between Naivasha and Nairobi, Nakuru, Ruiru, Kiambu, and destinations across Kenya.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs">
+            <div className="inline-flex rounded-xl bg-emerald-600/10 p-2.5 text-emerald-700">
+              <ShieldCheck className="h-5 w-5" />
+            </div>
+            <h2 className="mt-3 text-lg font-extrabold text-[#1E4976]">Care From Start to Setup</h2>
+            <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+              Focused on careful wrapping, packing, loading, transport, unloading, unpacking, and room arranging—including curtain fitting, kitchen setup, bed spreading, and closet arrangement.
             </p>
           </div>
         </section>
 
-        <section className="border-t border-slate-200 bg-slate-100/70 py-12 sm:py-14">
+        <section className="border-y border-slate-200 bg-slate-100/70 py-10">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
-              Popular Routes From Naivasha
-            </h2>
-            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {POPULAR_ROUTES.map((r) => (
+            <h2 className="text-lg font-extrabold text-[#1E4976]">Popular Relocation Corridors</h2>
+            <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              {CORRIDOR_LINKS.map((item) => (
                 <Link
-                  key={r.href}
-                  href={r.href}
-                  className="rounded-2xl border border-slate-200 bg-white p-5 hover:border-[#F7941D] transition-colors flex flex-col justify-between gap-3"
+                  key={item.href}
+                  href={item.href}
+                  className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-[#1E4976] hover:border-[#F7941D] hover:text-[#F7941D] transition-colors flex items-center justify-between"
                 >
-                  <div>
-                    <h3 className="text-base font-bold text-[#1E4976]">{r.title}</h3>
-                    <p className="mt-1 text-xs text-slate-600">{r.desc}</p>
-                  </div>
-                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#F7941D]">
-                    Get route quote <ArrowRight className="h-3.5 w-3.5" />
-                  </span>
+                  <span>{item.label}</span>
+                  <ArrowRight className="h-4 w-4 shrink-0" />
                 </Link>
               ))}
             </div>
@@ -98,28 +85,23 @@ export default function AboutPage() {
         </section>
 
         <section className="py-12 sm:py-14 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div className="lg:col-span-5 space-y-4">
+          <div className="lg:col-span-5 space-y-3">
             <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
-              Direct Desk
+              Plan Your Move
             </p>
             <h2 className="text-2xl font-extrabold text-[#1E4976]">
-              Speak With Our Relocation Team
+              Request a Tailored Relocation Quote
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Submit your move details to get an instant reference code, or call/WhatsApp us directly on{" "}
-              <a href={PHONE_TEL} className="font-bold text-[#1E4976] underline">
-                {PHONE_DISPLAY}
-              </a>
-              .
+              Share your house or office size, pickup and drop-off locations, floor details, and preferred moving date to receive a reference number and fast follow-up.
             </p>
-            <div className="pt-2">
-              <a
-                href={PHONE_TEL}
-                className="inline-flex items-center gap-2 rounded-xl bg-[#1E4976] px-4 py-2.5 text-sm font-bold text-white hover:bg-[#163759] transition-colors"
-              >
-                <PhoneCall className="h-4 w-4 text-[#F7941D]" />
-                Call {PHONE_DISPLAY}
-              </a>
+            <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold">
+              <Link href="/services" className="text-[#1E4976] hover:text-[#F7941D]">
+                Explore Services →
+              </Link>
+              <Link href="/contact" className="text-[#1E4976] hover:text-[#F7941D]">
+                Contact Us →
+              </Link>
             </div>
           </div>
 
@@ -133,5 +115,3 @@ export default function AboutPage() {
     </div>
   );
 }
-
-

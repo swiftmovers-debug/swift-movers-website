@@ -1,36 +1,34 @@
-﻿import RouteLandingPage from "@/components/RouteLandingPage";
+import RouteLandingPage from "@/components/RouteLandingPage";
 
 export const metadata = {
-  title: "Naivasha to Ruiru Movers | Residential & Apartment Shifting — Swift Movers",
-  description: "Trusted movers from Naivasha to Ruiru. Careful packing, loading, and transport for apartments, gated estates, and family homes moving from Naivasha to Ruiru."
+  title: "Movers From Naivasha to Ruiru | Swift Relocation Movers",
+  description:
+    "Organized relocation from Naivasha to Ruiru estates, apartments, and compounds with full packing, transport, and room arrangement."
 };
 
-export default function Page() {
+export default function NaivashaToRuiruMoversPage() {
   return (
     <RouteLandingPage
-      heroImage="/Images/Swift Movers Team Loading Lorry.jpeg"
       origin="Naivasha"
       destination="Ruiru"
       headline="Movers From Naivasha to Ruiru"
-      subheadline="Organized relocation from Naivasha to Ruiru apartments, gated communities, and homes with protective wrapping and room-by-room placement."
-      corridorSummary="Relocating from Naivasha to Ruiru involves estate access rules, stairs or lifts, and highway transit. We map out your pickup and drop-off floors in advance so moving day runs smoothly."
+      subheadline="Organized relocation from Naivasha to Ruiru estates, apartments, and compounds with full packing, transport, and room arrangement."
+      corridorSummary="Relocating from Naivasha to Ruiru requires smooth timing into residential courts, apartments, and gated estates. Our crew manages wrapping, packing, loading, transport, and move-in setup."
       highlights={[
-    "Protective blanket and wrap coverage for bulky household items",
-    "Ideal for apartments, gated courts, maisonettes, and family moves",
-    "Clear item checklist for beds, sofas, fridges, and electronics",
-    "Easy post-submission WhatsApp handoff to share item photos or video"
+        "Suited for Ruiru apartments, townhomes, and family compounds",
+        "Organized boxing and room labeling for stress-free unpacking",
+        "Move-in arranging support including curtain fitting, kitchen layout, bed spreading & closet arrangement"
       ]}
       destinationsList={[
-    "Ruiru Town & Membley",
-    "Kamakis & Bypass Area",
-    "Tatu City Environs",
-    "Githurai / Kimbo Corridor",
-    "Kahawa Sukari / Wendani Border",
-    "Ruiru Gated Estates"
+        "Ruiru Town",
+        "Membley",
+        "Kamakis",
+        "Tatu City Environs",
+        "Kimbo",
+        "Bypass Corridor"
       ]}
-      formId="naivasha-ruiru-quote-form"
+      formId="ruiru-quote-form"
+      heroImage="/Images/Swift Movers Team Loading Lorry.jpeg"
     />
   );
 }
-
-
