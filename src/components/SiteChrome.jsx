@@ -66,32 +66,40 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
               <span>Coverage</span>
               <ChevronDown className="h-3.5 w-3.5 text-slate-600" />
             </button>
-            <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-150 absolute left-0 top-full w-64 rounded-xl border border-slate-200 bg-white p-2 shadow-xl z-40">
-              <p className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-[#b45309]">
-                Naivasha Estates
-              </p>
-              {FEATURED_ESTATE_PAGES.map((estate) => (
-                <Link
-                  key={estate.slug}
-                  href={`/areas/${estate.slug}`}
-                  className="block rounded-lg px-3 py-2 text-xs font-bold text-[#1E4976] hover:bg-slate-50"
-                >
-                  {estate.name}, Naivasha
-                </Link>
-              ))}
-              <div className="my-1 border-t border-slate-100" />
-              <p className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-[#b45309]">
-                Two-Way Corridors
-              </p>
-              {CORRIDORS.map((route) => (
-                <Link
-                  key={route.slug}
-                  href={`/${route.slug}`}
-                  className="block rounded-lg px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#1E4976]"
-                >
-                  {route.label}
-                </Link>
-              ))}
+            <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-150 absolute left-0 top-full w-[32rem] max-w-[90vw] rounded-xl border border-slate-200 bg-white p-3 shadow-xl z-40">
+              <div className="mb-2.5">
+                <p className="px-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-[#b45309]">
+                  Naivasha Estates
+                </p>
+                <div className="grid grid-cols-3 gap-1.5">
+                  {FEATURED_ESTATE_PAGES.map((estate) => (
+                    <Link
+                      key={estate.slug}
+                      href={`/areas/${estate.slug}`}
+                      className="block rounded-lg border border-slate-100 bg-slate-50/70 px-2.5 py-2 text-xs font-bold text-[#1E4976] hover:bg-slate-100 truncate"
+                    >
+                      {estate.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <div className="border-t border-slate-100 pt-2.5">
+                <p className="px-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-[#b45309]">
+                  Two-Way Corridors
+                </p>
+                <div className="grid grid-cols-2 gap-1">
+                  {CORRIDORS.map((route) => (
+                    <Link
+                      key={route.slug}
+                      href={`/${route.slug}`}
+                      className="block rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#1E4976] truncate"
+                    >
+                      {route.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
 

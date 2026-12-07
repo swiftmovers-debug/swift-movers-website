@@ -420,7 +420,7 @@ export default function HomePage() {
                     <Link
                       key={route.slug}
                       href={`/${route.slug}`}
-                      className="inline-flex min-h-[44px] items-center rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-3.5 py-2 text-xs font-bold text-[#1E4976] underline decoration-[#1E4976]/30 underline-offset-4 hover:bg-[#1E4976]/10"
+                      className="inline-flex min-h-[44px] max-w-full items-center rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-3.5 py-2 text-xs font-bold text-[#1E4976] underline decoration-[#1E4976]/30 underline-offset-4 hover:bg-[#1E4976]/10"
                     >
                       {route.label}
                     </Link>
