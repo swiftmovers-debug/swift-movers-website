@@ -185,7 +185,7 @@ export default function HomePage() {
 
       <main className="flex-1">
         {/* Hero with Direct Quick Quote Form */}
-        <section className="relative overflow-hidden bg-[#163759] text-white py-10 sm:py-14">
+        <section className="relative overflow-hidden bg-[#163759] text-white min-h-[calc(100svh-4.5rem)] flex items-center py-10 sm:py-14">
           <img
             src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
             alt="Swift Relocation Movers trucks and crew serving Naivasha and Kenya"

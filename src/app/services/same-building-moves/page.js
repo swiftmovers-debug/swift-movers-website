@@ -19,7 +19,7 @@ export default function ServiceDetailPage() {
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
       <SiteHeader quoteHref="#service-quick-quote" />
       <main className="flex-1">
-        <section className="relative overflow-hidden bg-[#163759] text-white py-10 sm:py-14">
+        <section className="relative overflow-hidden bg-[#163759] text-white min-h-[calc(100svh-4.5rem)] flex items-center py-10 sm:py-14">
           <img
             src={encodeURI(service.image)}
             alt={service.title}
