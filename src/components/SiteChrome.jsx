@@ -3,12 +3,12 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ChevronDown, Menu, X, PhoneCall, Mail, MapPin } from "lucide-react";
-import { CORRIDORS } from "@/lib/routesData";
+import { CORRIDORS, SITE_CONFIG } from "@/lib/routesData";
 
-const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
-const PHONE_TEL = "tel:+254113769913";
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@swiftmovers.co.ke";
-const GBP_LOCATION = "Naivasha, Nakuru County, Kenya";
+const PHONE_DISPLAY = SITE_CONFIG.phoneDisplay;
+const PHONE_TEL = `tel:${SITE_CONFIG.phoneInternational}`;
+const CONTACT_EMAIL = SITE_CONFIG.email;
+const GBP_LOCATION = SITE_CONFIG.gbpLocation;
 
 export function SiteHeader({ quoteHref = "#quick-quote" }) {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -39,7 +39,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
           />
           <div className="leading-tight min-w-0">
             <span className="block text-xs sm:text-base font-extrabold tracking-tight text-[#1E4976] truncate">
-              Swift Relocation Movers
+              {SITE_CONFIG.businessName}
             </span>
             <span className="block text-[10px] sm:text-[11px] font-semibold text-[#b45309] truncate">
               Naivasha &amp; Kenya-Wide
@@ -179,7 +179,7 @@ export function SiteFooter() {
                 className="h-10 w-10 rounded-full object-cover border border-white/20 shrink-0"
               />
               <div>
-                <p className="text-base font-extrabold">Swift Relocation Movers</p>
+                <p className="text-base font-extrabold">{SITE_CONFIG.businessName}</p>
                 <p className="text-xs text-slate-200 inline-flex items-center gap-1">
                   <MapPin className="h-3.5 w-3.5 text-[#FDB913] shrink-0" />
                   <span>{GBP_LOCATION}</span>
@@ -187,9 +187,9 @@ export function SiteFooter() {
               </div>
             </div>
             <p className="text-xs text-slate-200 leading-relaxed">
-              House moving, apartment shifts, shop furniture transport, packing and wrapping, and hydraulic flatbed container transport across Naivasha and two-way Kenya routes.
+              House moving, apartment shifts, shop furniture transport, packing and wrapping, and hydraulic flatbed container transport across Kenya.
             </p>
-            <div className="space-y-1 text-xs font-semibold text-white">
+            <div className="text-xs font-semibold text-white">
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
                 className="inline-flex min-h-[44px] items-center gap-1.5 underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
@@ -203,14 +203,6 @@ export function SiteFooter() {
           <div className="lg:col-span-4 space-y-2.5">
             <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Corridors</p>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 text-xs font-semibold text-white">
-              <li>
-                <Link
-                  href="/#coverage"
-                  className="inline-flex min-h-[44px] items-center underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
-                >
-                  Naivasha Estates &amp; Areas
-                </Link>
-              </li>
               {CORRIDORS.map((route) => (
                 <li key={route.slug}>
                   <Link
@@ -226,9 +218,9 @@ export function SiteFooter() {
 
           <div className="lg:col-span-4 space-y-4">
             <div className="space-y-1.5">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Dispatch &amp; Location</p>
-              <p className="text-xs font-semibold text-white">Monday - Saturday: Open 24/7</p>
-              <p className="text-xs text-slate-200">{GBP_LOCATION}</p>
+              <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Operating Hours</p>
+              <p className="text-xs font-semibold text-white">{SITE_CONFIG.hoursLabel}</p>
+              <p className="text-xs text-slate-200">Two-way dispatch across Kenya</p>
             </div>
 
             <div className="space-y-2 pt-2 border-t border-white/15">
@@ -264,7 +256,7 @@ export function SiteFooter() {
         </div>
 
         <div className="pt-5 border-t border-white/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-slate-200">
-          <span>{GBP_LOCATION}</span>
+          <span>&copy; {new Date().getFullYear()} {SITE_CONFIG.businessName}</span>
           <div className="flex flex-wrap items-center gap-5 font-semibold">
             <Link href="/privacy" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
               Privacy Policy
@@ -272,7 +264,6 @@ export function SiteFooter() {
             <Link href="/terms" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
               Terms of Service
             </Link>
-            <span>&copy; {new Date().getFullYear()} Swift Relocation Movers</span>
           </div>
         </div>
       </div>

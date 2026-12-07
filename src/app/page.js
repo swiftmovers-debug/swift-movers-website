@@ -6,74 +6,37 @@ import {
   Building2,
   Sofa,
   Home,
-  Container,
-  ExternalLink
+  Container
 } from "lucide-react";
 import Link from "next/link";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import QuickQuoteDock from "@/components/QuickQuoteDock";
 import InquiryForm from "@/components/InquiryForm";
 import MoveSlideshow from "@/components/MoveSlideshow";
+import GoogleReviewsSection from "@/components/GoogleReviewsSection";
+import {
+  SITE_CONFIG,
+  CORRIDORS,
+  LINKED_NAIVASHA_AREAS,
+  ADDITIONAL_NAIVASHA_AREAS,
+  SERVICE_LANDING_PAGES
+} from "@/lib/routesData";
 
-const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
-
-const TRUST_POINTS = [
-  "10-Person Crew (8 Men, 2 Women)",
-  "Careful Wrapping & Handling",
-  "Mon-Sat 24/7 Dispatch",
-  "191 Completed Moves"
+const HERO_HIGHLIGHTS = [
+  "Careful Wrapping & Room Setup",
+  "Two-Way Moves Across Kenya",
+  SITE_CONFIG.hoursLabel,
+  "Pickups, Trucks & Hydraulic Flatbeds"
 ];
 
-const SERVICES = [
-  {
-    title: "Full House Moving",
-    description:
-      "Packing, disassembly, careful wrapping, loading, transport, offloading, assembly, and room arranging for bedsitters, apartments, and family homes.",
-    href: "/services",
-    image: "/Images/Swift Movers Team Unloading a Truck.jpeg",
-    icon: Truck
-  },
-  {
-    title: "Same-Building & Apartment Moves",
-    description:
-      "Fast, organized shifts within the same apartment block, court, or compound with stair and floor care from door to door.",
-    href: "/services",
-    image: "/Images/Swift Movers Team Naivasha.jpeg",
-    icon: Home
-  },
-  {
-    title: "Furniture & New Shop Furniture Transport",
-    description:
-      "Safe transport for existing household furniture plus newly bought sofas (such as 7-seaters), dining sets, coffee tables, and appliances from shops.",
-    href: "/services",
-    image: "/Images/Swift Movers Team Loading Lorry.jpeg",
-    icon: Sofa
-  },
-  {
-    title: "Packing & Wrapping Only",
-    description:
-      "Dedicated protective wrapping and packing for fragile items, TVs, glass, and household goods ahead of courier, storage, or personal transport.",
-    href: "/services",
-    image: "/Images/Swift Movers Packaging.jpeg",
-    icon: PackageCheck
-  },
-  {
-    title: "Office & Commercial Relocation",
-    description:
-      "Structured moves for offices, shops, and business premises across Naivasha and Kenya-wide corridors with minimal downtime.",
-    href: "/services",
-    image: "/Images/Swift Movers Team Packing Items.jpeg",
-    icon: Building2
-  },
-  {
-    title: "Container & General Transport (Flatbed with Hydraulic Lift)",
-    description:
-      "Container transport using flatbeds equipped with a hydraulic lift to load containers onto the flatbed, plus pickups, lorries, and goods/equipment haulage.",
-    href: "/services",
-    image: "/Images/Swift Movers Truck.jpeg",
-    icon: Container
-  }
-];
+const SERVICE_ICONS = {
+  "full-house-moving": Truck,
+  "same-building-moves": Home,
+  "furniture-transport": Sofa,
+  "packing-and-wrapping": PackageCheck,
+  "office-relocation": Building2,
+  "container-and-flatbed-transport": Container
+};
 
 const INCLUDED_ITEMS = [
   "Protective wrapping materials for furniture, appliances, and delicate items",
@@ -93,63 +56,35 @@ const STEPS = [
     number: "1",
     title: "Share Your Move or Transport Details",
     description:
-      "Fill the quick form in the hero with your name, phone or WhatsApp, move or transport type, and pickup/drop-off points."
+      "Fill the quick form in the hero with your name, phone or WhatsApp, space type, and pickup/drop-off points."
   },
   {
     number: "2",
     title: "Confirm Quote & Vehicle Setup",
-    description:
-      "We confirm the right vehicle (pickup, moving truck, or flatbed with hydraulic lift for container transport), crew size, and schedule via 0113 769 913."
+    description: `We confirm the right vehicle (pickup, moving truck, or flatbed with hydraulic lift for container transport) and schedule via ${SITE_CONFIG.phoneDisplay}.`
   },
   {
     number: "3",
     title: "Move Day & Room Setup",
     description:
-      "Our 10-person crew (8 men, 2 women) wraps, loads, hauls, offloads, and sets up rooms carefully."
+      "Our uniformed crew wraps, loads, hauls, offloads, and arranges your rooms carefully."
   }
 ];
 
 const WHY_CHOOSE_US = [
-  "Based in Naivasha since 2023 with 3 years of hands-on experience and 191 completed moves",
-  "10-person uniformed crew (8 men, 2 women) supporting heavy lifting as well as organized kitchen, linen, and room arrangement",
+  `Based in Naivasha since ${SITE_CONFIG.foundingYear} with ${SITE_CONFIG.yearsExperience} years of hands-on experience and ${SITE_CONFIG.completedMoves} completed moves`,
+  `${SITE_CONFIG.crewSummary} supporting heavy lifting as well as organized kitchen, linen, and room arrangement`,
   "Two-way coverage across Naivasha estates, from Naivasha to other towns, and from anywhere in Kenya into Naivasha",
   "Container transport via flatbeds with hydraulic lifts to lift containers onto the flatbed, plus pickups and moving trucks",
-  "24/7 availability Monday to Saturday, including same-day and weekend moves when trucks and crew are open",
+  `${SITE_CONFIG.hoursLabel}, including same-day and weekend moves when vehicles and crew are open`,
   "Strictly careful handling with a clear damage review and settlement process"
-];
-
-const NAIVASHA_ESTATES = [
-  { name: "Lake View", href: "/#coverage" },
-  { name: "Milimani", href: "/#coverage" },
-  { name: "Mirera", href: "/#coverage" },
-  { name: "Karagita", href: "/#coverage" },
-  { name: "Kayole", href: "/#coverage" },
-  { name: "Maili Mbili", href: "/#coverage" },
-  { name: "Longonot", href: "/#coverage" },
-  { name: "Naivasha Town", href: "/#coverage" },
-  { name: "Moi South Lake", href: "/#coverage" },
-  { name: "Green Park", href: "/#coverage" },
-  { name: "Panda", href: "/#coverage" },
-  { name: "Industrial Area", href: "/#coverage" },
-  { name: "North Lake", href: "/#coverage" },
-  { name: "Kabati", href: "/#coverage" },
-  { name: "Kinamba", href: "/#coverage" },
-  { name: "Karate", href: "/#coverage" },
-  { name: "Gituamba", href: "/#coverage" }
-];
-
-const CORRIDOR_ROUTES = [
-  { name: "Naivasha <-> Nairobi", href: "/naivasha-to-nairobi-movers" },
-  { name: "Naivasha <-> Nakuru", href: "/naivasha-to-nakuru-movers" },
-  { name: "Naivasha <-> Ruiru", href: "/naivasha-to-ruiru-movers" },
-  { name: "Naivasha <-> Kiambu", href: "/naivasha-to-kiambu-movers" }
 ];
 
 const GALLERY_PHOTOS = [
   {
     src: "/Images/Swift Movers Team.jpeg",
-    alt: "Swift Relocation Movers 10-person crew in Naivasha",
-    caption: "Uniformed Crew: 8 Men & 2 Women"
+    alt: "Swift Relocation Movers uniformed crew in Naivasha",
+    caption: "Uniformed Relocation Crew"
   },
   {
     src: "/Images/Swift Movers Team Loading Lorry.jpeg",
@@ -183,13 +118,13 @@ const PRICING_FACTORS = [
   "Pickup and drop-off floor levels, stairs, or lift/compound access",
   "Distance within Naivasha or two-way travel across Kenya",
   "Whether you need packing/wrapping materials, disassembly/assembly, or transport only",
-  "Vehicle required (pickup, moving truck, or flatbed with hydraulic lift for container transport) and crew size"
+  "Vehicle required (pickup, moving truck, or flatbed with hydraulic lift for container transport)"
 ];
 
 const FAQS = [
   {
     q: "How much does it cost to move house in Naivasha?",
-    a: "Pricing depends on home size, floor/stair access, distance within Naivasha, wrapping/packing needs, and required vehicle and crew size. Use Quick Instant Quote or open Detailed Quote with your trip details for an accurate estimate."
+    a: "Pricing depends on home size, floor/stair access, distance within Naivasha, wrapping/packing needs, and required vehicle size. Use Quick Instant Quote or open Detailed Quote with your trip details for an accurate estimate."
   },
   {
     q: "Do you disassemble and assemble furniture?",
@@ -209,19 +144,19 @@ const FAQS = [
   },
   {
     q: "Do you move outside Naivasha, and where?",
-    a: "Yes. We operate two-way moves between Naivasha and towns across Kenya - including Nairobi, Nakuru, Ruiru, and Kiambu - as well as into Naivasha from other parts of Kenya."
+    a: "Yes. We operate two-way moves between Naivasha and towns across Kenya - including Nairobi, Nakuru, Ruiru, Kiambu, Mombasa, Eldoret, Kisumu, Nyeri, Thika, and Gilgil - as well as into Naivasha from other parts of Kenya."
   },
   {
     q: "How far in advance should I book?",
-    a: "Booking a few days ahead is ideal for scheduled house or office moves, though we operate 24/7 Monday to Saturday and can accommodate same-day or short-notice requests when trucks and crew are available."
+    a: `Booking a few days ahead is ideal for scheduled house or office moves. We are ${SITE_CONFIG.hoursLabel.toLowerCase()} and can accommodate same-day or short-notice requests when trucks and crew are available.`
   },
   {
     q: "Are my items covered if something is damaged?",
-    a: "We practice strictly careful handling across all 191 moves completed since 2023 and have a structured damage review and settlement process if an issue occurs during our handling."
+    a: "We practice strictly careful handling on every job and follow a structured damage review and settlement process if an issue occurs during our handling."
   },
   {
     q: "What payment methods do you accept?",
-    a: "Confirm payment options directly with our team when booking via 0113 769 913 or WhatsApp so everything is clear before move day."
+    a: `Confirm payment options directly with our team when booking via ${SITE_CONFIG.phoneDisplay} or WhatsApp so everything is clear before move day.`
   }
 ];
 
@@ -265,19 +200,19 @@ export default function HomePage() {
             <div className="max-w-3xl space-y-3">
               <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/80 px-3 py-1 text-xs font-semibold text-[#FDB913]">
                 <MapPin className="h-3.5 w-3.5" />
-                Naivasha - Two-Way Moves To &amp; From Naivasha &amp; Across Kenya
+                Naivasha &amp; Kenya-Wide Moves
               </div>
               <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
                 House Movers in Naivasha: Packing, Moving &amp; Furniture Transport
               </h1>
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed">
                 Reliable house moving, same-building apartment shifts, shop furniture delivery,
-                packing and wrapping, and container/general transport via flatbeds with hydraulic
+                packing and wrapping, and container transport via flatbeds with hydraulic
                 lifts - to and from Naivasha and across Kenya.
               </p>
 
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs sm:text-sm font-semibold text-white">
-                {TRUST_POINTS.map((point) => (
+                {HERO_HIGHLIGHTS.map((point) => (
                   <li key={point} className="flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#FDB913] shrink-0" />
                     <span>{point}</span>
@@ -290,15 +225,15 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Quick Trust Strip */}
+        {/* Quick Trust Strip (Single Source for 191 Moves, 3 Years & 10-Person Crew) */}
         <section aria-label="Key Facts" className="border-b border-slate-200 bg-white py-6">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-4">
-              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">191 Moves</p>
+              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">{SITE_CONFIG.completedMoves} Moves</p>
               <p className="text-xs text-slate-600 mt-0.5">Local, same-building &amp; long-distance</p>
             </div>
             <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-4">
-              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">Since 2023 (3 Yrs)</p>
+              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">Since {SITE_CONFIG.foundingYear} ({SITE_CONFIG.yearsExperience} Yrs)</p>
               <p className="text-xs text-slate-600 mt-0.5">Operating in Naivasha &amp; Kenya corridors</p>
             </div>
             <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-4">
@@ -306,13 +241,13 @@ export default function HomePage() {
               <p className="text-xs text-slate-600 mt-0.5">8 men &amp; 2 women for full care</p>
             </div>
             <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-4">
-              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">Mon-Sat - 24/7</p>
+              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">Mon-Sat, 24 Hours</p>
               <p className="text-xs text-slate-600 mt-0.5">Pickups, moving trucks &amp; hydraulic flatbeds</p>
             </div>
           </div>
         </section>
 
-        {/* Services Section */}
+        {/* Services Section with Dedicated Service Landing Page Links */}
         <section id="services" className="py-12 sm:py-16 mx-auto max-w-6xl px-4 sm:px-6">
           <div className="max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
@@ -324,11 +259,11 @@ export default function HomePage() {
           </div>
 
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {SERVICES.map((service) => {
-              const Icon = service.icon;
+            {SERVICE_LANDING_PAGES.map((service) => {
+              const Icon = SERVICE_ICONS[service.slug] || Truck;
               return (
                 <article
-                  key={service.title}
+                  key={service.slug}
                   className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs flex flex-col"
                 >
                   <img
@@ -343,14 +278,14 @@ export default function HomePage() {
                       </div>
                       <h3 className="mt-3 text-base font-bold text-[#1E4976]">{service.title}</h3>
                       <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                        {service.description}
+                        {service.shortDescription}
                       </p>
                     </div>
                     <Link
-                      href={service.href}
-                      className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] hover:text-[#b45309]"
+                      href={`/services/${service.slug}`}
+                      className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] underline decoration-[#1E4976]/30 underline-offset-4 hover:text-[#b45309]"
                     >
-                      Explore service -&gt;
+                      {service.linkLabel}
                     </Link>
                   </div>
                 </article>
@@ -424,7 +359,7 @@ export default function HomePage() {
               Local Advantage
             </p>
             <h2 className="text-2xl font-extrabold text-[#1E4976]">
-              Why Choose Swift Relocation Movers
+              Why Choose {SITE_CONFIG.businessName}
             </h2>
             <ul className="space-y-2.5 text-sm text-slate-700">
               {WHY_CHOOSE_US.map((reason) => (
@@ -437,7 +372,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Areas Served & Pricing Guidance */}
+        {/* Areas Served (Real Links Only for Built Pages) & Pricing Guidance */}
         <section id="coverage" className="border-y border-slate-200 bg-white py-12 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-7 space-y-5">
@@ -448,34 +383,37 @@ export default function HomePage() {
                 Naivasha Estates &amp; Two-Way Kenya Routes
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed">
-                We operate across Naivasha estates and two-way routes between Naivasha and towns across Kenya:
+                Explore local moving coverage across Naivasha estates or select a two-way corridor below:
               </p>
 
-              <div>
+              <div className="space-y-2.5">
                 <h3 className="text-sm font-extrabold text-[#1E4976]">Naivasha Estates &amp; Areas</h3>
-                <div className="mt-2.5 flex flex-wrap gap-2">
-                  {NAIVASHA_ESTATES.map((estate) => (
+                <div className="flex flex-wrap gap-2">
+                  {LINKED_NAIVASHA_AREAS.map((area) => (
                     <Link
-                      key={estate.name}
-                      href={estate.href}
-                      className="inline-flex min-h-[44px] items-center rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs font-bold text-[#1E4976] hover:bg-slate-100"
+                      key={area.slug}
+                      href={`/areas/${area.slug}`}
+                      className="inline-flex min-h-[44px] items-center rounded-xl border border-[#1E4976]/25 bg-slate-50 px-3.5 py-2 text-xs font-bold text-[#1E4976] underline decoration-[#1E4976]/30 underline-offset-4 hover:bg-slate-100"
                     >
-                      {estate.name}
+                      {area.name}
                     </Link>
                   ))}
                 </div>
+                <p className="text-xs text-slate-600 pt-1">
+                  Also serving: {ADDITIONAL_NAIVASHA_AREAS.join(", ")}.
+                </p>
               </div>
 
-              <div>
-                <h3 className="text-sm font-extrabold text-[#1E4976]">Key Two-Way Corridors</h3>
-                <div className="mt-2.5 flex flex-wrap gap-2">
-                  {CORRIDOR_ROUTES.map((route) => (
+              <div className="space-y-2.5">
+                <h3 className="text-sm font-extrabold text-[#1E4976]">Two-Way Relocation Corridors</h3>
+                <div className="flex flex-wrap gap-2">
+                  {CORRIDORS.map((route) => (
                     <Link
-                      key={route.href}
-                      href={route.href}
-                      className="inline-flex min-h-[44px] items-center rounded-xl border border-[#1E4976]/20 bg-[#1E4976]/5 px-3.5 py-2 text-xs font-bold text-[#1E4976] hover:bg-[#1E4976]/10"
+                      key={route.slug}
+                      href={`/${route.slug}`}
+                      className="inline-flex min-h-[44px] items-center rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-3.5 py-2 text-xs font-bold text-[#1E4976] underline decoration-[#1E4976]/30 underline-offset-4 hover:bg-[#1E4976]/10"
                     >
-                      {route.name}
+                      {route.label}
                     </Link>
                   ))}
                 </div>
@@ -500,9 +438,9 @@ export default function HomePage() {
               <div className="pt-2">
                 <Link
                   href="/contact"
-                  className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] hover:text-[#b45309]"
+                  className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] underline decoration-[#1E4976]/30 underline-offset-4 hover:text-[#b45309]"
                 >
-                  Open Detailed Quote -&gt;
+                  Open Detailed Quote
                 </Link>
               </div>
             </div>
@@ -543,31 +481,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Google Business Profile Reviews Link */}
-        <section aria-label="Customer Reviews" className="border-t border-slate-200 bg-white py-10">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-            <div className="space-y-1">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
-                Verified Customer Feedback
-              </p>
-              <h2 className="text-xl font-extrabold text-[#1E4976]">
-                Read Customer Reviews on Our Google Business Profile
-              </h2>
-              <p className="text-sm text-slate-600">
-                Check real feedback from customers who moved or transported containers and goods with Swift Relocation Movers.
-              </p>
-            </div>
-            <a
-              href="https://share.google/QugVQnZVMZXYPfFPY"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-4 py-2.5 text-sm font-bold text-[#1E4976] hover:bg-[#1E4976]/10 whitespace-nowrap"
-            >
-              <span>Read Google Reviews</span>
-              <ExternalLink className="h-4 w-4" />
-            </a>
-          </div>
-        </section>
+        <GoogleReviewsSection />
 
         {/* FAQ Section */}
         <section id="faq" className="border-t border-slate-200 bg-slate-50 py-12 sm:py-16">
@@ -595,18 +509,18 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Final Call to Action */}
+        {/* Final Call to Action (No Repeated Crew Size / Move Count) */}
         <section className="bg-[#1E4976] text-white py-12">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
             <div className="space-y-1.5 max-w-2xl">
               <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">
-                Mon-Sat 24/7 Dispatch - {PHONE_DISPLAY}
+                {SITE_CONFIG.hoursLabel} &bull; {SITE_CONFIG.phoneDisplay}
               </p>
               <h2 className="text-2xl sm:text-3xl font-extrabold">
                 Need Itemized Planning or a Custom Truck &amp; Crew Setup?
               </h2>
               <p className="text-sm text-slate-200">
-                Serving Naivasha and two-way routes across Kenya with a 10-person crew (8 men, 2 women) and pickups, moving trucks, and flatbeds with hydraulic lifts for container transport.
+                Serving Naivasha and two-way routes across Kenya with pickups, moving trucks, and flatbeds with hydraulic lifts for container transport.
               </p>
             </div>
 
