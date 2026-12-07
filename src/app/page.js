@@ -156,7 +156,7 @@ const FAQS = [
   },
   {
     q: "What payment methods do you accept?",
-    a: `Confirm payment options directly with our team when booking via ${SITE_CONFIG.phoneDisplay} or WhatsApp so everything is clear before move day.`
+    a: `We accept M-Pesa. Confirm payment details with our team when booking via ${SITE_CONFIG.phoneDisplay} or WhatsApp before move day.`
   }
 ];
 
@@ -206,10 +206,9 @@ export default function HomePage() {
                 House Movers in Naivasha: Packing, Moving, Arranging &amp; Furniture Transport
               </h1>
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed">
-                Stress-free house moving with full room arranging across your kitchen, sitting
-                area, and bedrooms - including spreading beds and fitting curtains - plus
-                same-building shifts, shop furniture delivery, packing and wrapping, and
-                container transport via flatbeds with hydraulic lifts across Naivasha and Kenya.
+                Stress-free house moving, packing, room arranging, and furniture or container
+                transport in Naivasha and across Kenya. Book local shifts or two-way trips
+                with a team that handles the heavy work and room setup.
               </p>
 
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs sm:text-sm font-semibold text-white">

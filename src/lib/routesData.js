@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   yearsExperience: 3,
   completedMoves: 191,
   crewSummary: "10-person crew (8 men, 2 women)",
-  hoursLabel: "Open Monday to Saturday, 24 hours"
+  hoursLabel: "Monday to Saturday, 24 hours"
 };
 
 export const CORRIDORS = [
