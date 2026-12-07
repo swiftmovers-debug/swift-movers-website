@@ -1,5 +1,6 @@
 import crypto from "node:crypto";
 import { NextResponse } from "next/server";
+import nodemailer from "nodemailer";
 import { connectToDatabase } from "@/lib/mongodb";
 import Inquiry from "@/models/Inquiry";
 
@@ -373,11 +374,16 @@ async function sendOptionalEmailAlert(inquiryDoc) {
   const alertTo = process.env.ALERT_EMAIL_TO?.trim();
 
   if (!smtpHost || !smtpUser || !smtpPass || !alertTo) {
+    console.warn("SMTP alert skipped - missing env vars:", {
+      hasHost: Boolean(smtpHost),
+      hasUser: Boolean(smtpUser),
+      hasPass: Boolean(smtpPass),
+      hasAlertTo: Boolean(alertTo)
+    });
     return;
   }
 
-  const loadMailer = new Function("m", "return import(m);");
-  const nodemailer = await loadMailer("nodemailer");
+  
   const transporter = nodemailer.createTransport({
     host: smtpHost,
     port: smtpPort,
