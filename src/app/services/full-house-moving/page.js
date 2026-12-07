@@ -2,7 +2,7 @@ import Link from "next/link";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import InquiryForm from "@/components/InquiryForm";
-import { SERVICE_LANDING_PAGES, LINKED_NAIVASHA_AREAS, CORRIDORS, SITE_CONFIG } from "@/lib/routesData";
+import { SERVICE_LANDING_PAGES, FEATURED_ESTATE_PAGES, CORRIDORS, SITE_CONFIG } from "@/lib/routesData";
 
 const SLUG = "full-house-moving";
 const service = SERVICE_LANDING_PAGES.find((item) => item.slug === SLUG) || SERVICE_LANDING_PAGES[0];
@@ -69,7 +69,7 @@ export default function ServiceDetailPage() {
             <div>
               <h2 className="text-lg font-extrabold text-[#1E4976]">Naivasha Estates Served</h2>
               <div className="mt-2 flex flex-wrap gap-2">
-                {LINKED_NAIVASHA_AREAS.slice(0, 6).map((area) => (
+                {FEATURED_ESTATE_PAGES.map((area) => (
                   <Link
                     key={area.slug}
                     href={`/areas/${area.slug}`}

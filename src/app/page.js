@@ -17,8 +17,8 @@ import GoogleReviewsSection from "@/components/GoogleReviewsSection";
 import {
   SITE_CONFIG,
   CORRIDORS,
-  LINKED_NAIVASHA_AREAS,
-  ADDITIONAL_NAIVASHA_AREAS,
+  FEATURED_ESTATE_PAGES,
+  GENERAL_NAIVASHA_AREAS,
   SERVICE_LANDING_PAGES
 } from "@/lib/routesData";
 
@@ -386,22 +386,31 @@ export default function HomePage() {
                 Explore local moving coverage across Naivasha estates or select a two-way corridor below:
               </p>
 
-              <div className="space-y-2.5">
-                <h3 className="text-sm font-extrabold text-[#1E4976]">Naivasha Estates &amp; Areas</h3>
+              <div className="space-y-3">
+                <h3 className="text-sm font-extrabold text-[#1E4976]">Featured Naivasha Estates</h3>
                 <div className="flex flex-wrap gap-2">
-                  {LINKED_NAIVASHA_AREAS.map((area) => (
+                  {FEATURED_ESTATE_PAGES.map((estate) => (
                     <Link
-                      key={area.slug}
-                      href={`/areas/${area.slug}`}
+                      key={estate.slug}
+                      href={`/areas/${estate.slug}`}
                       className="inline-flex min-h-[44px] items-center rounded-xl border border-[#1E4976]/25 bg-slate-50 px-3.5 py-2 text-xs font-bold text-[#1E4976] underline decoration-[#1E4976]/30 underline-offset-4 hover:bg-slate-100"
                     >
-                      {area.name}
+                      {estate.name}
                     </Link>
                   ))}
                 </div>
-                <p className="text-xs text-slate-600 pt-1">
-                  Also serving: {ADDITIONAL_NAIVASHA_AREAS.join(", ")}.
-                </p>
+
+                <h3 className="text-sm font-extrabold text-[#1E4976] pt-1">Naivasha Areas Covered</h3>
+                <div className="flex flex-wrap gap-1.5">
+                  {GENERAL_NAIVASHA_AREAS.map((areaName) => (
+                    <span
+                      key={areaName}
+                      className="inline-flex items-center rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700"
+                    >
+                      {areaName}
+                    </span>
+                  ))}
+                </div>
               </div>
 
               <div className="space-y-2.5">

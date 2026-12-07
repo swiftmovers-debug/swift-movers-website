@@ -75,70 +75,64 @@ export const CORRIDORS = [
   }
 ];
 
-export const LINKED_NAIVASHA_AREAS = [
+// Dedicated pages only for distinct gated/executive residential communities
+export const FEATURED_ESTATE_PAGES = [
   {
-    slug: "lake-view",
-    name: "Lake View",
-    summary: "Full house moving, protective wrapping, and furniture transport across Lake View, Naivasha."
+    slug: "green-park",
+    name: "Green Park",
+    headline: "White-Glove House Moving in Green Park, Naivasha",
+    summary:
+      "Full-service packing, protective wrapping, and discreet villa relocation in Green Park Estate, Naivasha, plus two-way moves between Green Park and Nairobi or Nakuru.",
+    highlights: [
+      "Full-home protective wrapping for high-value furniture, glass dining sets, art, and large-screen TVs",
+      "Coordinated gate clearance and closed-body truck scheduling for Green Park Estate",
+      "Complete room setup including bed assembly, curtain hanging, and organized kitchen/wardrobe placement",
+      "Direct two-way relocations between Green Park, Nairobi (Karen, Runda, Westlands, Lavington), and Nakuru"
+    ]
   },
   {
-    slug: "milimani",
-    name: "Milimani",
-    summary: "Careful residential, maisonette, and compound relocations in Milimani, Naivasha."
+    slug: "panda",
+    name: "Panda",
+    headline: "Executive Home & Compound Moving in Panda, Naivasha",
+    summary:
+      "Tailored house moving, full packing, and furniture transport for homes and compounds in Panda, Naivasha, with careful handling and room-by-room arrangement.",
+    highlights: [
+      "Multi-layer wrapping and crating for delicate appliances, leather/fabric sofa sets, and glass items",
+      "Organized loading and offloading for multi-bedroom homes, townhouses, and private compounds",
+      "Disassembly and reassembly of beds, wardrobes, and modular furniture",
+      "Two-way highway moves between Panda, Naivasha and Nairobi, Nakuru, or anywhere in Kenya"
+    ]
   },
   {
-    slug: "mirera",
-    name: "Mirera",
-    summary: "Apartment shifts, household packing, and two-way highway dispatch in Mirera, Naivasha."
-  },
-  {
-    slug: "karagita",
-    name: "Karagita",
-    summary: "Reliable house moving and shop furniture delivery in Karagita, Naivasha."
-  },
-  {
-    slug: "kayole",
-    name: "Kayole",
-    summary: "Bedsitter, apartment, and family home moving across Kayole, Naivasha."
-  },
-  {
-    slug: "kihoto",
-    name: "Kihoto",
-    summary: "Organized apartment and household moves in Kihoto, Naivasha."
-  },
-  {
-    slug: "longonot",
-    name: "Longonot",
-    summary: "Local relocations and highway corridor dispatch in Longonot, Naivasha."
-  },
-  {
-    slug: "kanjo",
-    name: "Kanjo",
-    summary: "Household moving and furniture transport in Kanjo, Naivasha."
-  },
-  {
-    slug: "maili-mbili",
-    name: "Maili Mbili",
-    summary: "Residential moves and transport along Maili Mbili, Naivasha."
-  },
-  {
-    slug: "musaka",
-    name: "Musaka",
-    summary: "Careful home moving and furniture delivery in Musaka, Naivasha."
-  },
-  {
-    slug: "high-peak",
-    name: "High Peak",
-    summary: "Residential moving and transport services in High Peak, Naivasha."
+    slug: "villa-view",
+    name: "Villa View",
+    headline: "Full-Service House Relocation in Villa View, Naivasha",
+    summary:
+      "Careful packing, wrapping, furniture transport, and complete room setup for homes in Villa View, Naivasha, as well as two-way relocations across Kenya.",
+    highlights: [
+      "Floor, wall, and doorway protection during loading and offloading in Villa View residences",
+      "Dedicated protective wrapping for electronics, glassware, mattresses, and newly purchased shop furniture",
+      "Full room arrangement on arrival so your home is settled the same day",
+      "Two-way moves between Villa View, Naivasha and Nairobi, Nakuru, Kiambu, and other towns"
+    ]
   }
 ];
 
-// Additional Naivasha areas without standalone pages yet (rendered as plain badges, never self-anchors)
-export const ADDITIONAL_NAIVASHA_AREAS = [
+// General Naivasha estates and areas covered without separate doorway pages
+export const GENERAL_NAIVASHA_AREAS = [
+  "Lake View",
+  "Milimani",
+  "Mirera",
+  "Karagita",
+  "Kayole",
+  "Kihoto",
+  "Longonot",
+  "Kanjo",
+  "Maili Mbili",
+  "Musaka",
+  "High Peak",
   "Naivasha Town",
   "Moi South Lake",
-  "Green Park",
-  "Panda",
   "Industrial Area",
   "North Lake",
   "Kabati",

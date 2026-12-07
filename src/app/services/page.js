@@ -15,7 +15,7 @@ import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
 export const metadata = {
-  title: "Moving Services | To & From Naivasha & Anywhere in Kenya — Swift Movers",
+  title: "Moving Services | To & From Naivasha & Anywhere in Kenya â€” Swift Movers",
   description:
     "Swift Relocation Movers services to and from Naivasha and across Kenya: wrapping, packing, loading, transport, unloading, unpacking, and room arranging including curtain fitting, kitchen setup, spreading beds, and closet arrangement."
 };
@@ -154,7 +154,7 @@ export default function ServicesPage() {
         name: "Do you move people from other towns in Kenya into Naivasha?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. We handle moves both ways—from anywhere in Kenya (including Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, and surrounding towns) into Naivasha, as well as from Naivasha to any destination nationwide."
+          text: "Yes. We handle moves both waysâ€”from anywhere in Kenya (including Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, and surrounding towns) into Naivasha, as well as from Naivasha to any destination nationwide."
         }
       },
       {
@@ -182,9 +182,9 @@ export default function ServicesPage() {
 
       <main className="flex-1">
         <HeroWithFloatingQuote
-          badgeText="To & From Naivasha • Anywhere in Kenya"
+          badgeText="To & From Naivasha â€¢ Anywhere in Kenya"
           title="Wrapping, Packing, Transport & Full Room Arranging"
-          subtitle="Moving within Naivasha, from Naivasha to any town in Kenya, or relocating from anywhere in the country into Naivasha—we handle wrapping, packing, loading, transport, unloading, unpacking, and full room setup."
+          subtitle="Moving within Naivasha, from Naivasha to any town in Kenya, or relocating from anywhere in the country into Naivashaâ€”we handle wrapping, packing, loading, transport, unloading, unpacking, and full room setup."
           heroImage="/Images/Swift Movers Packaging.jpeg"
           heroAlt="Swift Relocation Movers packing and protecting household goods"
           fullFormAnchor="#services-quote-form"
@@ -298,25 +298,25 @@ export default function ServicesPage() {
                 href="/naivasha-to-nairobi-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ↔ Nairobi <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha â†” Nairobi <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-nakuru-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ↔ Nakuru <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha â†” Nakuru <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-ruiru-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ↔ Ruiru <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha â†” Ruiru <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-kiambu-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ↔ Kiambu <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha â†” Kiambu <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
           </div>
@@ -331,7 +331,7 @@ export default function ServicesPage() {
               Moving To or From Naivasha? Tell Us Your Details
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Enter your pickup town or estate, drop-off location, and notes on wrapping, packing, unloading, curtain fitting, kitchen arrangement, bed spreading, or closet setup—then send straight to WhatsApp with photos or video if helpful.
+              Enter your pickup town or estate, drop-off location, and notes on wrapping, packing, unloading, curtain fitting, kitchen arrangement, bed spreading, or closet setupâ€”then send straight to WhatsApp with photos or video if helpful.
             </p>
           </div>
           <div className="lg:col-span-7">
