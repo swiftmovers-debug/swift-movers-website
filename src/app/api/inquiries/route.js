@@ -1,6 +1,5 @@
-﻿import crypto from "node:crypto";
+import crypto from "node:crypto";
 import { NextResponse } from "next/server";
-import nodemailer from "nodemailer";
 import { connectToDatabase } from "@/lib/mongodb";
 import Inquiry from "@/models/Inquiry";
 
@@ -91,10 +90,32 @@ function formatWhatsAppPhone(raw) {
   return digits;
 }
 
+function formatPreferredDateLabel(rawDate) {
+  if (!rawDate) return "Flexible / Not specified";
+  if (typeof rawDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(rawDate.trim())) {
+    const [y, m, d] = rawDate.trim().split("-").map(Number);
+    const utcDate = new Date(Date.UTC(y, m - 1, d));
+    return utcDate.toLocaleDateString("en-KE", {
+      timeZone: "Africa/Nairobi",
+      weekday: "short",
+      year: "numeric",
+      month: "short",
+      day: "numeric"
+    });
+  }
+  const parsed = new Date(rawDate);
+  if (Number.isNaN(parsed.getTime())) return "Flexible / Not specified";
+  return parsed.toLocaleDateString("en-KE", {
+    timeZone: "Africa/Nairobi",
+    weekday: "short",
+    year: "numeric",
+    month: "short",
+    day: "numeric"
+  });
+}
+
 function buildInquirySummaryLines(inquiryDoc) {
-  const formattedDate = inquiryDoc.preferredDate
-    ? new Date(inquiryDoc.preferredDate).toISOString().slice(0, 10)
-    : "Not specified";
+  const formattedDate = formatPreferredDateLabel(inquiryDoc.preferredDate);
 
   return [
     `New Swift Relocation Movers Inquiry: ${inquiryDoc.referenceCode}`,
@@ -146,14 +167,7 @@ function formatCategoryLabel(moveCategory) {
 }
 
 function buildInquiryEmailHtml(inquiryDoc) {
-  const formattedDate = inquiryDoc.preferredDate
-    ? new Date(inquiryDoc.preferredDate).toLocaleDateString("en-KE", {
-        weekday: "short",
-        year: "numeric",
-        month: "short",
-        day: "numeric"
-      })
-    : "Flexible / Not specified";
+  const formattedDate = formatPreferredDateLabel(inquiryDoc.preferredDate);
 
   const submittedAt = new Date(inquiryDoc.createdAt || Date.now()).toLocaleString("en-KE", {
     timeZone: "Africa/Nairobi",
@@ -168,7 +182,7 @@ function buildInquiryEmailHtml(inquiryDoc) {
   const waLink = `https://wa.me/${waDigits}?text=${waGreeting}`;
   const telDigits = String(inquiryDoc.phone || "").replace(/[^\d+]/g, "");
 
-  const serviceDisplay = `${formatServiceLabel(inquiryDoc.serviceType)} — ${formatCategoryLabel(inquiryDoc.moveCategory)}`;
+  const serviceDisplay = `${formatServiceLabel(inquiryDoc.serviceType)} - ${formatCategoryLabel(inquiryDoc.moveCategory)}`;
   const pickupDisplay = `${inquiryDoc.pickupLocation}${inquiryDoc.pickupFloor ? ` (${inquiryDoc.pickupFloor})` : ""}`;
   const dropoffDisplay = inquiryDoc.dropoffLocation
     ? `${inquiryDoc.dropoffLocation}${inquiryDoc.dropoffFloor ? ` (${inquiryDoc.dropoffFloor})` : ""}`
@@ -233,7 +247,6 @@ function buildInquiryEmailHtml(inquiryDoc) {
     <tr>
       <td align="center">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background-color:#ffffff;border-radius:14px;overflow:hidden;border:1px solid #e2e8f0;">
-          <!-- Header -->
           <tr>
             <td style="background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);padding:22px 24px;color:#ffffff;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
@@ -259,7 +272,6 @@ function buildInquiryEmailHtml(inquiryDoc) {
             </td>
           </tr>
 
-          <!-- Quick Action Bar -->
           <tr>
             <td style="background-color:#f8fafc;padding:16px 24px;border-bottom:1px solid #e2e8f0;">
               <table role="presentation" cellpadding="0" cellspacing="0">
@@ -279,10 +291,8 @@ function buildInquiryEmailHtml(inquiryDoc) {
             </td>
           </tr>
 
-          <!-- Main Body -->
           <tr>
             <td style="padding:22px 24px;">
-              <!-- Client Details -->
               <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#1d4ed8;margin-bottom:8px;">
                 Client Contact
               </div>
@@ -301,7 +311,6 @@ function buildInquiryEmailHtml(inquiryDoc) {
                 </tr>
               </table>
 
-              <!-- Move & Route -->
               <div style="margin-top:20px;padding-top:16px;border-top:1px solid #e2e8f0;">
                 <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#1d4ed8;margin-bottom:8px;">
                   Service &amp; Route Details
@@ -332,7 +341,6 @@ function buildInquiryEmailHtml(inquiryDoc) {
 
               ${inventorySection}
 
-              <!-- Notes -->
               <div style="margin-top:20px;padding-top:16px;border-top:1px solid #e2e8f0;">
                 <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#1d4ed8;margin-bottom:8px;">
                   Additional Notes
@@ -344,7 +352,6 @@ function buildInquiryEmailHtml(inquiryDoc) {
             </td>
           </tr>
 
-          <!-- Footer -->
           <tr>
             <td style="background-color:#f8fafc;padding:14px 24px;border-top:1px solid #e2e8f0;font-size:12px;color:#64748b;text-align:center;">
               Swift Relocation Movers &bull; Naivasha, Kenya &bull; Saved in MongoDB Atlas (${escapeHtml(inquiryDoc.referenceCode)})
@@ -383,7 +390,7 @@ async function sendOptionalEmailAlert(inquiryDoc) {
   await transporter.sendMail({
     from: `"Swift Movers Inquiries" <${smtpUser}>`,
     to: alertTo,
-    subject: `[${inquiryDoc.referenceCode}] New Inquiry — ${inquiryDoc.fullName} (${inquiryDoc.pickupLocation})`,
+    subject: `[${inquiryDoc.referenceCode}] New Inquiry - ${inquiryDoc.fullName} (${inquiryDoc.pickupLocation})`,
     text: lines.join("\n"),
     ...(inquiryDoc.email ? { replyTo: inquiryDoc.email } : {}),
     html: buildInquiryEmailHtml(inquiryDoc)
@@ -393,6 +400,7 @@ async function sendOptionalEmailAlert(inquiryDoc) {
 async function sendOptionalWhatsAppAlert(inquiryDoc) {
   const recipient = formatWhatsAppPhone(process.env.WHATSAPP_ALERT_TO || DEFAULT_WHATSAPP_TO);
   const summaryText = buildInquirySummaryLines(inquiryDoc).join("\n");
+  const provider = (process.env.WHATSAPP_PROVIDER || "").trim().toLowerCase();
 
   const metaToken = process.env.WHATSAPP_TOKEN;
   const phoneNumberId = process.env.WHATSAPP_PHONE_NUMBER_ID;
@@ -502,7 +510,6 @@ export async function POST(request) {
     );
   }
 
-  // Honeypot check
   const honeypot = cleanText(body?.companyWebsite || body?.website || "", 120);
   if (honeypot) {
     return NextResponse.json(
@@ -633,5 +640,3 @@ export async function POST(request) {
     );
   }
 }
-
-
