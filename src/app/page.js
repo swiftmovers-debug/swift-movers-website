@@ -124,7 +124,7 @@ const PRICING_FACTORS = [
 const FAQS = [
   {
     q: "How much does it cost to move house in Naivasha?",
-    a: "Pricing depends on home size, floor/stair access, distance within Naivasha, wrapping/packing needs, and required vehicle size. Use Quick Instant Quote or open Detailed Quote with your trip details for an accurate estimate."
+    a: "Pricing depends on home size, floor/stair access, distance within Naivasha, wrapping/packing needs, and required vehicle size. Use Get a Quote or open Detailed Quote with your trip details for an accurate estimate."
   },
   {
     q: "Do you disassemble and assemble furniture?",
@@ -538,7 +538,7 @@ export default function HomePage() {
                 href="#quick-quote"
                 className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-5 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors"
               >
-                Quick Instant Quote
+                Get a Quote
               </a>
               <Link
                 href="/contact"

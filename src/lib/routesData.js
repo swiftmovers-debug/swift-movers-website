@@ -1,5 +1,6 @@
 export const SITE_CONFIG = {
   businessName: "Swift Relocation Movers",
+  shortName: "Swift Movers",
   domain: "https://swiftmovers.co.ke",
   phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913",
   phoneInternational: "+254113769913",
@@ -8,6 +9,11 @@ export const SITE_CONFIG = {
   foundingYear: "2023",
   yearsExperience: 3,
   completedMoves: 191,
+  estateMoves: {
+    greenPark: 7,
+    villaView: 23,
+    panda: 13
+  },
   crewSummary: "10-person crew (8 men, 2 women)",
   hoursLabel: "Monday to Saturday, 24 hours"
 };
@@ -75,50 +81,149 @@ export const CORRIDORS = [
   }
 ];
 
-// Dedicated pages only for distinct gated/executive residential communities
+const SHARED_GATE_PASS_PARAGRAPHS = [
+  "Our truck needs a gate pass to enter __ESTATE__. The client approves the gate pass and confirms our arrival with the security officer before move day. At the gate, the pass, permit and security check takes about 5 minutes, and our entry and exit times are recorded. Send us your move date and preferred arrival time, and let the security officer know we're coming, so the truck isn't held at the gate."
+];
+
+const SHARED_GATE_FAQS = [
+  {
+    q: "Do I need a gate pass for the moving truck?",
+    a: "Yes. You, as the client, approve the gate pass and inform the security officer in advance. We handle the rest on arrival."
+  },
+  {
+    q: "How long does gate clearance take?",
+    a: "About 5 minutes for the pass, permit and security check. Entry and exit times are recorded."
+  }
+];
+
 export const FEATURED_ESTATE_PAGES = [
   {
     slug: "green-park",
     name: "Green Park",
-    headline: "White-Glove House Moving in Green Park, Naivasha",
-    summary:
-      "Full-service packing, protective wrapping, and discreet villa relocation in Green Park Estate, Naivasha, plus two-way moves between Green Park and Nairobi or Nakuru.",
-    highlights: [
-      "Full-home protective wrapping for high-value furniture, glass dining sets, art, and large-screen TVs",
-      "Coordinated gate clearance and closed-body truck scheduling for Green Park Estate",
-      "Complete room setup including bed assembly, curtain hanging, and organized kitchen/wardrobe placement",
-      "Direct two-way relocations between Green Park, Nairobi (Karen, Runda, Westlands, Lavington), and Nakuru"
-    ]
-  },
-  {
-    slug: "panda",
-    name: "Panda",
-    headline: "Executive Home & Compound Moving in Panda, Naivasha",
-    summary:
-      "Tailored house moving, full packing, and furniture transport for homes and compounds in Panda, Naivasha, with careful handling and room-by-room arrangement.",
-    highlights: [
-      "Multi-layer wrapping and crating for delicate appliances, leather/fabric sofa sets, and glass items",
-      "Organized loading and offloading for multi-bedroom homes, townhouses, and private compounds",
-      "Disassembly and reassembly of beds, wardrobes, and modular furniture",
-      "Two-way highway moves between Panda, Naivasha and Nairobi, Nakuru, or anywhere in Kenya"
-    ]
+    moveCount: SITE_CONFIG.estateMoves.greenPark,
+    metaTitle: "House Movers in Green Park, Naivasha | Swift Movers",
+    metaDescription:
+      "House movers in Green Park, Naivasha for bungalows, guest houses and mansionettes. Packing, loading, assembly and room setup. Call 0113 769 913.",
+    h1: "House Movers in Green Park, Naivasha",
+    subheading:
+      "Careful packing, protective wrapping and full room setup for homes in Green Park.",
+    intro:
+      "Moving in or out of Green Park? Swift Relocation Movers handles the whole job: packing, disassembly, loading, transport, offloading, reassembly and arranging your rooms. We've completed 7 moves in Green Park and plan each one around the estate's gate pass process.",
+    whatWeHandle: [
+      "Moves for bungalows, guest houses and mansionettes",
+      "Protective wrapping for glass dining tables, TVs, art, mattresses and other high-value items",
+      "Bed, wardrobe and modular furniture disassembly and reassembly",
+      "Room setup on arrival: beds spread, curtains hung, kitchen and wardrobe organised",
+      "Delivery of newly bought shop furniture to your Green Park home",
+      "Two-way moves between Green Park and Nairobi, Nakuru and other towns"
+    ],
+    gatePassParagraphs: [
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Green Park"),
+      "When you request a quote, tell us the number of rooms, floors and stairs, and any large items such as sofa sets, so we send the right vehicle and crew."
+    ],
+    faqs: [
+      {
+        q: "How much does it cost to move house in Green Park?",
+        a: "The price depends on house size, floors and stairs, distance, packing needs and the vehicle required. Send your details and we'll quote before move day."
+      },
+      SHARED_GATE_FAQS[0],
+      SHARED_GATE_FAQS[1],
+      {
+        q: "Can you move furniture only?",
+        a: "Yes, single items or selected furniture, including shop purchases."
+      },
+      {
+        q: "Do you move from Green Park to Nairobi?",
+        a: "Yes. We run two-way routes between Naivasha and Nairobi."
+      }
+    ],
+    ctaText: "Call or WhatsApp 0113 769 913 for a free quote in Green Park."
   },
   {
     slug: "villa-view",
     name: "Villa View",
-    headline: "Full-Service House Relocation in Villa View, Naivasha",
-    summary:
-      "Careful packing, wrapping, furniture transport, and complete room setup for homes in Villa View, Naivasha, as well as two-way relocations across Kenya.",
-    highlights: [
-      "Floor, wall, and doorway protection during loading and offloading in Villa View residences",
-      "Dedicated protective wrapping for electronics, glassware, mattresses, and newly purchased shop furniture",
-      "Full room arrangement on arrival so your home is settled the same day",
-      "Two-way moves between Villa View, Naivasha and Nairobi, Nakuru, Kiambu, and other towns"
-    ]
+    moveCount: SITE_CONFIG.estateMoves.villaView,
+    metaTitle: "House Movers in Villa View, Naivasha | Swift Movers",
+    metaDescription:
+      "Villa View house movers in Naivasha with 23 moves done. Packing, wrapping, furniture transport and room setup. Call 0113 769 913.",
+    h1: "House Movers in Villa View, Naivasha",
+    subheading:
+      "Floor and doorway protection, careful handling, and your rooms arranged on arrival.",
+    intro:
+      "Swift Relocation Movers has completed 23 moves in Villa View. We pack and wrap your belongings, protect floors, walls and doorways during loading, transport everything safely, and arrange your rooms at the other end.",
+    whatWeHandle: [
+      "Moves for bungalows, guest houses and mansionettes",
+      "Floor, wall and doorway protection during loading and offloading",
+      "Wrapping for electronics, glassware, mattresses and new shop furniture",
+      "Disassembly and reassembly of beds, wardrobes and other furniture",
+      "Full room arrangement on arrival",
+      "Moves within Villa View, to other Naivasha estates, or to Nairobi, Nakuru, Kiambu and other towns"
+    ],
+    gatePassParagraphs: [
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Villa View"),
+      "The earlier you share your floor levels, stairs and large items, the better we can match the vehicle and crew."
+    ],
+    faqs: [
+      {
+        q: "How much does it cost to move house in Villa View?",
+        a: "It depends on size, floors, distance, packing and vehicle. Share your details and we'll confirm a quote."
+      },
+      {
+        q: "Do you protect floors and walls?",
+        a: "Yes, floors, walls and doorways during loading and offloading."
+      },
+      {
+        q: "Can you deliver furniture I bought from a shop?",
+        a: "Yes. We wrap, transport and place it in the right room."
+      },
+      SHARED_GATE_FAQS[0],
+      SHARED_GATE_FAQS[1]
+    ],
+    ctaText: "Moving in or out of Villa View? Call or WhatsApp 0113 769 913."
+  },
+  {
+    slug: "panda",
+    name: "Panda",
+    moveCount: SITE_CONFIG.estateMoves.panda,
+    metaTitle: "House Movers in Panda, Naivasha | Swift Movers",
+    metaDescription:
+      "House movers in Panda, Naivasha for bungalows, guest houses and mansionettes. 13 moves done. Call 0113 769 913.",
+    h1: "House Movers in Panda, Naivasha",
+    subheading:
+      "Full packing, careful loading and room-by-room setup for homes in Panda.",
+    intro:
+      "Looking for movers in Panda, Naivasha? We've completed 13 moves in Panda, covering bungalows, guest houses and mansionettes. Our crew wraps, disassembles, loads, transports, offloads and sets up each room, whether you're moving within Panda or across Kenya.",
+    whatWeHandle: [
+      "Multi-layer wrapping for appliances, leather and fabric sofas, and glass items",
+      "Disassembly and reassembly of beds, wardrobes and modular furniture",
+      "Same-compound and same-building moves",
+      "Delivery of newly bought furniture",
+      "Two-way highway moves to Nairobi, Nakuru and other towns"
+    ],
+    gatePassParagraphs: [
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Panda"),
+      "For homes with several rooms, tell us the room count, floors and large items so we plan the right crew size."
+    ],
+    faqs: [
+      {
+        q: "How much does it cost to move house in Panda?",
+        a: "It depends on size, stairs, distance, packing and vehicle. We confirm a quote before move day."
+      },
+      {
+        q: "Do you disassemble and assemble furniture?",
+        a: "Yes, beds, wardrobes and modular furniture."
+      },
+      {
+        q: "Can you move me out of Naivasha from Panda?",
+        a: "Yes. We cover Nairobi, Nakuru and other routes."
+      },
+      SHARED_GATE_FAQS[0],
+      SHARED_GATE_FAQS[1]
+    ],
+    ctaText: "Call or WhatsApp 0113 769 913 for a free quote in Panda."
   }
 ];
 
-// General Naivasha estates and areas covered without separate doorway pages
 export const GENERAL_NAIVASHA_AREAS = [
   "Lake View",
   "Milimani",
@@ -148,13 +253,13 @@ export const SERVICE_LANDING_PAGES = [
     linkLabel: "Full house moving in Naivasha",
     image: "/Images/Swift Movers Team Unloading a Truck.jpeg",
     shortDescription:
-      "Packing, disassembly, careful wrapping, loading, transport, offloading, assembly, and room arranging for bedsitters, apartments, and family homes.",
+      "Packing, disassembly, careful wrapping, loading, transport, offloading, assembly, and room arranging for bedsitters, apartments, mansionettes, and family homes.",
     fullDescription:
       "Complete door-to-door house relocation across Naivasha estates and two-way routes across Kenya. We wrap fragile items, disassemble beds and large furniture, secure loads in our moving trucks, offload carefully, and arrange your rooms.",
     highlights: [
       "Protective wrapping for sofas, mattresses, TVs, glass, and kitchenware",
       "Disassembly and reassembly of beds and standard household furniture",
-      "Room-by-room placement including bed setup, curtain hanging, and kitchen/closet organization",
+      "Room-by-room placement including bed setup, curtain fitting, and kitchen/closet organization",
       "Local moves across Naivasha estates and two-way long-distance moves across Kenya"
     ]
   },
@@ -162,7 +267,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "same-building-moves",
     title: "Same-Building & Apartment Moves in Naivasha",
     linkLabel: "Same-building moves in Naivasha",
-    image: "/Images/Swift Movers Team Naivasha.jpeg",
+    image: "/Images/Swift Movers Team.jpeg",
     shortDescription:
       "Fast, organized shifts within the same apartment block, court, or compound with stair and floor care from door to door.",
     fullDescription:
@@ -210,7 +315,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "office-relocation",
     title: "Office & Commercial Relocation",
     linkLabel: "Office & commercial relocation",
-    image: "/Images/Swift Movers Team Packing Items.jpeg",
+    image: "/Images/Swift Movers Packaging.jpeg",
     shortDescription:
       "Structured moves for offices, shops, and business premises across Naivasha and Kenya-wide corridors with minimal downtime.",
     fullDescription:

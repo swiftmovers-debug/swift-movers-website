@@ -108,7 +108,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
             className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-3 sm:px-3.5 py-2 text-xs font-bold text-white hover:bg-[#e08212] transition-colors shadow-2xs whitespace-nowrap"
           >
             <span className="sm:hidden">Quote</span>
-            <span className="hidden sm:inline">Quick Instant Quote</span>
+            <span className="hidden sm:inline">Get a Quote</span>
           </a>
           <button
             type="button"
