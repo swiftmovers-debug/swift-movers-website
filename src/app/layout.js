@@ -67,7 +67,12 @@ const jsonLd = {
   name: "Swift Relocation Movers",
   url: SITE_URL,
   telephone: "+254113769913",
-  foundingDate: "2023",
+    foundingDate: "2023",
+  sameAs: [
+    "https://share.google/QugVQnZVMZXYPfFPY",
+    "https://www.facebook.com/swiftmoverslogistics/",
+    "https://www.tiktok.com/@swift.movers.nvs"
+  ],
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",

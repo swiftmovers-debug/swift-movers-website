@@ -11,10 +11,10 @@ const WHATSAPP_LINK =
   encodeURIComponent("Hello Swift Relocation Movers, I would like a moving quote.");
 
 const COVERAGE_ROUTES = [
-  { href: "/naivasha-to-nairobi-movers", label: "Naivasha ↔ Nairobi" },
-  { href: "/naivasha-to-nakuru-movers", label: "Naivasha ↔ Nakuru" },
-  { href: "/naivasha-to-ruiru-movers", label: "Naivasha ↔ Ruiru" },
-  { href: "/naivasha-to-kiambu-movers", label: "Naivasha ↔ Kiambu" }
+  { href: "/naivasha-to-nairobi-movers", label: "Naivasha â†” Nairobi" },
+  { href: "/naivasha-to-nakuru-movers", label: "Naivasha â†” Nakuru" },
+  { href: "/naivasha-to-ruiru-movers", label: "Naivasha â†” Ruiru" },
+  { href: "/naivasha-to-kiambu-movers", label: "Naivasha â†” Kiambu" }
 ];
 
 export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
@@ -49,7 +49,7 @@ export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
               Swift Relocation Movers
             </span>
             <span className="block text-[11px] font-semibold text-[#b45309] truncate">
-              To &amp; From Naivasha • Kenya-Wide
+              To &amp; From Naivasha â€¢ Kenya-Wide
             </span>
           </div>
         </Link>
@@ -205,7 +205,7 @@ export function SiteFooter() {
             <div>
               <p className="text-sm font-extrabold">Swift Relocation Movers</p>
               <p className="text-xs text-slate-300">
-                Naivasha, Nakuru County • Two-Way Moves To &amp; From Anywhere in Kenya • Wrapping, Packing &amp; Room Setup
+                Naivasha, Nakuru County â€¢ Two-Way Moves To &amp; From Anywhere in Kenya â€¢ Wrapping, Packing &amp; Room Setup
               </p>
             </div>
           </div>
@@ -223,6 +223,30 @@ export function SiteFooter() {
               <MessageCircle className="h-3.5 w-3.5" />
               WhatsApp Chat
             </a>
+            <a
+              href="https://share.google/QugVQnZVMZXYPfFPY"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[44px] items-center text-white hover:text-[#FDB913] transition-colors"
+            >
+              Google Reviews
+            </a>
+            <a
+              href="https://www.facebook.com/swiftmoverslogistics/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[44px] items-center text-white hover:text-[#FDB913] transition-colors"
+            >
+              Facebook
+            </a>
+            <a
+              href="https://www.tiktok.com/@swift.movers.nvs"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[44px] items-center text-white hover:text-[#FDB913] transition-colors"
+            >
+              TikTok (@swift.movers.nvs)
+            </a>
           </div>
         </div>
 
@@ -238,7 +262,7 @@ export function SiteFooter() {
               </Link>
             ))}
           </div>
-          <span>© {new Date().getFullYear()} Swift Relocation Movers</span>
+          <span>Â© {new Date().getFullYear()} Swift Relocation Movers</span>
         </div>
       </div>
     </footer>
