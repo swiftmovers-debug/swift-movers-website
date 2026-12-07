@@ -6,7 +6,7 @@ import {
   Building2,
   Sofa,
   Home,
-  ShieldCheck,
+  Container,
   ExternalLink
 } from "lucide-react";
 import Link from "next/link";
@@ -21,7 +21,7 @@ const TRUST_POINTS = [
   "10-Person Crew (8 Men, 2 Women)",
   "Careful Wrapping & Handling",
   "Mon-Sat 24/7 Dispatch",
-  "113 Completed Moves"
+  "191 Completed Moves"
 ];
 
 const SERVICES = [
@@ -66,12 +66,12 @@ const SERVICES = [
     icon: Building2
   },
   {
-    title: "Transport Solutions (Pickups, Flatbeds & Hydraulic)",
+    title: "Container & General Transport (Flatbed with Hydraulic Lift)",
     description:
-      "Access to pickups, flatbeds, and hydraulic trucks for container haulage and point-to-point goods or equipment transport.",
+      "Container transport using flatbeds equipped with a hydraulic lift to load containers onto the flatbed, plus pickups, lorries, and goods/equipment haulage.",
     href: "/services",
     image: "/Images/Swift Movers Truck.jpeg",
-    icon: ShieldCheck
+    icon: Container
   }
 ];
 
@@ -97,9 +97,9 @@ const STEPS = [
   },
   {
     number: "2",
-    title: "Confirm Quote & Truck Type",
+    title: "Confirm Quote & Vehicle Setup",
     description:
-      "We confirm the right vehicle (pickup, moving truck/lorry, flatbed, or hydraulic container truck), crew allocation, and timing via 0113 769 913."
+      "We confirm the right vehicle (pickup, moving truck, or flatbed with hydraulic lift for container transport), crew size, and schedule via 0113 769 913."
   },
   {
     number: "3",
@@ -110,10 +110,10 @@ const STEPS = [
 ];
 
 const WHY_CHOOSE_US = [
-  "Based in Naivasha since 2023 with 3 years of hands-on experience and 113 completed moves",
+  "Based in Naivasha since 2023 with 3 years of hands-on experience and 191 completed moves",
   "10-person uniformed crew (8 men, 2 women) supporting heavy lifting as well as organized kitchen, linen, and room arrangement",
   "Two-way coverage across Naivasha estates, from Naivasha to other towns, and from anywhere in Kenya into Naivasha",
-  "Flexible fleet access: pickups, moving trucks, flatbeds, and hydraulic trucks for container haulage",
+  "Container transport via flatbeds with hydraulic lifts to lift containers onto the flatbed, plus pickups and moving trucks",
   "24/7 availability Monday to Saturday, including same-day and weekend moves when trucks and crew are open",
   "Strictly careful handling with a clear damage review and settlement process"
 ];
@@ -127,7 +127,15 @@ const NAIVASHA_ESTATES = [
   { name: "Maili Mbili", href: "/#coverage" },
   { name: "Longonot", href: "/#coverage" },
   { name: "Naivasha Town", href: "/#coverage" },
-  { name: "Moi South Lake", href: "/#coverage" }
+  { name: "Moi South Lake", href: "/#coverage" },
+  { name: "Green Park", href: "/#coverage" },
+  { name: "Panda", href: "/#coverage" },
+  { name: "Industrial Area", href: "/#coverage" },
+  { name: "North Lake", href: "/#coverage" },
+  { name: "Kabati", href: "/#coverage" },
+  { name: "Kinamba", href: "/#coverage" },
+  { name: "Karate", href: "/#coverage" },
+  { name: "Gituamba", href: "/#coverage" }
 ];
 
 const CORRIDOR_ROUTES = [
@@ -171,17 +179,17 @@ const GALLERY_PHOTOS = [
 ];
 
 const PRICING_FACTORS = [
-  "Home, office, or cargo size (from single furniture items or bedsitters to multi-bedroom houses and commercial loads)",
+  "Home, office, container, or cargo size (from single furniture items or bedsitters to multi-bedroom houses and commercial loads)",
   "Pickup and drop-off floor levels, stairs, or lift/compound access",
   "Distance within Naivasha or two-way travel across Kenya",
   "Whether you need packing/wrapping materials, disassembly/assembly, or transport only",
-  "Truck type required (pickup, moving truck, flatbed, or hydraulic truck for container haulage) and crew size"
+  "Vehicle required (pickup, moving truck, or flatbed with hydraulic lift for container transport) and crew size"
 ];
 
 const FAQS = [
   {
     q: "How much does it cost to move house in Naivasha?",
-    a: "Pricing depends on home size, floor/stair access, distance within Naivasha, wrapping/packing needs, and required truck and crew size. Use Quick Instant Quote or open Detailed Quote with your trip details for an accurate estimate."
+    a: "Pricing depends on home size, floor/stair access, distance within Naivasha, wrapping/packing needs, and required vehicle and crew size. Use Quick Instant Quote or open Detailed Quote with your trip details for an accurate estimate."
   },
   {
     q: "Do you disassemble and assemble furniture?",
@@ -209,7 +217,7 @@ const FAQS = [
   },
   {
     q: "Are my items covered if something is damaged?",
-    a: "We practice strictly careful handling across all 113 moves completed since 2023 and have a structured damage review and settlement process if an issue occurs during our handling."
+    a: "We practice strictly careful handling across all 191 moves completed since 2023 and have a structured damage review and settlement process if an issue occurs during our handling."
   },
   {
     q: "What payment methods do you accept?",
@@ -264,8 +272,8 @@ export default function HomePage() {
               </h1>
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed">
                 Reliable house moving, same-building apartment shifts, shop furniture delivery,
-                packing and wrapping, and pickup/flatbed/hydraulic container transport - to and from
-                Naivasha and across Kenya.
+                packing and wrapping, and container/general transport via flatbeds with hydraulic
+                lifts - to and from Naivasha and across Kenya.
               </p>
 
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs sm:text-sm font-semibold text-white">
@@ -286,7 +294,7 @@ export default function HomePage() {
         <section aria-label="Key Facts" className="border-b border-slate-200 bg-white py-6">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-4">
-              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">113 Moves</p>
+              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">191 Moves</p>
               <p className="text-xs text-slate-600 mt-0.5">Local, same-building &amp; long-distance</p>
             </div>
             <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-4">
@@ -299,7 +307,7 @@ export default function HomePage() {
             </div>
             <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-4">
               <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">Mon-Sat - 24/7</p>
-              <p className="text-xs text-slate-600 mt-0.5">Pickups, flatbeds &amp; hydraulic haulage</p>
+              <p className="text-xs text-slate-600 mt-0.5">Pickups, moving trucks &amp; hydraulic flatbeds</p>
             </div>
           </div>
         </section>
@@ -546,7 +554,7 @@ export default function HomePage() {
                 Read Customer Reviews on Our Google Business Profile
               </h2>
               <p className="text-sm text-slate-600">
-                Check real feedback from customers who moved or transported items with Swift Relocation Movers.
+                Check real feedback from customers who moved or transported containers and goods with Swift Relocation Movers.
               </p>
             </div>
             <a
@@ -598,7 +606,7 @@ export default function HomePage() {
                 Need Itemized Planning or a Custom Truck &amp; Crew Setup?
               </h2>
               <p className="text-sm text-slate-200">
-                Serving Naivasha and two-way routes across Kenya with a 10-person crew (8 men, 2 women) and pickups, flatbeds, and hydraulic container trucks.
+                Serving Naivasha and two-way routes across Kenya with a 10-person crew (8 men, 2 women) and pickups, moving trucks, and flatbeds with hydraulic lifts for container transport.
               </p>
             </div>
 

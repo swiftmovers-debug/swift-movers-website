@@ -174,7 +174,8 @@ export function SiteFooter() {
     <footer className="bg-[#1E4976] text-white py-12">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8">
-          <div className="lg:col-span-5 space-y-2.5">
+          {/* Left: Brand & Short Bio */}
+          <div className="lg:col-span-5 space-y-3">
             <div className="flex items-center gap-3">
               <img
                 src={encodeURI("/Images/Swift Movers Logo.jpeg")}
@@ -183,70 +184,77 @@ export function SiteFooter() {
               />
               <div>
                 <p className="text-base font-extrabold">Swift Relocation Movers</p>
-                <p className="text-xs text-slate-300">Naivasha, Nakuru County - Mon-Sat 24/7</p>
+                <p className="text-xs text-slate-300">Naivasha, Nakuru County</p>
               </div>
             </div>
             <p className="text-xs text-slate-300 leading-relaxed max-w-sm">
-              House moving, same-building shifts, furniture &amp; shop furniture transport, packing &amp; wrapping, and pickup/flatbed/hydraulic container transport across Naivasha and Kenya.
+              Founded in 2023 with 191 completed moves and a 10-person crew (8 men, 2 women). We handle house moving, same-building shifts, furniture &amp; shop furniture delivery, packing &amp; wrapping, and container transport using flatbeds with hydraulic lifts.
             </p>
-          </div>
-
-          <div className="lg:col-span-3 space-y-2">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Pages</p>
-            <ul className="space-y-1 text-xs font-semibold text-slate-200">
-              <li><Link href="/" className="inline-flex min-h-[36px] items-center hover:text-white">Home</Link></li>
-              <li><Link href="/services" className="inline-flex min-h-[36px] items-center hover:text-white">Services</Link></li>
-              <li><Link href="/about" className="inline-flex min-h-[36px] items-center hover:text-white">About Us</Link></li>
-              <li><Link href="/contact" className="inline-flex min-h-[36px] items-center hover:text-white">Detailed Quote</Link></li>
+            <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-semibold text-slate-200">
+              <li><Link href="/" className="hover:text-white">Home</Link></li>
+              <li><Link href="/services" className="hover:text-white">Services</Link></li>
+              <li><Link href="/about" className="hover:text-white">About Us</Link></li>
+              <li><Link href="/contact" className="hover:text-white">Detailed Quote</Link></li>
             </ul>
           </div>
 
-          <div className="lg:col-span-4 space-y-2">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Corridors &amp; Profiles</p>
-            <ul className="grid grid-cols-2 gap-x-4 gap-y-1 text-xs font-semibold text-slate-200">
+          {/* Middle: Corridors */}
+          <div className="lg:col-span-3 space-y-2.5">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Corridors</p>
+            <ul className="space-y-1.5 text-xs font-semibold text-slate-200">
+              <li><Link href="/#coverage" className="hover:text-white">Naivasha Estates &amp; Areas</Link></li>
               {COVERAGE_ROUTES.map((route) => (
                 <li key={route.href}>
-                  <Link href={route.href} className="inline-flex min-h-[36px] items-center hover:text-white">
+                  <Link href={route.href} className="hover:text-white">
                     {route.label}
                   </Link>
                 </li>
               ))}
-              <li>
+            </ul>
+          </div>
+
+          {/* Right: Swift Movers Schedule + Social Profiles Below */}
+          <div className="lg:col-span-4 space-y-4">
+            <div className="space-y-1.5">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Swift Movers Schedule</p>
+              <p className="text-xs font-semibold text-white">Monday - Saturday: Open 24/7</p>
+              <p className="text-xs text-slate-300">Two-way dispatch to &amp; from Naivasha across Kenya</p>
+            </div>
+
+            <div className="space-y-2 pt-1 border-t border-white/15">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Social Profiles</p>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-semibold">
                 <a
                   href="https://share.google/QugVQnZVMZXYPfFPY"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[36px] items-center text-white hover:text-[#FDB913]"
+                  className="inline-flex min-h-[40px] items-center text-white hover:text-[#FDB913]"
                 >
-                  Google Reviews
+                  Google Business Reviews
                 </a>
-              </li>
-              <li>
                 <a
                   href="https://www.facebook.com/swiftmoverslogistics/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[36px] items-center text-white hover:text-[#FDB913]"
+                  className="inline-flex min-h-[40px] items-center text-white hover:text-[#FDB913]"
                 >
                   Facebook
                 </a>
-              </li>
-              <li>
                 <a
                   href="https://www.tiktok.com/@swift.movers.nvs"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[36px] items-center text-white hover:text-[#FDB913]"
+                  className="inline-flex min-h-[40px] items-center text-white hover:text-[#FDB913]"
                 >
                   TikTok
                 </a>
-              </li>
-            </ul>
+              </div>
+            </div>
           </div>
         </div>
 
         <div className="pt-5 border-t border-white/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-300">
-          <span>Two-Way Moves To &amp; From Naivasha Across Kenya</span>
+          <span>Naivasha, Nakuru County - Kenya</span>
           <span>(c) {new Date().getFullYear()} Swift Relocation Movers</span>
         </div>
       </div>
