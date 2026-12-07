@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CheckCircle2, MapPin, ShieldCheck, ArrowRight, PhoneCall } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import InquiryForm from "@/components/InquiryForm";
+import ReviewsSection from "@/components/ReviewsSection";
 import { FEATURED_ESTATE_PAGES, SERVICE_LANDING_PAGES, SITE_CONFIG } from "@/lib/routesData";
 
 const SLUG = "villa-view";
@@ -287,6 +288,14 @@ export default function EstateLandingPage() {
         </div>
       </main>
 
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 pb-12">
+          <ReviewsSection
+            heading={`Verified Reviews for ${estate.name}, Naivasha`}
+            subheading={`No unverified reviews are published for ${estate.name}. Visit our Google Business profile to view or leave a review after your move.`}
+            contextLabel={`${estate.name}, Naivasha`}
+            reviews={[]}
+          />
+        </div>
       <SiteFooter />
     </div>
   );
