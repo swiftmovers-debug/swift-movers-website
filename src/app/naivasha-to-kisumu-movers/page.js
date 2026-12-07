@@ -9,7 +9,7 @@ const corridor = CORRIDORS.find((item) => item.slug === SLUG) || CORRIDORS[0];
 const siblingCorridors = CORRIDORS.filter((item) => item.slug !== corridor.slug).slice(0, 6);
 
 export const metadata = {
-  title: `${corridor.town} Movers & Transport | ${SITE_CONFIG.businessName}`,
+  title: `Movers from Naivasha to ${corridor.town} & ${corridor.town} to Naivasha | ${SITE_CONFIG.businessName}`,
   description: corridor.summary
 };
 
@@ -93,7 +93,7 @@ export default function CorridorLandingPage() {
                 Two-Way Corridor: {corridor.label}
               </div>
               <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
-                {corridor.label} Movers &amp; Transport
+                Movers from Naivasha to {corridor.town} &amp; {corridor.town} to Naivasha
               </h1>
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed max-w-2xl">
                 {corridor.summary}
@@ -213,7 +213,7 @@ export default function CorridorLandingPage() {
                 Book a two-way move on {corridor.label}
               </h2>
               <p className="text-xs text-slate-200">
-                {SITE_CONFIG.hoursLabel} • Call or WhatsApp {SITE_CONFIG.phoneDisplay} • M-Pesa accepted
+                {SITE_CONFIG.hoursLabel} â€¢ Call or WhatsApp {SITE_CONFIG.phoneDisplay} â€¢ M-Pesa accepted
               </p>
             </div>
             <a
