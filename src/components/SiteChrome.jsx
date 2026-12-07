@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ChevronDown, Menu, X, PhoneCall, Mail, MapPin } from "lucide-react";
-import { CORRIDORS, SITE_CONFIG } from "@/lib/routesData";
+import { CORRIDORS, FEATURED_ESTATE_PAGES, SITE_CONFIG } from "@/lib/routesData";
 
 const PHONE_DISPLAY = SITE_CONFIG.phoneDisplay;
 const PHONE_TEL = `tel:${SITE_CONFIG.phoneInternational}`;
@@ -66,14 +66,23 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
               <span>Coverage</span>
               <ChevronDown className="h-3.5 w-3.5 text-slate-600" />
             </button>
-            <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-150 absolute left-0 top-full w-60 rounded-xl border border-slate-200 bg-white p-2 shadow-xl z-40">
-              <Link
-                href="/#coverage"
-                className="block rounded-lg px-3 py-2 text-xs font-bold text-[#1E4976] hover:bg-slate-50"
-              >
-                Naivasha Estates &amp; Corridors
-              </Link>
+            <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-150 absolute left-0 top-full w-64 rounded-xl border border-slate-200 bg-white p-2 shadow-xl z-40">
+              <p className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-[#b45309]">
+                Naivasha Estates
+              </p>
+              {FEATURED_ESTATE_PAGES.map((estate) => (
+                <Link
+                  key={estate.slug}
+                  href={`/areas/${estate.slug}`}
+                  className="block rounded-lg px-3 py-2 text-xs font-bold text-[#1E4976] hover:bg-slate-50"
+                >
+                  {estate.name}, Naivasha
+                </Link>
+              ))}
               <div className="my-1 border-t border-slate-100" />
+              <p className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-[#b45309]">
+                Two-Way Corridors
+              </p>
               {CORRIDORS.map((route) => (
                 <Link
                   key={route.slug}
@@ -142,6 +151,24 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
               Detailed Quote &amp; Contact
             </Link>
           </nav>
+
+          <div className="space-y-1.5">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-[#b45309]">
+              Naivasha Estates
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5">
+              {FEATURED_ESTATE_PAGES.map((estate) => (
+                <Link
+                  key={estate.slug}
+                  href={`/areas/${estate.slug}`}
+                  onClick={closeMenu}
+                  className="flex min-h-[44px] items-center rounded-xl border border-[#1E4976]/20 bg-[#1E4976]/5 px-3 py-2 text-xs font-bold text-[#1E4976] hover:bg-[#1E4976]/10"
+                >
+                  {estate.name}
+                </Link>
+              ))}
+            </div>
+          </div>
 
           <div className="space-y-1.5">
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#b45309]">
