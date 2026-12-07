@@ -196,7 +196,7 @@ export default function HomePage() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 space-y-6">
+          <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 py-4 flex flex-col justify-center gap-7">
             <div className="max-w-3xl space-y-3">
               <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/80 px-3 py-1 text-xs font-semibold text-[#FDB913]">
                 <MapPin className="h-3.5 w-3.5" />
