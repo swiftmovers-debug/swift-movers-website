@@ -12,6 +12,7 @@ import {
 import Link from "next/link";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import QuickQuoteDock from "@/components/QuickQuoteDock";
+import InquiryForm from "@/components/InquiryForm";
 import MoveSlideshow from "@/components/MoveSlideshow";
 
 const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
@@ -276,7 +277,7 @@ export default function HomePage() {
                 ))}
               </ul>
 
-              <div className="pt-2">
+                            <div className="pt-2">
                 <a
                   href="#quick-quote"
                   className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-6 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors"
@@ -284,6 +285,10 @@ export default function HomePage() {
                   Get Free Quote
                 </a>
               </div>
+            </div>
+
+            <div className="mt-6">
+              <InquiryForm compact id="hero-quote-form" />
             </div>
           </div>
         </section>
