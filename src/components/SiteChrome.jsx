@@ -34,19 +34,19 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 h-18 flex items-center justify-between gap-2 sm:gap-3">
-        <Link href="/" onClick={closeMenu} className="flex items-center gap-2 sm:gap-2.5 min-w-0">
+      <div className="mx-auto max-w-6xl px-3.5 sm:px-6 h-18 flex items-center justify-between gap-2 sm:gap-3">
+        <Link href="/" onClick={closeMenu} className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
           <img
             src={encodeURI("/Images/Swift Movers Logo.jpeg")}
             alt="Swift Relocation Movers Logo"
-            className="h-10 w-10 rounded-full object-cover border border-slate-200 shadow-2xs shrink-0"
+            className="h-9 w-9 sm:h-10 sm:w-10 rounded-full object-cover border border-slate-200 shadow-2xs shrink-0"
           />
           <div className="leading-tight min-w-0">
-            <span className="block text-sm sm:text-base font-extrabold tracking-tight text-[#1E4976] truncate">
+            <span className="block text-xs sm:text-base font-extrabold tracking-tight text-[#1E4976] truncate">
               Swift Relocation Movers
             </span>
-            <span className="block text-[11px] font-semibold text-[#b45309] truncate">
-              To &amp; From Naivasha - Kenya-Wide
+            <span className="block text-[10px] sm:text-[11px] font-semibold text-[#b45309] truncate">
+              Naivasha &amp; Kenya-Wide
             </span>
           </div>
         </Link>
@@ -109,9 +109,10 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
           <a
             href={quoteHref}
             onClick={closeMenu}
-            className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-3 sm:px-3.5 py-2.5 text-xs font-bold text-white hover:bg-[#e08212] transition-colors shadow-2xs whitespace-nowrap"
+            className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-3 sm:px-3.5 py-2 text-xs font-bold text-white hover:bg-[#e08212] transition-colors shadow-2xs whitespace-nowrap"
           >
-            Quick Instant Quote
+            <span className="sm:hidden">Quote</span>
+            <span className="hidden sm:inline">Quick Instant Quote</span>
           </a>
           <button
             type="button"
@@ -191,21 +192,28 @@ export function SiteFooter() {
               Founded in 2023 with 191 completed moves and a 10-person crew (8 men, 2 women). We handle house moving, same-building shifts, furniture &amp; shop furniture delivery, packing &amp; wrapping, and container transport using flatbeds with hydraulic lifts.
             </p>
             <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-semibold text-slate-200">
-              <li><Link href="/" className="hover:text-white">Home</Link></li>
-              <li><Link href="/services" className="hover:text-white">Services</Link></li>
-              <li><Link href="/about" className="hover:text-white">About Us</Link></li>
-              <li><Link href="/contact" className="hover:text-white">Detailed Quote</Link></li>
+              <li><Link href="/" className="inline-flex min-h-[44px] items-center underline decoration-white/30 underline-offset-4 hover:text-[#FDB913]">Home</Link></li>
+              <li><Link href="/services" className="inline-flex min-h-[44px] items-center underline decoration-white/30 underline-offset-4 hover:text-[#FDB913]">Services</Link></li>
+              <li><Link href="/about" className="inline-flex min-h-[44px] items-center underline decoration-white/30 underline-offset-4 hover:text-[#FDB913]">About Us</Link></li>
+              <li><Link href="/contact" className="inline-flex min-h-[44px] items-center underline decoration-white/30 underline-offset-4 hover:text-[#FDB913]">Detailed Quote</Link></li>
             </ul>
           </div>
 
           {/* Middle: Corridors */}
           <div className="lg:col-span-3 space-y-2.5">
             <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Corridors</p>
-            <ul className="space-y-1.5 text-xs font-semibold text-slate-200">
-              <li><Link href="/#coverage" className="hover:text-white">Naivasha Estates &amp; Areas</Link></li>
+            <ul className="space-y-1 text-xs font-semibold text-white">
+              <li>
+                <Link href="/#coverage" className="inline-flex min-h-[44px] items-center underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
+                  Naivasha Estates &amp; Areas
+                </Link>
+              </li>
               {COVERAGE_ROUTES.map((route) => (
                 <li key={route.href}>
-                  <Link href={route.href} className="hover:text-white">
+                  <Link
+                    href={route.href}
+                    className="inline-flex min-h-[44px] items-center underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
+                  >
                     {route.label}
                   </Link>
                 </li>
@@ -221,14 +229,14 @@ export function SiteFooter() {
               <p className="text-xs text-slate-300">Two-way dispatch to &amp; from Naivasha across Kenya</p>
             </div>
 
-            <div className="space-y-2 pt-1 border-t border-white/15">
+            <div className="space-y-2 pt-2 border-t border-white/15">
               <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Social Profiles</p>
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-semibold">
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs font-semibold">
                 <a
                   href="https://share.google/QugVQnZVMZXYPfFPY"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[40px] items-center text-white hover:text-[#FDB913]"
+                  className="inline-flex min-h-[44px] items-center text-white underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
                 >
                   Google Business Reviews
                 </a>
@@ -236,7 +244,7 @@ export function SiteFooter() {
                   href="https://www.facebook.com/swiftmoverslogistics/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[40px] items-center text-white hover:text-[#FDB913]"
+                  className="inline-flex min-h-[44px] items-center text-white underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
                 >
                   Facebook
                 </a>
@@ -244,7 +252,7 @@ export function SiteFooter() {
                   href="https://www.tiktok.com/@swift.movers.nvs"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[40px] items-center text-white hover:text-[#FDB913]"
+                  className="inline-flex min-h-[44px] items-center text-white underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
                 >
                   TikTok
                 </a>
