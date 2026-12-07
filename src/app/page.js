@@ -185,7 +185,7 @@ export default function HomePage() {
 
       <main className="flex-1">
         {/* Hero with Direct Quick Quote Form */}
-        <section className="relative overflow-hidden bg-[#163759] text-white min-h-[calc(100svh-4.5rem)] flex items-center py-10 sm:py-14">
+        <section className="relative overflow-hidden bg-[#163759] text-white min-h-[calc(100svh-4.5rem)] flex flex-col py-8 sm:py-10">
           <img
             src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
             alt="Swift Relocation Movers trucks and crew serving Naivasha and Kenya"
@@ -196,7 +196,7 @@ export default function HomePage() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 py-4 flex flex-col justify-center gap-7">
+          <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 flex-1 flex flex-col justify-between gap-8">
             <div className="max-w-3xl space-y-3">
               <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/80 px-3 py-1 text-xs font-semibold text-[#FDB913]">
                 <MapPin className="h-3.5 w-3.5" />
@@ -221,7 +221,9 @@ export default function HomePage() {
               </ul>
             </div>
 
-            <InquiryForm compact id="hero-quote-form" />
+            <div className="mt-auto w-full">
+              <InquiryForm compact id="hero-quote-form" />
+            </div>
           </div>
         </section>
 
