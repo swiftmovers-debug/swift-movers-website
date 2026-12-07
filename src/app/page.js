@@ -23,9 +23,9 @@ import {
 } from "@/lib/routesData";
 
 const HERO_HIGHLIGHTS = [
-  "Careful Wrapping & Room Setup",
+  "Stress-Free Kitchen, Living & Bedroom Setup",
+  "Bed Spreading & Curtain Fitting",
   "Two-Way Moves Across Kenya",
-  SITE_CONFIG.hoursLabel,
   "Pickups, Trucks & Hydraulic Flatbeds"
 ];
 
@@ -42,7 +42,7 @@ const INCLUDED_ITEMS = [
   "Protective wrapping materials for furniture, appliances, and delicate items",
   "Furniture disassembly and reassembly where required",
   "Careful loading, transit securing, and offloading",
-  "Room placement and setup - including bed arrangement, curtain fitting, and kitchen/closet organization"
+  "Stress-free house arranging across the kitchen, sitting area, and bedrooms - including spreading beds, fitting curtains, and organizing spaces so you settle in smoothly"
 ];
 
 const NOT_INCLUDED_ITEMS = [
@@ -73,7 +73,7 @@ const STEPS = [
 
 const WHY_CHOOSE_US = [
   `Based in Naivasha since ${SITE_CONFIG.foundingYear} with ${SITE_CONFIG.yearsExperience} years of hands-on experience and ${SITE_CONFIG.completedMoves} completed moves`,
-  `${SITE_CONFIG.crewSummary} supporting heavy lifting as well as organized kitchen, linen, and room arrangement`,
+  `${SITE_CONFIG.crewSummary} delivering stress-free room setup - arranging your kitchen, sitting area, and bedrooms, spreading beds, and fitting curtains`,
   "Two-way coverage across Naivasha estates, from Naivasha to other towns, and from anywhere in Kenya into Naivasha",
   "Container transport via flatbeds with hydraulic lifts to lift containers onto the flatbed, plus pickups and moving trucks",
   `${SITE_CONFIG.hoursLabel}, including same-day and weekend moves when vehicles and crew are open`,
@@ -203,12 +203,13 @@ export default function HomePage() {
                 Naivasha &amp; Kenya-Wide Moves
               </div>
               <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
-                House Movers in Naivasha: Packing, Moving &amp; Furniture Transport
+                House Movers in Naivasha: Packing, Moving, Arranging &amp; Furniture Transport
               </h1>
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed">
-                Reliable house moving, same-building apartment shifts, shop furniture delivery,
-                packing and wrapping, and container transport via flatbeds with hydraulic
-                lifts - to and from Naivasha and across Kenya.
+                Stress-free house moving with full room arranging across your kitchen, sitting
+                area, and bedrooms - including spreading beds and fitting curtains - plus
+                same-building shifts, shop furniture delivery, packing and wrapping, and
+                container transport via flatbeds with hydraulic lifts across Naivasha and Kenya.
               </p>
 
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs sm:text-sm font-semibold text-white">
