@@ -83,33 +83,33 @@ const WHY_CHOOSE_US = [
 const GALLERY_PHOTOS = [
   {
     src: "/Images/Swift Movers Team.jpeg",
-    alt: "Swift Relocation Movers uniformed crew in Naivasha",
-    caption: "Uniformed Relocation Crew"
+    alt: "Swift Relocation Movers crew in orange uniforms with moving boxes",
+    caption: "Uniformed Moving Crew"
   },
   {
     src: "/Images/Swift Movers Team Loading Lorry.jpeg",
-    alt: "Crew loading wrapped household items into a moving truck",
-    caption: "Careful Loading & Cargo Securing"
+    alt: "Crew wrapping and loading furniture and boxes onto a moving truck",
+    caption: "Furniture Wrapping & Truck Loading"
   },
   {
     src: "/Images/Swift Movers Truck.jpeg",
-    alt: "Swift Relocation Movers truck ready for Naivasha and highway trips",
-    caption: "Naivasha & Two-Way Highway Fleet"
+    alt: "Swift Relocation Movers box truck for Naivasha and highway routes",
+    caption: "Box Truck Fleet"
   },
   {
     src: "/Images/Swift Movers Team Uniform 1.jpeg",
-    alt: "Swift Relocation Movers team members ready for relocation dispatch",
-    caption: "Hands-On Packing & Room Placement"
+    alt: "Swift Relocation Movers branded orange work coats with Naivasha contact details",
+    caption: "Branded Crew Work Coats"
   },
   {
     src: "/Images/Swift Movers Packaging.jpeg",
-    alt: "Protective wrapping applied to household items before moving",
-    caption: "Protective Wrapping Before Transit"
+    alt: "Cardboard packing box and stretch-wrapped furniture before transit",
+    caption: "Carton & Stretch-Wrap Protection"
   },
   {
     src: "/Images/Swift Movers Team Unloading a Truck.jpeg",
-    alt: "Movers offloading and placing household items at destination",
-    caption: "Offloading & Placement at Destination"
+    alt: "Swift Relocation Movers uniformed crew with boxes and hand truck beside moving lorry",
+    caption: "Crew & Truck Dispatch"
   }
 ];
 
