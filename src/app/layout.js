@@ -7,7 +7,7 @@ const OG_IMAGE = "/Images/Swift Movers Hero Image.jpg";
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "House Movers in Naivasha | Packing, Moving, Arranging & Furniture Transport",
+    default: "House & Office Movers in Naivasha | Packing, Moving, Arranging & Furniture Transport",
     template: "%s | Swift Relocation Movers"
   },
   description: `Trusted house movers in Naivasha with ${SITE_CONFIG.completedMoves} completed moves. Full house moving, same-building shifts, shop furniture transport, packing & wrapping, and hydraulic flatbed container transport across Kenya. ${SITE_CONFIG.hoursLabel}.`,
@@ -16,7 +16,7 @@ export const metadata = {
     locale: "en_KE",
     url: SITE_URL,
     siteName: SITE_CONFIG.businessName,
-    title: "House Movers in Naivasha | Packing, Moving, Arranging & Furniture Transport",
+    title: "House & Office Movers in Naivasha | Packing, Moving, Arranging & Furniture Transport",
     description: `Trusted house movers in Naivasha with ${SITE_CONFIG.completedMoves} completed moves. Full house moving, same-building shifts, furniture transport, and hydraulic flatbed container transport. ${SITE_CONFIG.hoursLabel}.`,
     images: [
       {
@@ -29,7 +29,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "House Movers in Naivasha | Packing, Moving, Arranging & Furniture Transport",
+    title: "House & Office Movers in Naivasha | Packing, Moving, Arranging & Furniture Transport",
     description: `Trusted house movers in Naivasha with ${SITE_CONFIG.completedMoves} completed moves. ${SITE_CONFIG.hoursLabel}.`,
     images: [OG_IMAGE]
   },

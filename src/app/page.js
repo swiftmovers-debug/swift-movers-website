@@ -203,7 +203,7 @@ export default function HomePage() {
                 Naivasha &amp; Kenya-Wide Moves
               </div>
               <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
-                House Movers in Naivasha: Packing, Moving, Arranging &amp; Furniture Transport
+                House &amp; Office Movers in Naivasha: Packing, Moving, Arranging &amp; Furniture Transport
               </h1>
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed">
                 Stress-free house moving, packing, room arranging, and furniture or container
