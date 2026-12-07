@@ -93,7 +93,7 @@ const STEPS = [
     number: "1",
     title: "Share Your Move or Transport Details",
     description:
-      "Open the quote pop-up with your name, phone or WhatsApp, move or transport type, and pickup/drop-off points."
+      "Fill the quick form in the hero with your name, phone or WhatsApp, move or transport type, and pickup/drop-off points."
   },
   {
     number: "2",
@@ -181,7 +181,7 @@ const PRICING_FACTORS = [
 const FAQS = [
   {
     q: "How much does it cost to move house in Naivasha?",
-    a: "Pricing depends on home size, floor/stair access, distance within Naivasha, wrapping/packing needs, and required truck and crew size. Open the Get Free Quote pop-up or call/WhatsApp 0113 769 913 with your details for a direct quote."
+    a: "Pricing depends on home size, floor/stair access, distance within Naivasha, wrapping/packing needs, and required truck and crew size. Use Quick Instant Quote or open Detailed Quote with your trip details for an accurate estimate."
   },
   {
     q: "Do you disassemble and assemble furniture?",
@@ -213,7 +213,7 @@ const FAQS = [
   },
   {
     q: "What payment methods do you accept?",
-    a: "Confirm payment options directly with our team when booking your quote via 0113 769 913 or WhatsApp so everything is clear before move day."
+    a: "Confirm payment options directly with our team when booking via 0113 769 913 or WhatsApp so everything is clear before move day."
   }
 ];
 
@@ -241,8 +241,8 @@ export default function HomePage() {
       <SiteHeader quoteHref="#quick-quote" />
 
       <main className="flex-1">
-        {/* Hero */}
-        <section className="relative overflow-hidden bg-[#163759] text-white py-10 sm:py-16">
+        {/* Hero with Direct Quick Quote Form */}
+        <section className="relative overflow-hidden bg-[#163759] text-white py-10 sm:py-14">
           <img
             src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
             alt="Swift Relocation Movers trucks and crew serving Naivasha and Kenya"
@@ -253,8 +253,8 @@ export default function HomePage() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6">
-            <div className="max-w-3xl space-y-4">
+          <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 space-y-6">
+            <div className="max-w-3xl space-y-3">
               <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/80 px-3 py-1 text-xs font-semibold text-[#FDB913]">
                 <MapPin className="h-3.5 w-3.5" />
                 Naivasha - Two-Way Moves To &amp; From Naivasha &amp; Across Kenya
@@ -276,20 +276,9 @@ export default function HomePage() {
                   </li>
                 ))}
               </ul>
-
-                            <div className="pt-2">
-                <a
-                  href="#quick-quote"
-                  className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-6 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors"
-                >
-                  Get Free Quote
-                </a>
-              </div>
             </div>
 
-            <div className="mt-6">
-              <InquiryForm compact id="hero-quote-form" />
-            </div>
+            <InquiryForm compact id="hero-quote-form" />
           </div>
         </section>
 
@@ -353,7 +342,7 @@ export default function HomePage() {
                       href={service.href}
                       className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] hover:text-[#b45309]"
                     >
-                      Learn more -&gt;
+                      Explore service -&gt;
                     </Link>
                   </div>
                 </article>
@@ -502,10 +491,10 @@ export default function HomePage() {
               </ul>
               <div className="pt-2">
                 <Link
-                  href="/services"
+                  href="/contact"
                   className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] hover:text-[#b45309]"
                 >
-                  View service details &amp; request quote -&gt;
+                  Open Detailed Quote -&gt;
                 </Link>
               </div>
             </div>
@@ -566,7 +555,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-4 py-2.5 text-sm font-bold text-[#1E4976] hover:bg-[#1E4976]/10 whitespace-nowrap"
             >
-              <span>View Google Reviews</span>
+              <span>Read Google Reviews</span>
               <ExternalLink className="h-4 w-4" />
             </a>
           </div>
@@ -603,23 +592,29 @@ export default function HomePage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
             <div className="space-y-1.5 max-w-2xl">
               <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">
-                Ready When You Are - Mon-Sat 24/7 ({PHONE_DISPLAY})
+                Mon-Sat 24/7 Dispatch - {PHONE_DISPLAY}
               </p>
               <h2 className="text-2xl sm:text-3xl font-extrabold">
-                Book Your Move, Furniture Delivery, or Truck Transport Today
+                Need Itemized Planning or a Custom Truck &amp; Crew Setup?
               </h2>
               <p className="text-sm text-slate-200">
                 Serving Naivasha and two-way routes across Kenya with a 10-person crew (8 men, 2 women) and pickups, flatbeds, and hydraulic container trucks.
               </p>
             </div>
 
-            <div className="shrink-0">
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
               <a
                 href="#quick-quote"
-                className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-6 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-5 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors"
               >
-                Get Free Quote
+                Quick Instant Quote
               </a>
+              <Link
+                href="/contact"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-white/30 bg-white/10 px-5 py-3 text-sm font-bold text-white hover:bg-white/20 transition-colors"
+              >
+                Open Detailed Quote
+              </Link>
             </div>
           </div>
         </section>

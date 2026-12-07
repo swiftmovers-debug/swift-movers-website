@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play, ShieldCheck } from "lucide-react";
@@ -112,7 +112,7 @@ export default function MoveSlideshow() {
 
         <div className="p-5 sm:p-6 space-y-2">
           <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#F7941D]">
-            What to Expect on Moving Day
+            
           </p>
           <h4 className="text-lg sm:text-xl font-extrabold text-[#1E4976]">
             {currentSlide.title}
