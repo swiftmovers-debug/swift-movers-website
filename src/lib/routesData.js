@@ -23,61 +23,331 @@ export const CORRIDORS = [
     slug: "naivasha-to-nairobi-movers",
     town: "Nairobi",
     label: "Naivasha <-> Nairobi",
-    summary: "Two-way household, apartment, and office moves along the Naivasha-Nairobi highway corridor."
+    summary: "Two-way house, apartment, and office moves along the Naivasha-Nairobi highway corridor with full room setup. Book local-to-city or city-to-Naivasha shifts with protective wrapping and bed/curtain arrangement.",
+    highlights: [
+      "Two-Way Naivasha <-> Nairobi Highway Runs",
+      "Room Setup: Kitchen, Sitting Area & Bedrooms",
+      "Beds Spread & Curtains Fitted on Arrival",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Moving between Naivasha and Nairobi involves highway distance management, estate gate or apartment lift coordination, and full room arrangement at delivery. We plan dispatch timing around traffic along the Naivasha-Mai Mahiu-Nairobi route so loading, highway transit, and room setup stay on schedule.",
+    whatWeHandle: [
+      "Full house moves for bedsitters, apartments, bungalows, and mansionettes between Naivasha and Nairobi",
+      "Room-by-room arrangement on arrival, including spreading beds, fitting curtains, and organizing the kitchen, sitting area, and bedrooms",
+      "Protective wrapping for glass tables, TVs, appliances, and newly bought shop furniture",
+      "Office and commercial relocations with labeled cartons and electronics protection"
+    ],
+    faqs: [
+      {
+        q: "Do you handle both Naivasha-to-Nairobi and Nairobi-to-Naivasha moves?",
+        a: "Yes. We operate two-way relocations between Naivasha and Nairobi, including homes, apartments, mansionettes, and offices."
+      },
+      {
+        q: "Will your crew arrange rooms after a long-distance move to or from Nairobi?",
+        a: "Yes. Our crew handles offloading, assembly, spreading beds, fitting curtains, and arranging the kitchen, sitting area, and bedrooms."
+      },
+      {
+        q: "How do I pay for a Naivasha-Nairobi move?",
+        a: "We accept M-Pesa. Confirm payment details with our team when booking via 0113 769 913 or WhatsApp before move day."
+      }
+    ]
   },
   {
     slug: "naivasha-to-nakuru-movers",
     town: "Nakuru",
     label: "Naivasha <-> Nakuru",
-    summary: "Fast two-way relocations and furniture transport between Naivasha and Nakuru."
+    summary: "Two-way relocations and furniture transport between Naivasha and Nakuru with careful wrapping and room arrangement. Ideal for quick Rift Valley household shifts, shop deliveries, and estate moves.",
+    highlights: [
+      "Direct Naivasha <-> Nakuru Rift Valley Route",
+      "Kitchen, Sitting Area & Bedroom Setup",
+      "Furniture & Shop Delivery Included",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Relocating between Naivasha and Nakuru connects two busy Rift Valley hubs where estates, courts, and compounds have varied access rules and stair layouts. We match truck or pickup size to your room count and items so transit and setup run smoothly.",
+    whatWeHandle: [
+      "Two-way house moving between Naivasha estates and Nakuru residential neighborhoods",
+      "Disassembly and reassembly of beds, wardrobes, and household furniture",
+      "Arranging your sitting area, bedrooms, and kitchen—including bed spreading and curtain fitting",
+      "Transport for household furniture, appliances, and shop purchases"
+    ],
+    faqs: [
+      {
+        q: "How fast can you schedule a move between Naivasha and Nakuru?",
+        a: "We operate Monday to Saturday, 24 hours. Share your preferred move date, pickup, and drop-off details via 0113 769 913 or the quote form to check slot availability."
+      },
+      {
+        q: "Can you transport newly bought furniture between Naivasha and Nakuru?",
+        a: "Yes. We wrap, load, transport, and place sofas, beds, dining sets, and appliances into the right rooms."
+      },
+      {
+        q: "Do you accept M-Pesa for Naivasha-Nakuru moves?",
+        a: "Yes, we accept M-Pesa and confirm all booking details before move day."
+      }
+    ]
   },
   {
     slug: "naivasha-to-ruiru-movers",
     town: "Ruiru",
     label: "Naivasha <-> Ruiru",
-    summary: "Scheduled moves between Naivasha and Ruiru estates, courts, and compounds."
+    summary: "Two-way moves between Naivasha and Ruiru estates, gated courts, and family compounds. Includes protective wrapping, furniture assembly, and full room arrangement.",
+    highlights: [
+      "Naivasha <-> Ruiru Estate & Court Moves",
+      "Gated Entry & Advance Scheduling",
+      "Bed Spreading, Curtains & Room Setup",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Many moves between Naivasha and Ruiru involve controlled-access estates, courts, and multi-level homes where advance gate approval and clear arrival windows save time. We coordinate truck sizing and item wrapping ahead of move day.",
+    whatWeHandle: [
+      "Two-way household relocations between Naivasha and Ruiru estates or compounds",
+      "Protective wrapping for delicate items, electronics, and large furniture",
+      "Room setup covering the kitchen, sitting area, and bedrooms, plus spreading beds and fitting curtains",
+      "Flexible transport for full homes or selected furniture loads"
+    ],
+    faqs: [
+      {
+        q: "What should I prepare for a gated estate or court in Ruiru or Naivasha?",
+        a: "Share your move date and preferred arrival time early and notify security or estate management in advance where a gate pass or arrival check applies."
+      },
+      {
+        q: "Does a Naivasha-Ruiru move include unpacking and arranging?",
+        a: "Yes. We place items in their rooms, arrange the kitchen, sitting area, and bedrooms, spread beds, and fit curtains."
+      },
+      {
+        q: "How can I pay for the move?",
+        a: "We accept M-Pesa. Confirm payment terms with our dispatch team when booking via 0113 769 913 or WhatsApp."
+      }
+    ]
   },
   {
     slug: "naivasha-to-kiambu-movers",
     town: "Kiambu",
     label: "Naivasha <-> Kiambu",
-    summary: "Careful two-way home, compound, and commercial moving between Naivasha and Kiambu."
+    summary: "Two-way home, mansionette, and compound moving between Naivasha and Kiambu. Built around careful item protection, stair/compound planning, and stress-free room setup.",
+    highlights: [
+      "Naivasha <-> Kiambu Two-Way Dispatch",
+      "Bungalows, Mansionettes & Compounds",
+      "Kitchen, Living & Bedroom Arrangement",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Moving between Naivasha and Kiambu often pairs highway transport with sloped driveways, compounds, or multi-room homes and mansionettes. We account for access conditions, stairs, and fragile items when planning the crew and vehicle.",
+    whatWeHandle: [
+      "Two-way relocations for apartments, bungalows, mansionettes, and compounds between Naivasha and Kiambu",
+      "Protective wrapping and furniture disassembly/reassembly where needed",
+      "Arranging your kitchen, sitting area, and bedrooms—including bed spreading and curtain fitting",
+      "Transport for household goods and commercial or shop furniture"
+    ],
+    faqs: [
+      {
+        q: "Can you move multi-room homes and mansionettes between Naivasha and Kiambu?",
+        a: "Yes. Tell us your room count, floors or stairs, and large items so we assign the right crew size and vehicle."
+      },
+      {
+        q: "Do you handle bed spreading and curtain fitting in Kiambu?",
+        a: "Yes. Room setup includes spreading beds, fitting curtains, and organizing your kitchen, sitting area, and bedrooms."
+      },
+      {
+        q: "Is M-Pesa accepted for payment?",
+        a: "Yes, M-Pesa is accepted; confirm details with our team at 0113 769 913 before move day."
+      }
+    ]
   },
   {
     slug: "naivasha-to-mombasa-movers",
     town: "Mombasa",
     label: "Naivasha <-> Mombasa",
-    summary: "Long-distance two-way relocations and cargo transport between Naivasha and Mombasa."
+    summary: "Long-distance two-way household relocations and furniture or container transport between Naivasha and Mombasa. Engineered for secure long-haul wrapping and organized arrival setup.",
+    highlights: [
+      "Long-Distance Naivasha <-> Mombasa Route",
+      "Secure Long-Haul Wrapping & Cargo Care",
+      "Furniture, Container & Flatbed Options",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "A long-distance move between Naivasha and Mombasa requires thorough multi-layer wrapping, tight load securing, and clear schedule coordination over a longer highway journey. We also support container transport via hydraulic lift flatbeds alongside household moving.",
+    whatWeHandle: [
+      "Long-distance two-way household and office moves between Naivasha and Mombasa",
+      "Multi-layer wrapping for appliances, mattresses, glass, and furniture to withstand long-haul transit",
+      "Room arrangement on arrival across the kitchen, sitting area, and bedrooms, including beds and curtains",
+      "Container and heavy transport options via flatbeds equipped with hydraulic lifts"
+    ],
+    faqs: [
+      {
+        q: "How do you protect items on a long trip between Naivasha and Mombasa?",
+        a: "We use protective wrapping materials, secure loads inside the vehicle, and handle careful loading, transit, offloading, and room setup."
+      },
+      {
+        q: "Do you handle both regular house moves and container transport to or from Mombasa?",
+        a: "Yes. We offer house moving and furniture transport as well as container transport using flatbeds with a hydraulic lift."
+      },
+      {
+        q: "What payment method do you use?",
+        a: "We accept M-Pesa. Confirm payment details when booking via 0113 769 913 or WhatsApp."
+      }
+    ]
   },
   {
     slug: "naivasha-to-eldoret-movers",
     town: "Eldoret",
     label: "Naivasha <-> Eldoret",
-    summary: "Rift Valley two-way house moving and transport between Naivasha and Eldoret."
+    summary: "Two-way Rift Valley house moving and transport between Naivasha and Eldoret. Includes protective packing, furniture reassembly, and room-by-room arrangement.",
+    highlights: [
+      "Rift Valley Naivasha <-> Eldoret Corridor",
+      "Full Packing, Wrapping & Assembly",
+      "Kitchen, Sitting Area & Bedroom Setup",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Relocating along the Rift Valley highway between Naivasha and Eldoret calls for dependable long-route scheduling and careful handling of household and commercial loads. We coordinate pickup and arrival windows so your team and family aren't left waiting.",
+    whatWeHandle: [
+      "Two-way residential and office moves between Naivasha and Eldoret",
+      "Disassembly and reassembly of beds and furniture with protective wrapping",
+      "Room setup including spreading beds, fitting curtains, and organizing the kitchen, sitting area, and bedrooms",
+      "Transport for household goods, shop furniture, and commercial cargo"
+    ],
+    faqs: [
+      {
+        q: "Do you run moves in both directions between Naivasha and Eldoret?",
+        a: "Yes. We handle moves from Naivasha to Eldoret as well as return/inbound moves from Eldoret to Naivasha."
+      },
+      {
+        q: "Will your crew arrange our new rooms in Eldoret or Naivasha?",
+        a: "Yes. We arrange the kitchen, sitting area, and bedrooms, spread beds, and fit curtains on arrival."
+      },
+      {
+        q: "Can I pay via M-Pesa?",
+        a: "Yes, we accept M-Pesa; confirm details with our team at 0113 769 913 before move day."
+      }
+    ]
   },
   {
     slug: "naivasha-to-kisumu-movers",
     town: "Kisumu",
     label: "Naivasha <-> Kisumu",
-    summary: "Two-way household and office relocations linking Naivasha and Kisumu."
+    summary: "Two-way household and office relocations linking Naivasha and Kisumu. Features protective wrapping, safe loading, and complete room arrangement upon arrival.",
+    highlights: [
+      "Two-Way Naivasha <-> Kisumu Moves",
+      "Protective Wrapping & Load Securing",
+      "Beds Spread & Curtains Fitted",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Moving between Naivasha and Kisumu spans a major cross-country route where proper item protection and organized room placement make a noticeable difference on arrival. We plan your crew and vehicle around inventory volume, room count, and access needs.",
+    whatWeHandle: [
+      "Two-way house and office relocations between Naivasha and Kisumu",
+      "Protective wrapping for electronics, glassware, mattresses, and furniture",
+      "Full room arrangement covering the kitchen, sitting area, and bedrooms, including bed spreading and curtain fitting",
+      "Flexible scheduling Monday to Saturday, 24 hours"
+    ],
+    faqs: [
+      {
+        q: "What details help give an accurate quote for a Naivasha-Kisumu move?",
+        a: "Share your pickup and drop-off locations, house or office size, floors/stairs, any large items, and preferred date via the quote form or 0113 769 913."
+      },
+      {
+        q: "Does your team handle room setup after unloading?",
+        a: "Yes. We handle room placement, spreading beds, fitting curtains, and arranging the kitchen, sitting area, and bedrooms."
+      },
+      {
+        q: "Do you accept M-Pesa?",
+        a: "Yes. We accept M-Pesa and confirm payment details with you before move day."
+      }
+    ]
   },
   {
     slug: "naivasha-to-nyeri-movers",
     town: "Nyeri",
     label: "Naivasha <-> Nyeri",
-    summary: "Central Kenya two-way moving and furniture transport between Naivasha and Nyeri."
+    summary: "Central Kenya two-way moving and furniture transport between Naivasha and Nyeri. Includes careful wrapping, furniture assembly, and room arrangement.",
+    highlights: [
+      "Naivasha <-> Nyeri Two-Way Route",
+      "Careful Wrapping & Furniture Setup",
+      "Kitchen, Living & Bedroom Arrangement",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Relocations between Naivasha and Nyeri connect Central and Rift Valley destinations with varied terrain, compound layouts, and residential sizes. We prepare wrapping and assembly support so your household settles in without extra stress.",
+    whatWeHandle: [
+      "Two-way residential moves and furniture transport between Naivasha and Nyeri",
+      "Disassembly and reassembly of beds and household furniture",
+      "Arranging your kitchen, sitting area, and bedrooms, including spreading beds and fitting curtains",
+      "Transport for household items and shop or commercial furniture"
+    ],
+    faqs: [
+      {
+        q: "Can you move both full houses and selected furniture between Naivasha and Nyeri?",
+        a: "Yes. We handle full house moves as well as furniture transport and room setup."
+      },
+      {
+        q: "Are beds spread and curtains fitted as part of room setup?",
+        a: "Yes. Spreading beds, fitting curtains, and arranging the kitchen, sitting area, and bedrooms are part of our room setup."
+      },
+      {
+        q: "How do I pay?",
+        a: "We accept M-Pesa. Confirm payment details when booking via 0113 769 913 or WhatsApp."
+      }
+    ]
   },
   {
     slug: "naivasha-to-thika-movers",
     town: "Thika",
     label: "Naivasha <-> Thika",
-    summary: "Two-way residential and commercial moves between Naivasha and Thika."
+    summary: "Two-way residential and commercial moves between Naivasha and Thika. Designed for smooth loading, protective wrapping, and organized room setup.",
+    highlights: [
+      "Naivasha <-> Thika Two-Way Moves",
+      "Home, Shop & Office Relocation",
+      "Bed Spreading & Curtain Fitting",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Moving between Naivasha and Thika covers both residential homes and commercial or shop relocations along the corridor. We plan vehicle capacity and crew support around your room count, access stairs, and setup needs.",
+    whatWeHandle: [
+      "Two-way house, apartment, and commercial relocations between Naivasha and Thika",
+      "Protective wrapping for appliances, furniture, and delicate items",
+      "Room setup across the kitchen, sitting area, and bedrooms, including spreading beds and fitting curtains",
+      "Transport for household and newly bought shop furniture"
+    ],
+    faqs: [
+      {
+        q: "Do you handle office or shop moves alongside house moves on the Naivasha-Thika route?",
+        a: "Yes. We support residential moves as well as office, shop, and furniture transport between Naivasha and Thika."
+      },
+      {
+        q: "Does the crew arrange the house on arrival?",
+        a: "Yes. We arrange the kitchen, sitting area, and bedrooms, spread beds, and fit curtains."
+      },
+      {
+        q: "Do you accept M-Pesa?",
+        a: "Yes, M-Pesa is accepted; confirm details with our team at 0113 769 913 before move day."
+      }
+    ]
   },
   {
     slug: "naivasha-to-gilgil-movers",
     town: "Gilgil",
     label: "Naivasha <-> Gilgil",
-    summary: "Quick two-way house moves, furniture deliveries, and transport between Naivasha and Gilgil."
+    summary: "Fast two-way house moves, furniture deliveries, and transport between Naivasha and Gilgil. Includes wrapping, assembly, and full room arrangement.",
+    highlights: [
+      "Quick Naivasha <-> Gilgil Local Corridor",
+      "House Moves & Furniture Delivery",
+      "Kitchen, Sitting Area & Bedroom Setup",
+      "M-Pesa Payment • Mon-Sat, 24 Hours"
+    ],
+    routeProfile: "Because Gilgil is close to Naivasha, moves between the two towns can be scheduled efficiently for full households, same-day-style local shifts when slots allow, or furniture and shop deliveries. We still apply full protective wrapping and room arrangement on every move.",
+    whatWeHandle: [
+      "Two-way house moves and furniture transport between Naivasha and Gilgil",
+      "Protective wrapping, disassembly, and reassembly of beds and furniture",
+      "Full room arrangement covering the kitchen, sitting area, and bedrooms, plus bed spreading and curtain fitting",
+      "Delivery of household items and newly bought furniture"
+    ],
+    faqs: [
+      {
+        q: "Do you handle both small furniture loads and full house moves between Naivasha and Gilgil?",
+        a: "Yes. We handle single-item/furniture transport as well as full house moves between Naivasha and Gilgil."
+      },
+      {
+        q: "Will your team set up beds, curtains, and rooms on arrival?",
+        a: "Yes. We spread beds, fit curtains, and arrange your kitchen, sitting area, and bedrooms."
+      },
+      {
+        q: "Do you accept M-Pesa?",
+        a: "Yes. We accept M-Pesa and confirm details before move day via 0113 769 913 or WhatsApp."
+      }
+    ]
   }
 ];
 
