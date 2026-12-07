@@ -8,6 +8,29 @@ const SLUG = "villa-view";
 const estate = FEATURED_ESTATE_PAGES.find((item) => item.slug === SLUG) || FEATURED_ESTATE_PAGES[0];
 const siblingEstates = FEATURED_ESTATE_PAGES.filter((item) => item.slug !== estate.slug);
 
+const HERO_HIGHLIGHTS_BY_ESTATE = {
+  "green-park": [
+    "7 Completed Moves in Green Park",
+    "Beds Spread & Curtains Hung",
+    "Bungalows, Guest Houses & Mansionettes",
+    "~5-Min Gate Pass Clearance"
+  ],
+  "villa-view": [
+    "23 Completed Moves in Villa View",
+    "Floor, Wall & Doorway Protection",
+    "Full Room Arrangement on Arrival",
+    "Naivasha, Nairobi, Nakuru & Kiambu"
+  ],
+  "panda": [
+    "13 Completed Moves in Panda",
+    "Multi-Layer Sofa & Appliance Wrap",
+    "Bed, Wardrobe & Modular Assembly",
+    "Local & Two-Way Highway Shifts"
+  ]
+};
+
+const heroHighlights = HERO_HIGHLIGHTS_BY_ESTATE[estate.slug] || estate.whatWeHandle.slice(0, 4);
+
 const REQUIRED_SERVICE_SLUGS = [
   "full-house-moving",
   "same-building-moves",
@@ -109,7 +132,7 @@ export default function EstateLandingPage() {
         <section className="relative overflow-hidden bg-[#163759] text-white min-h-[calc(100svh-4.5rem)] flex flex-col py-8 sm:py-10">
           <img
             src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
-            alt="Swift Relocation Movers serving Naivasha residential estates"
+            alt="Swift Relocation Movers fleet serving Naivasha residential estates"
             className="absolute inset-0 h-full w-full object-cover object-[58%_center]"
           />
           <div
@@ -127,27 +150,30 @@ export default function EstateLandingPage() {
                 {estate.h1}
               </h1>
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed max-w-2xl">
-                {estate.subheading}
+                {estate.subheading} {estate.intro}
               </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-semibold text-white max-w-2xl">
+                {heroHighlights.map((item) => (
+                  <div key={item} className="flex items-center gap-2">
+                    <CheckCircle2 className="h-4 w-4 text-[#FDB913] shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
             </div>
 
             <div className="mt-auto w-full">
               <InquiryForm
-              compact
-              id="estate-quote"
-              initialPickup={`${estate.name}, Naivasha`}
-            />
+                compact
+                id="estate-quote"
+                initialPickup={`${estate.name}, Naivasha`}
+              />
             </div>
           </div>
         </section>
 
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 py-10 sm:py-14 space-y-12">
-          <section className="space-y-4 max-w-3xl">
-            <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-              {estate.intro}
-            </p>
-          </section>
-
           <section className="space-y-4 max-w-3xl">
             <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
               What we handle in {estate.name}

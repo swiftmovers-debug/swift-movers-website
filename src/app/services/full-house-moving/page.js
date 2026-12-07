@@ -42,6 +42,15 @@ export default function ServiceDetailPage() {
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed max-w-2xl">
                 {service.shortDescription}
               </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-semibold text-white max-w-2xl">
+                {service.highlights.slice(0, 4).map((point) => (
+                  <div key={point} className="flex items-center gap-2">
+                    <CheckCircle2 className="h-4 w-4 text-[#FDB913] shrink-0" />
+                    <span>{point}</span>
+                  </div>
+                ))}
+              </div>
             </div>
 
             <div className="mt-auto w-full">
