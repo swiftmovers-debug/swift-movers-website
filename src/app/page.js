@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
-import InquiryForm from "@/components/InquiryForm";
+import QuickQuoteDock from "@/components/QuickQuoteDock";
 import MoveSlideshow from "@/components/MoveSlideshow";
 
 const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
@@ -28,7 +28,7 @@ const WHATSAPP_LINK =
 const TRUST_POINTS = [
   "10-Person Crew (8 Men, 2 Women)",
   "Careful Wrapping & Handling",
-  "Mon–Sat 24/7 Dispatch",
+  "MonÃ¢â‚¬â€œSat 24/7 Dispatch",
   "113 Completed Moves"
 ];
 
@@ -87,7 +87,7 @@ const INCLUDED_ITEMS = [
   "Protective wrapping materials for furniture, appliances, and delicate items",
   "Furniture disassembly and reassembly where required",
   "Careful loading, transit securing, and offloading",
-  "Room placement and setup—including bed arrangement, curtain fitting, and kitchen/closet organization"
+  "Room placement and setupÃ¢â‚¬â€including bed arrangement, curtain fitting, and kitchen/closet organization"
 ];
 
 const NOT_INCLUDED_ITEMS = [
@@ -101,7 +101,7 @@ const STEPS = [
     number: "1",
     title: "Share Your Move or Transport Details",
     description:
-      "Enter your name, phone/WhatsApp, move or transport type, and pickup/drop-off points in the quote form—we respond promptly by phone or WhatsApp."
+      "Enter your name, phone/WhatsApp, move or transport type, and pickup/drop-off points in the quote formÃ¢â‚¬â€we respond promptly by phone or WhatsApp."
   },
   {
     number: "2",
@@ -139,10 +139,10 @@ const NAIVASHA_ESTATES = [
 ];
 
 const CORRIDOR_ROUTES = [
-  { name: "Naivasha ↔ Nairobi", href: "/naivasha-to-nairobi-movers" },
-  { name: "Naivasha ↔ Nakuru", href: "/naivasha-to-nakuru-movers" },
-  { name: "Naivasha ↔ Ruiru", href: "/naivasha-to-ruiru-movers" },
-  { name: "Naivasha ↔ Kiambu", href: "/naivasha-to-kiambu-movers" }
+  { name: "Naivasha Ã¢â€ â€ Nairobi", href: "/naivasha-to-nairobi-movers" },
+  { name: "Naivasha Ã¢â€ â€ Nakuru", href: "/naivasha-to-nakuru-movers" },
+  { name: "Naivasha Ã¢â€ â€ Ruiru", href: "/naivasha-to-ruiru-movers" },
+  { name: "Naivasha Ã¢â€ â€ Kiambu", href: "/naivasha-to-kiambu-movers" }
 ];
 
 const GALLERY_PHOTOS = [
@@ -201,7 +201,7 @@ const FAQS = [
   },
   {
     q: "Can you move furniture I bought from a shop?",
-    a: "Yes. We transport newly purchased furniture—such as 7-seater sofas, dining sets, coffee tables, beds, and appliances—from shops to your home or across town with protective wrapping."
+    a: "Yes. We transport newly purchased furnitureÃ¢â‚¬â€such as 7-seater sofas, dining sets, coffee tables, beds, and appliancesÃ¢â‚¬â€from shops to your home or across town with protective wrapping."
   },
   {
     q: "Do you move within the same building?",
@@ -209,7 +209,7 @@ const FAQS = [
   },
   {
     q: "Do you move outside Naivasha, and where?",
-    a: "Yes. We operate two-way moves between Naivasha and towns across Kenya—including Nairobi, Nakuru, Ruiru, and Kiambu—as well as into Naivasha from other parts of Kenya."
+    a: "Yes. We operate two-way moves between Naivasha and towns across KenyaÃ¢â‚¬â€including Nairobi, Nakuru, Ruiru, and KiambuÃ¢â‚¬â€as well as into Naivasha from other parts of Kenya."
   },
   {
     q: "How far in advance should I book?",
@@ -268,14 +268,14 @@ export default function HomePage() {
             <div className="max-w-3xl space-y-3">
               <div className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/50 bg-[#122d49]/80 px-3 py-1 text-xs font-semibold text-[#FDB913]">
                 <MapPin className="h-3.5 w-3.5" />
-                Naivasha • Two-Way Moves To &amp; From Naivasha &amp; Across Kenya
+                Naivasha Ã¢â‚¬Â¢ Two-Way Moves To &amp; From Naivasha &amp; Across Kenya
               </div>
               <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
                 House Movers in Naivasha: Packing, Moving &amp; Furniture Transport
               </h1>
               <p className="text-sm sm:text-base text-slate-100 leading-relaxed">
                 Reliable house moving, same-building apartment shifts, shop furniture delivery,
-                packing and wrapping, and pickup/flatbed/hydraulic container transport—to and from
+                packing and wrapping, and pickup/flatbed/hydraulic container transportÃ¢â‚¬â€to and from
                 Naivasha and across Kenya.
               </p>
 
@@ -307,10 +307,12 @@ export default function HomePage() {
               </div>
             </div>
 
-            <InquiryForm compact id="homepage-quote-form" />
+            <div className="lg:hidden"><QuickQuoteDock /></div>
           </div>
         </section>
 
+              <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 py-8 lg:grid lg:grid-cols-12 lg:gap-8 items-start">
+        <div className="lg:col-span-7 space-y-0">
         {/* Quick Trust Strip */}
         <section aria-label="Key Facts" className="border-b border-slate-200 bg-white py-5">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-4 gap-4 text-center sm:text-left">
@@ -327,7 +329,7 @@ export default function HomePage() {
               <p className="text-xs text-slate-600">8 men &amp; 2 women for full care</p>
             </div>
             <div className="rounded-xl border border-slate-200/80 bg-slate-50 p-3.5">
-              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">Mon–Sat • 24/7</p>
+              <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">MonÃ¢â‚¬â€œSat Ã¢â‚¬Â¢ 24/7</p>
               <p className="text-xs text-slate-600">Pickups, flatbeds &amp; hydraulic haulage</p>
             </div>
           </div>
@@ -371,7 +373,7 @@ export default function HomePage() {
                       href={service.href}
                       className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] hover:text-[#b45309]"
                     >
-                      Learn more →
+                      Learn more Ã¢â€ â€™
                     </Link>
                   </div>
                 </article>
@@ -407,7 +409,7 @@ export default function HomePage() {
               <ul className="space-y-2.5 text-sm text-slate-600">
                 {NOT_INCLUDED_ITEMS.map((item) => (
                   <li key={item} className="flex items-start gap-2">
-                    <span className="font-bold text-[#b45309]">•</span>
+                    <span className="font-bold text-[#b45309]">Ã¢â‚¬Â¢</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -513,7 +515,7 @@ export default function HomePage() {
               <ul className="space-y-2.5 text-sm text-slate-700">
                 {PRICING_FACTORS.map((factor) => (
                   <li key={factor} className="flex items-start gap-2">
-                    <span className="font-bold text-[#b45309]">•</span>
+                    <span className="font-bold text-[#b45309]">Ã¢â‚¬Â¢</span>
                     <span>{factor}</span>
                   </li>
                 ))}
@@ -523,7 +525,7 @@ export default function HomePage() {
                   href="/services"
                   className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#1E4976] hover:text-[#b45309]"
                 >
-                  View service details &amp; request quote →
+                  View service details &amp; request quote Ã¢â€ â€™
                 </Link>
               </div>
             </div>
@@ -579,7 +581,7 @@ export default function HomePage() {
               </p>
             </div>
             <a
-              href="https://www.google.com/search?q=Swift+Relocation+Movers+Naivasha"
+              href="https://share.google/QugVQnZVMZXYPfFPY"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-4 py-2.5 text-sm font-bold text-[#1E4976] hover:bg-[#1E4976]/10 whitespace-nowrap"
@@ -616,12 +618,18 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Final Call to Action */}
+                </div>
+        <aside aria-label="Sticky Quick Quote" className="hidden lg:block lg:col-span-5 lg:sticky lg:top-22">
+          <QuickQuoteDock />
+        </aside>
+      </div>
+
+      {/* Final Call to Action */}
         <section className="bg-[#1E4976] text-white py-12">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
             <div className="space-y-1.5 max-w-2xl">
               <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">
-                Ready When You Are • Mon–Sat 24/7
+                Ready When You Are Ã¢â‚¬Â¢ MonÃ¢â‚¬â€œSat 24/7
               </p>
               <h2 className="text-2xl sm:text-3xl font-extrabold">
                 Book Your Move, Furniture Delivery, or Truck Transport Today
@@ -661,25 +669,6 @@ export default function HomePage() {
 
       <SiteFooter />
 
-      {/* Mobile Sticky Call & WhatsApp Bar */}
-      <div className="sm:hidden fixed bottom-0 inset-x-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur px-3 py-2 grid grid-cols-2 gap-2 shadow-lg">
-        <a
-          href={PHONE_TEL}
-          className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-3 py-2 text-xs font-bold text-[#1E4976]"
-        >
-          <PhoneCall className="h-4 w-4 text-[#b45309]" />
-          Call {PHONE_DISPLAY}
-        </a>
-        <a
-          href={WHATSAPP_LINK}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#16A34A] px-3 py-2 text-xs font-bold text-white"
-        >
-          <MessageCircle className="h-4 w-4" />
-          WhatsApp
-        </a>
       </div>
-    </div>
   );
 }
