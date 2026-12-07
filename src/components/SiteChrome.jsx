@@ -2,22 +2,19 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ChevronDown, Menu, X, PhoneCall, MessageCircle } from "lucide-react";
+import { ChevronDown, Menu, X, PhoneCall } from "lucide-react";
 
 const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
 const PHONE_TEL = "tel:+254113769913";
-const WHATSAPP_LINK =
-  "https://wa.me/254113769913?text=" +
-  encodeURIComponent("Hello Swift Relocation Movers, I would like a moving quote.");
 
 const COVERAGE_ROUTES = [
-  { href: "/naivasha-to-nairobi-movers", label: "Naivasha â†” Nairobi" },
-  { href: "/naivasha-to-nakuru-movers", label: "Naivasha â†” Nakuru" },
-  { href: "/naivasha-to-ruiru-movers", label: "Naivasha â†” Ruiru" },
-  { href: "/naivasha-to-kiambu-movers", label: "Naivasha â†” Kiambu" }
+  { href: "/naivasha-to-nairobi-movers", label: "Naivasha <-> Nairobi" },
+  { href: "/naivasha-to-nakuru-movers", label: "Naivasha <-> Nakuru" },
+  { href: "/naivasha-to-ruiru-movers", label: "Naivasha <-> Ruiru" },
+  { href: "/naivasha-to-kiambu-movers", label: "Naivasha <-> Kiambu" }
 ];
 
-export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
+export function SiteHeader({ quoteHref = "#quick-quote" }) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
@@ -49,7 +46,7 @@ export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
               Swift Relocation Movers
             </span>
             <span className="block text-[11px] font-semibold text-[#b45309] truncate">
-              To &amp; From Naivasha â€¢ Kenya-Wide
+              To &amp; From Naivasha - Kenya-Wide
             </span>
           </div>
         </Link>
@@ -104,10 +101,11 @@ export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
           <a
             href={PHONE_TEL}
-            className="hidden sm:inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-3 py-2 text-xs font-bold text-[#1E4976] hover:bg-[#1E4976]/10 transition-colors whitespace-nowrap"
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-2.5 sm:px-3 py-2 text-xs font-bold text-[#1E4976] hover:bg-[#1E4976]/10 transition-colors whitespace-nowrap"
           >
-            <PhoneCall className="h-3.5 w-3.5 text-[#b45309]" />
-            {PHONE_DISPLAY}
+            <PhoneCall className="h-3.5 w-3.5 text-[#b45309] shrink-0" />
+            <span className="hidden sm:inline">{PHONE_DISPLAY}</span>
+            <span className="sm:hidden">Call</span>
           </a>
           <a
             href={quoteHref}
@@ -166,25 +164,6 @@ export function SiteHeader({ quoteHref = "/#detailed-quote" }) {
               ))}
             </div>
           </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
-            <a
-              href={PHONE_TEL}
-              className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-[#1E4976]/25 bg-[#1E4976]/5 px-3 py-2.5 text-xs font-bold text-[#1E4976] hover:bg-[#1E4976]/10"
-            >
-              <PhoneCall className="h-4 w-4 text-[#b45309]" />
-              Call {PHONE_DISPLAY}
-            </a>
-            <a
-              href={WHATSAPP_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#16A34A] px-3 py-2.5 text-xs font-bold text-white hover:bg-[#15803D]"
-            >
-              <MessageCircle className="h-4 w-4" />
-              WhatsApp Quote
-            </a>
-          </div>
         </div>
       )}
     </header>
@@ -195,34 +174,48 @@ export function SiteFooter() {
   return (
     <footer className="bg-[#1E4976] text-white py-10">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-6">
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
           <div className="flex items-center gap-3">
             <img
               src={encodeURI("/Images/Swift Movers Logo.jpeg")}
               alt="Swift Relocation Movers Logo"
-              className="h-10 w-10 rounded-full object-cover border border-white/20"
+              className="h-10 w-10 rounded-full object-cover border border-white/20 shrink-0"
             />
             <div>
               <p className="text-sm font-extrabold">Swift Relocation Movers</p>
               <p className="text-xs text-slate-300">
-                Naivasha, Nakuru County â€¢ Two-Way Moves To &amp; From Anywhere in Kenya â€¢ Wrapping, Packing &amp; Room Setup
+                Naivasha, Nakuru County - Two-Way Moves To &amp; From Anywhere in Kenya
               </p>
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-4 text-xs font-semibold">
-            <a href={PHONE_TEL} className="inline-flex min-h-[44px] items-center text-[#FDB913] hover:underline">
-              Call / WhatsApp: {PHONE_DISPLAY}
-            </a>
-            <a
-              href={WHATSAPP_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center gap-1 text-emerald-300 hover:underline"
-            >
-              <MessageCircle className="h-3.5 w-3.5" />
-              WhatsApp Chat
-            </a>
+          <nav aria-label="Footer Navigation" className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs font-semibold text-slate-200">
+            <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">
+              Home
+            </Link>
+            <Link href="/services" className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">
+              Services
+            </Link>
+            <Link href="/about" className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">
+              About Us
+            </Link>
+            <Link href="/contact" className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">
+              Contact Us
+            </Link>
+            {COVERAGE_ROUTES.map((route) => (
+              <Link
+                key={route.href}
+                href={route.href}
+                className="inline-flex min-h-[44px] items-center hover:text-white transition-colors"
+              >
+                {route.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
+
+        <div className="pt-4 border-t border-white/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-slate-300">
+          <div className="flex flex-wrap items-center gap-5 font-semibold">
             <a
               href="https://share.google/QugVQnZVMZXYPfFPY"
               target="_blank"
@@ -245,24 +238,10 @@ export function SiteFooter() {
               rel="noopener noreferrer"
               className="inline-flex min-h-[44px] items-center text-white hover:text-[#FDB913] transition-colors"
             >
-              TikTok (@swift.movers.nvs)
+              TikTok
             </a>
           </div>
-        </div>
-
-        <div className="pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-300">
-          <div className="flex flex-wrap items-center gap-3 sm:gap-4">
-            <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">Home</Link>
-            <Link href="/services" className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">Services</Link>
-            <Link href="/about" className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">About Us</Link>
-            <Link href="/contact" className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">Contact Us</Link>
-            {COVERAGE_ROUTES.map((route) => (
-              <Link key={route.href} href={route.href} className="inline-flex min-h-[44px] items-center hover:text-white transition-colors">
-                {route.label}
-              </Link>
-            ))}
-          </div>
-          <span>Â© {new Date().getFullYear()} Swift Relocation Movers</span>
+          <span>(c) {new Date().getFullYear()} Swift Relocation Movers</span>
         </div>
       </div>
     </footer>
