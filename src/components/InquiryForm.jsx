@@ -1036,7 +1036,7 @@ export default function InquiryForm({
               Your Move Summary
             </p>
             <p className="text-slate-800">
-              <span className="font-semibold=">{form.fullName}</span> ({form.phone})   {" "}
+              <span className="font-semibold">{form.fullName}</span> ({form.phone})   {" "}
               <span className="font-semibold text-[#1E4976]">{form.propertySize}</span>
             </p>
             <p className="text-slate-700">

@@ -583,7 +583,9 @@ export async function POST(request) {
 
   let preferredDate = null;
   if (body?.preferredDate) {
-    const parsed = new Date(body.preferredDate);
+    const rawStr = String(body.preferredDate).trim();
+    const normalizedInput = /^\d{4}-\d{2}-\d{2}$/.test(rawStr) ? `${rawStr}T12:00:00Z` : rawStr;
+    const parsed = new Date(normalizedInput);
     if (!Number.isNaN(parsed.getTime())) {
       preferredDate = parsed;
     }
