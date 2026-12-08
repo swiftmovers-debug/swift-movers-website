@@ -84,7 +84,7 @@ export default function QuickQuoteDock() {
           onClick={() => setQuoteOpen(true)}
           aria-expanded={quoteOpen}
           aria-controls="quote-popup-modal"
-          className="flex min-h-[44px] items-center justify-center gap-1 rounded-xl bg-[#F7941D] px-2 py-2 text-xs font-bold text-white cursor-pointer"
+          className="flex min-h-[44px] items-center justify-center gap-1 rounded-xl bg-[#B45309] px-2 py-2 text-xs font-bold text-white cursor-pointer"
         >
           <FileText className="h-3.5 w-3.5 shrink-0" />
           <span>Quote</span>

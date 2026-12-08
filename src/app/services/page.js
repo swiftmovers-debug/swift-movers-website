@@ -193,7 +193,7 @@ export default function ServicesPage() {
         <section className="py-10 sm:py-12 mx-auto max-w-6xl px-4 sm:px-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
             <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#B45309]">
                 Our Crew In Action
               </p>
               <h2 className="mt-1 text-xl sm:text-2xl font-extrabold text-[#1E4976]">
@@ -324,7 +324,7 @@ export default function ServicesPage() {
 
         <section className="py-12 sm:py-14 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-5 space-y-3">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#B45309]">
               Tailored Estimate
             </p>
             <h2 className="text-2xl font-extrabold text-[#1E4976]">

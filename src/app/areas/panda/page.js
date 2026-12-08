@@ -279,7 +279,7 @@ export default function EstateLandingPage() {
             </div>
             <a
               href={`tel:${SITE_CONFIG.phoneInternational}`}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#F7941D] px-5 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors shrink-0"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#B45309] px-5 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors shrink-0"
             >
               <PhoneCall className="h-4 w-4" />
               <span>{SITE_CONFIG.phoneDisplay}</span>

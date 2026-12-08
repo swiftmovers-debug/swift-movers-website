@@ -267,7 +267,7 @@ export default function HeroWithFloatingQuote({
               <div className="sm:col-span-3">
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F7941D] hover:bg-[#e08212] px-4 py-2.5 text-sm font-bold text-white transition-colors cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#B45309] hover:bg-[#92400E] px-4 py-2.5 text-sm font-bold text-white transition-colors cursor-pointer"
                 >
                   <span>Next: Route &amp; Date</span>
                   <ArrowRight className="h-4 w-4" />

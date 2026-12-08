@@ -538,7 +538,7 @@ export default function HomePage() {
             <div className="flex flex-wrap items-center gap-3 shrink-0">
               <a
                 href="#quick-quote"
-                className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-5 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#B45309] px-5 py-3 text-sm font-bold text-white hover:bg-[#e08212] transition-colors"
               >
                 Get a Quote
               </a>

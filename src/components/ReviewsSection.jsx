@@ -120,7 +120,7 @@ export default function ReviewsSection({
 
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 border-b border-orange-100 pb-4">
         <div className="space-y-1 max-w-2xl">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#F7941D]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#B45309]">
             {contextLabel}
           </p>
           <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
@@ -136,7 +136,7 @@ export default function ReviewsSection({
             type="button"
             aria-label="Previous review slide"
             onClick={() => scrollToSlide(activeIndex - 1)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#1E4976]/20 bg-orange-50/60 text-[#1E4976] hover:bg-[#F7941D] hover:text-white hover:border-[#F7941D] transition-colors cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#1E4976]/20 bg-orange-50/60 text-[#1E4976] hover:bg-[#B45309] hover:text-white hover:border-[#F7941D] transition-colors cursor-pointer"
           >
             <ChevronLeft className="h-4 w-4" />
           </button>
@@ -144,7 +144,7 @@ export default function ReviewsSection({
             type="button"
             aria-label="Next review slide"
             onClick={() => scrollToSlide(activeIndex + 1)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#1E4976]/20 bg-orange-50/60 text-[#1E4976] hover:bg-[#F7941D] hover:text-white hover:border-[#F7941D] transition-colors cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#1E4976]/20 bg-orange-50/60 text-[#1E4976] hover:bg-[#B45309] hover:text-white hover:border-[#F7941D] transition-colors cursor-pointer"
           >
             <ChevronRight className="h-4 w-4" />
           </button>
@@ -152,7 +152,7 @@ export default function ReviewsSection({
             href={GOOGLE_REVIEWS_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-xl bg-[#F7941D] px-4 py-2 text-xs font-bold text-white hover:bg-[#e08212] transition-colors"
+            className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-xl bg-[#B45309] px-4 py-2 text-xs font-bold text-white hover:bg-[#e08212] transition-colors"
           >
             <Star className="h-3.5 w-3.5 fill-white text-white shrink-0" />
             <span>Google Business</span>

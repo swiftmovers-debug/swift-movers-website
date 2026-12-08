@@ -475,7 +475,7 @@ export default function InquiryForm({
               <button
                 type="button"
                 onClick={handleHeroNext}
-                className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F7941D] px-4 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-[#e08212] transition-colors shadow-sm cursor-pointer"
+                className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#B45309] px-4 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-[#e08212] transition-colors shadow-sm cursor-pointer"
               >
                 <span>Next: Route &amp; Floors</span>
                 <ArrowRight className="h-4 w-4" />
@@ -576,7 +576,7 @@ export default function InquiryForm({
               <button
                 type="submit"
                 disabled={submitting}
-                className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F7941D] px-5 py-2 text-xs sm:text-sm font-bold text-white hover:bg-[#e08212] disabled:opacity-60 transition-colors shadow-sm cursor-pointer"
+                className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#B45309] px-5 py-2 text-xs sm:text-sm font-bold text-white hover:bg-[#e08212] disabled:opacity-60 transition-colors shadow-sm cursor-pointer"
               >
                 {submitting ? (
                   <>
@@ -901,7 +901,7 @@ export default function InquiryForm({
                     Optional: Add Key Furniture, Beds, TV Size or Appliances
                   </span>
                   {optionalCount > 0 && (
-                    <span className="ml-2 inline-flex items-center rounded-full bg-[#F7941D] px-2 py-0.5 text-[10px] font-bold text-white">
+                    <span className="ml-2 inline-flex items-center rounded-full bg-[#B45309] px-2 py-0.5 text-[10px] font-bold text-white">
                       {optionalCount} selected
                     </span>
                   )}
@@ -1108,7 +1108,7 @@ export default function InquiryForm({
               <button
                 type="submit"
                 disabled={submitting}
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#F7941D] px-6 py-3 text-sm font-bold text-white hover:bg-[#e08212] disabled:opacity-60 transition-colors shadow-sm cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#B45309] px-6 py-3 text-sm font-bold text-white hover:bg-[#e08212] disabled:opacity-60 transition-colors shadow-sm cursor-pointer"
               >
                 {submitting ? (
                   <>

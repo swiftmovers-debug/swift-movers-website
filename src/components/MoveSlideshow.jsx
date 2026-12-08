@@ -111,7 +111,7 @@ export default function MoveSlideshow() {
         </div>
 
         <div className="p-5 sm:p-6 space-y-2">
-          <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#F7941D]">
+          <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#B45309]">
             
           </p>
           <h4 className="text-lg sm:text-xl font-extrabold text-[#1E4976]">
