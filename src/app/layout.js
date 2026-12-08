@@ -1,3 +1,4 @@
+import { MobileBottomBar } from "@/components/SiteChrome";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/routesData";
 
@@ -93,7 +94,8 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(movingCompanyJsonLd) }}
         />
       </head>
-      <body className="bg-slate-50 text-slate-900 antialiased">{children}</body>
+      <body className="bg-slate-50 text-slate-900 antialiased">{children}
+        <MobileBottomBar /></body>
     </html>
   );
 }
