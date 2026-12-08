@@ -13,6 +13,7 @@ const GBP_LOCATION = SITE_CONFIG.gbpLocation;
 
 export function SiteHeader({ quoteHref = "#quick-quote" }) {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileCoverageOpen, setMobileCoverageOpen] = useState(false);
 
   useEffect(() => {
     if (!mobileOpen) return;
@@ -27,7 +28,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, [mobileOpen]);
 
-  const closeMenu = () => setMobileOpen(false);
+  const closeMenu = () => { setMobileOpen(false); setMobileCoverageOpen(false); };
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
@@ -144,57 +145,93 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
       {mobileOpen && (
         <div
           id="mobile-nav-drawer"
-          className="lg:hidden border-t border-slate-200 bg-white px-4 py-4 shadow-lg space-y-4"
+          className="lg:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-24 shadow-xl max-h-[calc(100svh-4.5rem)] overflow-y-auto space-y-3"
         >
-          <nav aria-label="Mobile Navigation" className="flex flex-col divide-y divide-slate-100 text-sm font-semibold text-slate-800">
-            <Link href="/" onClick={closeMenu} className="flex min-h-[44px] items-center hover:text-[#1E4976]">
+          <nav aria-label="Mobile Navigation" className="grid grid-cols-2 gap-2 text-xs font-bold text-[#1E4976]">
+            <Link
+              href="/"
+              onClick={closeMenu}
+              className="flex min-h-[42px] items-center justify-center rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 hover:border-[#F7941D] hover:bg-orange-50/50 transition-colors"
+            >
               Home
             </Link>
-            <Link href="/services" onClick={closeMenu} className="flex min-h-[44px] items-center hover:text-[#1E4976]">
+            <Link
+              href="/services"
+              onClick={closeMenu}
+              className="flex min-h-[42px] items-center justify-center rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 hover:border-[#F7941D] hover:bg-orange-50/50 transition-colors"
+            >
               Services
             </Link>
-            <Link href="/about" onClick={closeMenu} className="flex min-h-[44px] items-center hover:text-[#1E4976]">
+            <Link
+              href="/about"
+              onClick={closeMenu}
+              className="flex min-h-[42px] items-center justify-center rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 hover:border-[#F7941D] hover:bg-orange-50/50 transition-colors"
+            >
               About Us
             </Link>
-            <Link href="/contact" onClick={closeMenu} className="flex min-h-[44px] items-center hover:text-[#1E4976]">
-              Detailed Quote &amp; Contact
+            <Link
+              href="/contact"
+              onClick={closeMenu}
+              className="flex min-h-[42px] items-center justify-center rounded-xl border border-[#F7941D]/40 bg-orange-50/70 px-3 py-2 text-[#b45309] hover:bg-orange-100/70 transition-colors"
+            >
+              Detailed Quote
             </Link>
           </nav>
 
-          <div className="space-y-1.5">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-[#b45309]">
-              Naivasha Estates
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5">
-              {FEATURED_ESTATE_PAGES.map((estate) => (
-                <Link
-                  key={estate.slug}
-                  href={`/areas/${estate.slug}`}
-                  onClick={closeMenu}
-                  className="flex min-h-[44px] items-center rounded-xl border border-[#1E4976]/20 bg-[#1E4976]/5 px-3 py-2 text-xs font-bold text-[#1E4976] hover:bg-[#1E4976]/10"
-                >
-                  {estate.name}
-                </Link>
-              ))}
-            </div>
-          </div>
+          <div className="rounded-xl border border-slate-200 bg-slate-50/60 overflow-hidden">
+            <button
+              type="button"
+              aria-expanded={mobileCoverageOpen}
+              onClick={() => setMobileCoverageOpen((prev) => !prev)}
+              className="w-full flex min-h-[44px] items-center justify-between px-3.5 py-2.5 text-left text-xs font-extrabold text-[#1E4976] hover:bg-slate-100/70 transition-colors cursor-pointer"
+            >
+              <span>Coverage: Estates &amp; Two-Way Routes ({FEATURED_ESTATE_PAGES.length + CORRIDORS.length})</span>
+              <ChevronDown
+                className={`h-4 w-4 text-[#F7941D] transition-transform duration-150 ${
+                  mobileCoverageOpen ? "rotate-180" : ""
+                }`}
+              />
+            </button>
 
-          <div className="space-y-1.5">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-[#b45309]">
-              Two-Way Relocation Corridors
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-              {CORRIDORS.map((route) => (
-                <Link
-                  key={route.slug}
-                  href={`/${route.slug}`}
-                  onClick={closeMenu}
-                  className="flex min-h-[44px] items-center rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-bold text-[#1E4976] hover:bg-slate-100"
-                >
-                  {route.label}
-                </Link>
-              ))}
-            </div>
+            {mobileCoverageOpen && (
+              <div className="border-t border-slate-200 bg-white p-3 space-y-3">
+                <div className="space-y-1.5">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-[#F7941D]">
+                    Naivasha Estates
+                  </p>
+                  <div className="grid grid-cols-3 gap-1.5">
+                    {FEATURED_ESTATE_PAGES.map((estate) => (
+                      <Link
+                        key={estate.slug}
+                        href={`/areas/${estate.slug}`}
+                        onClick={closeMenu}
+                        className="flex min-h-[38px] items-center justify-center rounded-lg border border-[#1E4976]/20 bg-[#1E4976]/5 px-2 py-1.5 text-center text-[11px] font-bold text-[#1E4976] hover:bg-[#1E4976]/10 truncate"
+                      >
+                        {estate.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="space-y-1.5 border-t border-slate-100 pt-2.5">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-[#F7941D]">
+                    Two-Way Corridors
+                  </p>
+                  <div className="grid grid-cols-2 gap-1.5">
+                    {CORRIDORS.map((route) => (
+                      <Link
+                        key={route.slug}
+                        href={`/${route.slug}`}
+                        onClick={closeMenu}
+                        className="flex min-h-[38px] items-center rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 hover:border-[#F7941D] hover:text-[#1E4976] truncate"
+                      >
+                        {route.town}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
         </div>
       )}
