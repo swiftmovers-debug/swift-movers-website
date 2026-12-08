@@ -63,7 +63,7 @@ export default function ReviewsSection({
     return null;
   }
 
-    const reviewSchema = {
+      const reviewSchema = {
     "@context": "https://schema.org",
     "@type": "MovingCompany",
     "@id": `${SITE_CONFIG.domain}#moving-company-reviews`,
