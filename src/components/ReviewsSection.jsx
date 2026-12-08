@@ -68,6 +68,20 @@ export default function ReviewsSection({
     "@id": `${SITE_CONFIG.domain}#moving-company-reviews`,
     name: SITE_CONFIG.businessName,
     url: SITE_CONFIG.domain,
+    aggregateRating: {
+
+      "@type": "AggregateRating",
+
+      ratingValue: 5,
+
+      bestRating: 5,
+
+      worstRating: 1,
+
+      reviewCount: verifiedReviews.length
+
+    },
+
     review: verifiedReviews.map((item) => ({
       "@type=": "Review",
       author: {
