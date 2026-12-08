@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ChevronDown, Menu, X, PhoneCall, Mail, MapPin } from "lucide-react";
+import { ChevronDown, Menu, X, PhoneCall, Mail, MapPin, MessageCircle, FileText } from "lucide-react";
 import { CORRIDORS, FEATURED_ESTATE_PAGES, SITE_CONFIG } from "@/lib/routesData";
 import ReviewsSection from "@/components/ReviewsSection";
 
@@ -204,7 +204,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
 
 export function SiteFooter() {
   return (
-    <footer className="bg-[#1E4976] text-white py-12">
+    <footer className="bg-[#1E4976] text-white pt-12 pb-24 md:pb-12">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-8">
         <ReviewsSection compact id="footer-reviews" />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8">
@@ -305,5 +305,47 @@ export function SiteFooter() {
         </div>
       </div>
     </footer>
+  );
+}
+
+export function MobileBottomBar({ quoteHref = "#quick-quote" }) {
+  const digitsOnly = (SITE_CONFIG.whatsappNumber || SITE_CONFIG.phoneInternational || "").replace(/\D/g, "");
+  const whatsappHref = digitsOnly
+    ? `https://wa.me/${digitsOnly}?text=${encodeURIComponent("Hello Swift Relocation Movers, I would like a moving quote.")}`
+    : "/contact";
+
+  return (
+    <div
+      aria-label="Quick Mobile Actions"
+      className="md:hidden fixed bottom-0 inset-x-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur px-3 py-2 shadow-lg"
+    >
+      <div className="mx-auto max-w-md grid grid-cols-3 gap-2">
+        <a
+          href={PHONE_TEL}
+          className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-bold text-[#1E4976] hover:bg-slate-50 transition-colors"
+        >
+          <PhoneCall className="h-4 w-4 text-[#b45309] shrink-0" />
+          <span>Call</span>
+        </a>
+
+        <a
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#16803C] px-2.5 py-2 text-xs font-bold text-white hover:bg-[#136c32] transition-colors"
+        >
+          <MessageCircle className="h-4 w-4 shrink-0" />
+          <span>WhatsApp</span>
+        </a>
+
+        <a
+          href={quoteHref}
+          className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#F7941D] px-2.5 py-2 text-xs font-bold text-white hover:bg-[#e08212] transition-colors"
+        >
+          <FileText className="h-4 w-4 shrink-0" />
+          <span>Quote</span>
+        </a>
+      </div>
+    </div>
   );
 }
