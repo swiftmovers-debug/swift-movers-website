@@ -13,6 +13,7 @@ import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import QuickQuoteDock from "@/components/QuickQuoteDock";
 import InquiryForm from "@/components/InquiryForm";
 import MoveSlideshow from "@/components/MoveSlideshow";
+import ReviewsSection from "@/components/ReviewsSection";
 import {
   SITE_CONFIG,
   CORRIDORS,
@@ -517,6 +518,8 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        <ReviewsSection />
 
         {/* Final Call to Action (No Repeated Crew Size / Move Count) */}
         <section className="bg-[#1E4976] text-white py-12">
