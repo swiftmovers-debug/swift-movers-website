@@ -37,49 +37,49 @@ export default function RouteLandingPage({
   heroImage = "/Images/Swift Movers Truck.webp"
 }) {
   const serviceJsonLd = {
-    "@context=": "https://schema.org",
-    "@type=": "Service",
+    "@context": "https://schema.org",
+    "@type": "Service",
     name: `${origin} to ${destination} & ${destination} to ${origin} Relocation Service`,
     serviceType: "Two-Way Home and Office Relocation",
     provider: {
-      "@type=": "MovingCompany",
+      "@type": "MovingCompany",
       name: "Swift Relocation Movers",
       telephone: "+254113769913",
       url: "https://swiftmovers.co.ke"
     },
     areaServed: [
-      { "@type=": "City", name: origin },
-      { "@type=": "City", name: destination },
+      { "@type": "City", name: origin },
+      { "@type": "City", name: destination },
       { "@type": "Country", name: 'Kenya' }
     ],
     description: subheadline
   };
 
   const faqJsonLd = {
-    "@context=": "https://schema.org",
-    "@type=": "FAQPage",
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
     mainEntity: [
       {
-        "@type=": "Question",
+        "@type": "Question",
         name: `Do you handle moves both ways between ${origin} and ${destination}?`,
         acceptedAnswer: {
-          "@type=": "Answer",
+          "@type": "Answer",
           text: `Yes. We handle relocations from ${origin} to ${destination}, from ${destination} back into ${origin}, and from any town across Kenya into Naivasha. Use the Swap button in the quick quote bar to flip pickup and drop-off.`
         }
       },
       {
-        "@type=": "Question",
+        "@type": "Question",
         name: `Does Swift Relocation Movers help with packing and room arrangement on ${origin} " ${destination} moves?`,
         acceptedAnswer: {
-          "@type=": "Answer",
+          "@type": "Answer",
           text: `Yes. Our house moving and house shifting services cover wrapping, packing, loading, canter or truck transport, unloading, unpacking, and room arranging"including curtain fitting, kitchen arrangement, spreading beds, and closet arrangement where requested.`
         }
       },
       {
-        "@type=": "Question",
+        "@type": "Question",
         name: `Can I book same-day or short-notice house moving between ${origin} and ${destination}?`,
         acceptedAnswer: {
-          "@type=": "Answer",
+          "@type": "Answer",
           text: `Yes, subject to truck and crew availability. Submit the quote form or call/WhatsApp us directly to check same-day or scheduled two-way slots between ${origin} and ${destination}.`
         }
       }

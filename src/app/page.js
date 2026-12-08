@@ -161,13 +161,13 @@ const FAQS = [
 ];
 
 const faqJsonLd = {
-  "@context=": "https://schema.org",
-  "@type=": "FAQPage",
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
   mainEntity: FAQS.map((item) => ({
-    "@type=": "Question",
+    "@type": "Question",
     name: item.q,
     acceptedAnswer: {
-      "@type=": "Answer",
+      "@type": "Answer",
       text: item.a
     }
   }))

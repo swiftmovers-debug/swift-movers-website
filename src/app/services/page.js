@@ -131,7 +131,7 @@ const ARRANGING_PILLARS = [
 
 export default function ServicesPage() {
   const servicesJsonLd = {
-    "@context=": "https://schema.org",
+    "@context": "https://schema.org",
     "@type": "Service",
     name: "Two-Way Relocation, Packing & Room Arrangement Services (To & From Naivasha)",
     serviceType:
@@ -146,7 +146,7 @@ export default function ServicesPage() {
   };
 
   const servicesFaqJsonLd = {
-    "@context=": "https://schema.org",
+    "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
       {

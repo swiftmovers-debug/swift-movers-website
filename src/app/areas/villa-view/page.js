@@ -55,19 +55,19 @@ export const metadata = {
 
 export default function EstateLandingPage() {
   const movingCompanySchema = {
-    "@context=": "https://schema.org",
-    "@type=": "MovingCompany",
+    "@context": "https://schema.org",
+    "@type": "MovingCompany",
     "@id": `${SITE_CONFIG.domain}/areas/${estate.slug}#moving-company`,
     name: SITE_CONFIG.businessName,
     url: `${SITE_CONFIG.domain}/areas/${estate.slug}`,
     telephone: SITE_CONFIG.phoneInternational,
     email: SITE_CONFIG.email,
     areaServed: {
-      "@type=": "Place",
+      "@type": "Place",
       name: `${estate.name}, Naivasha, Kenya`
     },
     address: {
-      "@type=": "PostalAddress",
+      "@type": "PostalAddress",
       addressLocality: "Naivasha",
       addressRegion: "Nakuru County",
       addressCountry: "KE"
@@ -75,36 +75,36 @@ export default function EstateLandingPage() {
   };
 
   const faqSchema = {
-    "@context=": "https://schema.org",
-    "@type=": "FAQPage",
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
     mainEntity: estate.faqs.map((item) => ({
-      "@type=": "Question",
+      "@type": "Question",
       name: item.q,
       acceptedAnswer: {
-        "@type=": "Answer",
+        "@type": "Answer",
         text: item.a
       }
     }))
   };
 
   const breadcrumbSchema = {
-    "@context=": "https://schema.org",
-    "@type=": "BreadcrumbList",
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
     itemListElement: [
       {
-        "@type=": "ListItem",
+        "@type": "ListItem",
         position: 1,
         name: "Home",
         item: SITE_CONFIG.domain
       },
       {
-        "@type=": "ListItem",
+        "@type": "ListItem",
         position: 2,
         name: "Areas",
         item: `${SITE_CONFIG.domain}/#coverage`
       },
       {
-        "@type=": "ListItem",
+        "@type": "ListItem",
         position: 3,
         name: estate.name,
         item: `${SITE_CONFIG.domain}/areas/${estate.slug}`

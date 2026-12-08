@@ -63,8 +63,8 @@ export default function ReviewsSection({
   }
 
   const reviewSchema = {
-    "@context=": "https://schema.org",
-    "@type=": "MovingCompany",
+    "@context": "https://schema.org",
+    "@type": "MovingCompany",
     "@id": `${SITE_CONFIG.domain}#moving-company-reviews`,
     name: SITE_CONFIG.businessName,
     url: SITE_CONFIG.domain,
@@ -83,10 +83,16 @@ export default function ReviewsSection({
     },
 
     review: verifiedReviews.map((item) => ({
-      "@type=": "Review",
+      "@type": "Review",
       author: {
-        "@type=": "Person",
+        "@type": "Person",
         name: item.author
+      },
+      reviewRating: {
+        "@type": "Rating",
+        ratingValue: 5,
+        bestRating: 5,
+        worstRating: 1
       },
       reviewBody: item.quote
     }))
