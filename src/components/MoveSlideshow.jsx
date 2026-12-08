@@ -114,9 +114,9 @@ export default function MoveSlideshow() {
           <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#B45309]">
             
           </p>
-          <h4 className="text-lg sm:text-xl font-extrabold text-[#1E4976]">
+          <p className="text-lg sm:text-xl font-extrabold text-[#1E4976]">
             {currentSlide.title}
-          </h4>
+          </p>
           <p className="text-sm text-slate-600 leading-relaxed">
             {currentSlide.caption}
           </p>
