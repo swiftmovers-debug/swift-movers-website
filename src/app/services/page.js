@@ -22,19 +22,19 @@ export const metadata = {
 
 const OPERATIONAL_PHOTOS = [
   {
-    src: "/Images/Swift Movers Packaging.jpeg",
+    src: "/Images/Swift Movers Packaging.webp",
     alt: "Swift Relocation Movers protective wrapping and packaging materials",
     caption: "Protective Wrapping",
     detail: "Fragile screens, glass tables, and upholstery shielded before lifting."
   },
   {
-    src: "/Images/Swift Movers Team Packing Items.jpeg",
+    src: "/Images/Swift Movers Team Packing Items.webp",
     alt: "Swift Relocation Movers crew packing household items systematically",
     caption: "Systematic Room Packing",
     detail: "Kitchenware, clothes, and essentials sorted and boxed by room."
   },
   {
-    src: "/Images/Swift Movers Team Loading Lorry.jpeg",
+    src: "/Images/Swift Movers Team Loading Lorry.webp",
     alt: "Swift Relocation Movers team loading a relocation lorry carefully",
     caption: "Balanced Truck Loading",
     detail: "Heavy appliances and boxed items stacked securely for highway transit."
@@ -185,7 +185,7 @@ export default function ServicesPage() {
           badgeText="To & From Naivasha | Anywhere in Kenya"
           title="Wrapping, Packing, Transport & Full Room Arranging"
           subtitle="Moving within Naivasha, from Naivasha to any town in Kenya, or relocating from anywhere in the country into Naivasha | we handle wrapping, packing, loading, transport, unloading, unpacking, and full room setup."
-          heroImage="/Images/Swift Movers Packaging.jpeg"
+          heroImage="/Images/Swift Movers Packaging.webp"
           heroAlt="Swift Relocation Movers packing and protecting household goods"
           fullFormAnchor="#services-quote-form"
         />

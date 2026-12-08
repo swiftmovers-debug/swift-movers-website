@@ -26,7 +26,7 @@ export default function ContactPage() {
           badgeText="Direct Relocation Desk  To & From Naivasha"
           title="Contact Swift Relocation Movers"
           subtitle="Call or WhatsApp 0113 769 913 or start a quick quote above for local Naivasha moves, outbound relocations nationwide, and moves from anywhere in Kenya into Naivasha."
-          heroImage="/Images/Swift Movers Team Uniform 1.jpeg"
+          heroImage="/Images/Swift Movers Team Uniform 1.webp"
           heroAlt="Swift Relocation Movers uniformed crew ready for relocation inquiries"
           initialMoveCategory="cross_country"
           fullFormAnchor="#contact-quote-form"
@@ -37,7 +37,7 @@ export default function ContactPage() {
             <div className="grid grid-cols-2 gap-3">
               <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
                 <img
-                  src={encodeURI("/Images/Swift Movers Team Uniform 1.jpeg")}
+                  src={encodeURI("/Images/Swift Movers Team Uniform 1.webp")}
                   alt="Swift Relocation Movers uniformed crew"
                   className="h-36 w-full object-cover object-center"
                 />
@@ -47,7 +47,7 @@ export default function ContactPage() {
               </figure>
               <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xs">
                 <img
-                  src={encodeURI("/Images/Swift Movers Team Unloading a Truck.jpeg")}
+                  src={encodeURI("/Images/Swift Movers Team Unloading a Truck.webp")}
                   alt="Swift Relocation Movers team unloading a relocation truck"
                   className="h-36 w-full object-cover object-center"
                 />

@@ -132,7 +132,7 @@ export default function EstateLandingPage() {
       <main className="flex-1">
         <section className="relative overflow-hidden bg-[#163759] text-white min-h-[calc(100svh-4.5rem)] flex flex-col py-8 sm:py-10">
           <img
-            src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
+            src={encodeURI("/Images/Swift Movers Hero Image.webp")}
             alt="Swift Relocation Movers fleet serving Naivasha residential estates"
             className="absolute inset-0 h-full w-full object-cover object-[58%_center]"
           fetchPriority="high" />

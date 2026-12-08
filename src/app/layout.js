@@ -3,7 +3,7 @@ import "./globals.css";
 import { SITE_CONFIG } from "@/lib/routesData";
 
 const SITE_URL = SITE_CONFIG.domain;
-const OG_IMAGE = "/Images/Swift Movers Hero Image.jpg";
+const OG_IMAGE = "/Images/Swift Movers Hero Image.webp";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -46,7 +46,7 @@ const movingCompanyJsonLd = {
   "@id": `${SITE_URL}/#organization`,
   name: SITE_CONFIG.businessName,
   url: SITE_URL,
-  logo: `${SITE_URL}${encodeURI("/Images/Swift Movers Logo.jpeg")}`,
+  logo: `${SITE_URL}${encodeURI("/Images/Swift Movers Logo.webp")}`,
   image: `${SITE_URL}${encodeURI(OG_IMAGE)}`,
   telephone: SITE_CONFIG.phoneInternational,
   email: SITE_CONFIG.email,

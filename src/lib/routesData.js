@@ -531,7 +531,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "full-house-moving",
     title: "Full House Moving in Naivasha",
     linkLabel: "Full house moving in Naivasha",
-    image: "/Images/Swift Movers Team Unloading a Truck.jpeg",
+    image: "/Images/Swift Movers Team Unloading a Truck.webp",
     shortDescription:
       "Packing, disassembly, careful wrapping, loading, transport, offloading, assembly, and room arranging for bedsitters, apartments, mansionettes, and family homes.",
     fullDescription:
@@ -547,7 +547,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "same-building-moves",
     title: "Same-Building & Apartment Moves in Naivasha",
     linkLabel: "Same-building moves in Naivasha",
-    image: "/Images/Swift Movers Team.jpeg",
+    image: "/Images/Swift Movers Team.webp",
     shortDescription:
       "Fast, organized shifts within the same apartment block, court, or compound with stair and floor care from door to door.",
     fullDescription:
@@ -563,7 +563,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "furniture-transport",
     title: "Furniture & New Shop Furniture Transport",
     linkLabel: "Furniture & shop furniture transport",
-    image: "/Images/Swift Movers Team Loading Lorry.jpeg",
+    image: "/Images/Swift Movers Team Loading Lorry.webp",
     shortDescription:
       "Safe transport for existing household furniture plus newly bought sofas (such as 7-seaters), dining sets, coffee tables, and appliances from shops.",
     fullDescription:
@@ -579,7 +579,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "packing-and-wrapping",
     title: "Packing & Wrapping Only in Naivasha",
     linkLabel: "Packing & wrapping only in Naivasha",
-    image: "/Images/Swift Movers Packaging.jpeg",
+    image: "/Images/Swift Movers Packaging.webp",
     shortDescription:
       "Dedicated protective wrapping and packing for fragile items, TVs, glass, and household goods ahead of courier, storage, or personal transport.",
     fullDescription:
@@ -595,7 +595,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "office-relocation",
     title: "Office & Commercial Relocation",
     linkLabel: "Office & commercial relocation",
-    image: "/Images/Swift Movers Packaging.jpeg",
+    image: "/Images/Swift Movers Packaging.webp",
     shortDescription:
       "Structured moves for offices, shops, and business premises across Naivasha and Kenya-wide corridors with minimal downtime.",
     fullDescription:
@@ -611,7 +611,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "container-and-flatbed-transport",
     title: "Container & Hydraulic Flatbed Transport",
     linkLabel: "Container & hydraulic flatbed transport",
-    image: "/Images/Swift Movers Truck.jpeg",
+    image: "/Images/Swift Movers Truck.webp",
     shortDescription:
       "Container transport using flatbeds equipped with a hydraulic lift to load containers onto the flatbed, plus pickups, lorries, and general goods haulage.",
     fullDescription:

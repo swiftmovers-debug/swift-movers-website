@@ -12,19 +12,19 @@ export const metadata = {
 
 const TEAM_FLEET_PHOTOS = [
   {
-    src: "/Images/Swift Movers Team Naivasha.jpeg",
+    src: "/Images/Swift Movers Team Naivasha.webp",
     alt: "Swift Relocation Movers crew based in Naivasha",
     caption: "Naivasha-Based Dispatch Crew",
     detail: "Experienced movers familiar with Naivasha estates, compounds, and access routes."
   },
   {
-    src: "/Images/Swift Movers Team.jpeg",
+    src: "/Images/Swift Movers Team.webp",
     alt: "Swift Relocation Movers uniformed moving specialists",
     caption: "Trained & Uniformed Specialists",
     detail: "Disciplined handling for fragile glassware, electronics, appliances, and furniture."
   },
   {
-    src: "/Images/Swift Movers Truck.jpeg",
+    src: "/Images/Swift Movers Truck.webp",
     alt: "Swift Relocation Movers highway relocation truck",
     caption: "Dedicated Relocation Fleet",
     detail: "Ready for local Naivasha moves and two-way highway corridors across Kenya."
@@ -48,7 +48,7 @@ export default function AboutPage() {
           badgeText="Based in Naivasha  Two-Way Moves Across Kenya"
           title="About Swift Relocation Movers"
           subtitle="Rooted in Naivasha, Nakuru County, Swift Relocation Movers handles organized home, apartment, and office relocation within Naivasha, from Naivasha to any town in Kenya, and from anywhere in the country into Naivasha."
-          heroImage="/Images/Swift Movers Team Naivasha.jpeg"
+          heroImage="/Images/Swift Movers Team Naivasha.webp"
           heroAlt="Swift Relocation Movers team in Naivasha"
           initialMoveCategory="cross_country"
           fullFormAnchor="#about-quote-form"

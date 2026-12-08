@@ -9,17 +9,17 @@ const PHONE_TEL = "tel:+254113769913";
 
 const CORRIDOR_GALLERY = [
   {
-    src: "/Images/Swift Movers Packaging.jpeg",
+    src: "/Images/Swift Movers Packaging.webp",
     alt: "Swift Relocation Movers protective wrapping for highway relocation",
     label: "Protective Wrapping"
   },
   {
-    src: "/Images/Swift Movers Team Loading Lorry.jpeg",
+    src: "/Images/Swift Movers Team Loading Lorry.webp",
     alt: "Swift Relocation Movers crew loading a truck for inter-town transit",
     label: "Disciplined Loading"
   },
   {
-    src: "/Images/Swift Movers Team Unloading a Truck.jpeg",
+    src: "/Images/Swift Movers Team Unloading a Truck.webp",
     alt: "Swift Relocation Movers crew unloading carefully at the destination",
     label: "Careful Unloading"
   }
@@ -34,7 +34,7 @@ export default function RouteLandingPage({
   highlights,
   destinationsList,
   formId,
-  heroImage = "/Images/Swift Movers Truck.jpeg"
+  heroImage = "/Images/Swift Movers Truck.webp"
 }) {
   const serviceJsonLd = {
     "@context=": "https://schema.org",

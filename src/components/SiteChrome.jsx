@@ -77,7 +77,7 @@ export function SiteHeader({ quoteHref = "/contact" }) {
       <div className="mx-auto max-w-6xl px-3.5 sm:px-6 h-18 flex items-center justify-between gap-2 sm:gap-3">
         <Link href="/" onClick={closeMenu} className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
           <img
-            src={encodeURI("/Images/Swift Movers Logo.jpeg")}
+            src={encodeURI("/Images/Swift Movers Logo.webp")}
             alt="Swift Relocation Movers Logo"
             className="h-9 w-9 sm:h-10 sm:w-10 rounded-full object-cover border border-slate-200 shadow-2xs shrink-0"
           />
@@ -288,7 +288,7 @@ export function SiteFooter() {
           <div className="lg:col-span-4 space-y-3">
             <div className="flex items-center gap-3">
               <img
-                src={encodeURI("/Images/Swift Movers Logo.jpeg")}
+                src={encodeURI("/Images/Swift Movers Logo.webp")}
                 alt="Swift Relocation Movers Logo"
                 className="h-10 w-10 rounded-full object-cover border border-white/20 shrink-0"
               />

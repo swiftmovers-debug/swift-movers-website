@@ -82,32 +82,32 @@ const WHY_CHOOSE_US = [
 
 const GALLERY_PHOTOS = [
   {
-    src: "/Images/Swift Movers Team.jpeg",
+    src: "/Images/Swift Movers Team.webp",
     alt: "Swift Relocation Movers crew in orange uniforms with moving boxes",
     caption: "Uniformed Moving Crew"
   },
   {
-    src: "/Images/Swift Movers Team Loading Lorry.jpeg",
+    src: "/Images/Swift Movers Team Loading Lorry.webp",
     alt: "Crew wrapping and loading furniture and boxes onto a moving truck",
     caption: "Furniture Wrapping & Truck Loading"
   },
   {
-    src: "/Images/Swift Movers Truck.jpeg",
+    src: "/Images/Swift Movers Truck.webp",
     alt: "Swift Relocation Movers box truck for Naivasha and highway routes",
     caption: "Box Truck Fleet"
   },
   {
-    src: "/Images/Swift Movers Team Uniform 1.jpeg",
+    src: "/Images/Swift Movers Team Uniform 1.webp",
     alt: "Swift Relocation Movers branded orange work coats with Naivasha contact details",
     caption: "Branded Crew Work Coats"
   },
   {
-    src: "/Images/Swift Movers Packaging.jpeg",
+    src: "/Images/Swift Movers Packaging.webp",
     alt: "Cardboard packing box and stretch-wrapped furniture before transit",
     caption: "Carton & Stretch-Wrap Protection"
   },
   {
-    src: "/Images/Swift Movers Team Unloading a Truck.jpeg",
+    src: "/Images/Swift Movers Team Unloading a Truck.webp",
     alt: "Swift Relocation Movers uniformed crew with boxes and hand truck beside moving lorry",
     caption: "Crew & Truck Dispatch"
   }
@@ -187,7 +187,7 @@ export default function HomePage() {
         {/* Hero with Direct Quick Quote Form */}
         <section className="relative overflow-hidden bg-[#163759] text-white min-h-[calc(100svh-4.5rem)] flex flex-col py-8 sm:py-10">
           <img
-            src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
+            src={encodeURI("/Images/Swift Movers Hero Image.webp")}
             alt="Swift Relocation Movers trucks and crew serving Naivasha and Kenya"
             className="absolute inset-0 h-full w-full object-cover object-[58%_center]"
           fetchPriority="high" />

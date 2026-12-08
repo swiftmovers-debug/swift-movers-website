@@ -10,7 +10,7 @@ export default function HeroWithFloatingQuote({
   badgeText = "To & From Naivasha | Anywhere in Kenya",
   title,
   subtitle,
-  heroImage = "/Images/Swift Movers Hero Image.jpg",
+  heroImage = "/Images/Swift Movers Hero Image.webp",
   heroAlt = "Swift Relocation Movers fleet and relocation team",
   initialPickup = "",
   initialDropoff = "",

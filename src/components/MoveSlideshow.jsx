@@ -5,22 +5,22 @@ import { ChevronLeft, ChevronRight, Pause, Play, ShieldCheck } from "lucide-reac
 
 const SLIDES = [
   {
-    src: "/Images/Swift Movers Team Unloading a Truck.jpeg",
+    src: "/Images/Swift Movers Team Unloading a Truck.webp",
     title: "Careful Unloading & Placement",
     caption: "Uniformed movers handle every piece from the truck into your rooms with care."
   },
   {
-    src: "/Images/Swift Movers Packaging.jpeg",
+    src: "/Images/Swift Movers Packaging.webp",
     title: "Protective Wrapping & Boxing",
     caption: "Extra care for glass tables, TVs, mattresses, and delicate household items."
   },
   {
-    src: "/Images/Swift Movers Team Loading Lorry.jpeg",
+    src: "/Images/Swift Movers Team Loading Lorry.webp",
     title: "Balanced Truck Loading",
     caption: "Items are packed and arranged securely to prevent shifting on local or long-distance trips."
   },
   {
-    src: "/Images/Swift Movers Team Naivasha.jpeg",
+    src: "/Images/Swift Movers Team Naivasha.webp",
     title: "Naivasha & Cross-Country Dispatch",
     caption: "Reliable moving support across Naivasha and major routes throughout Kenya."
   }
