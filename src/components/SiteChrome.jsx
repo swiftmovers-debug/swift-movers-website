@@ -11,7 +11,49 @@ const PHONE_TEL = `tel:${SITE_CONFIG.phoneInternational}`;
 const CONTACT_EMAIL = SITE_CONFIG.email;
 const GBP_LOCATION = SITE_CONFIG.gbpLocation;
 
-export function SiteHeader({ quoteHref = "#quick-quote" }) {
+function triggerQuoteAction(event, targetHref, afterAction) {
+  if (typeof afterAction === "function") {
+    afterAction();
+  }
+  if (!targetHref) return;
+
+  if (targetHref.startsWith("#")) {
+    const id = targetHref.slice(1);
+    const el = document.getElementById(id);
+    if (el) {
+      event.preventDefault();
+      if (window.location.hash !== targetHref) {
+        window.history.replaceState(null, "", targetHref);
+      }
+      const y = el.getBoundingClientRect().top + window.scrollY - 88;
+      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+      const focusable = el.querySelector("input, select, textarea, button");
+      if (focusable && typeof focusable.focus === "function") {
+        setTimeout(() => focusable.focus({ preventScroll: true }), 250);
+      }
+      return;
+    }
+    event.preventDefault();
+    window.dispatchEvent(new CustomEvent("swift:open-quote"));
+    return;
+  }
+
+  const hashIdx = targetHref.indexOf("#");
+  if (hashIdx !== -1) {
+    const basePath = targetHref.slice(0, hashIdx) || "/";
+    const hash = targetHref.slice(hashIdx);
+    if (window.location.pathname === basePath) {
+      const el = document.getElementById(hash.slice(1));
+      if (el) {
+        event.preventDefault();
+        const y = el.getBoundingClientRect().top + window.scrollY - 88;
+        window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+      }
+    }
+  }
+}
+
+export function SiteHeader({ quoteHref = "/contact" }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileCoverageOpen, setMobileCoverageOpen] = useState(false);
 
@@ -56,7 +98,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
           <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             Home
           </Link>
-          <Link href="/services=" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
+          <Link href="/services" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             Services
           </Link>
 
@@ -105,10 +147,10 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
             </div>
           </div>
 
-          <Link href="/about=" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
+          <Link href="/about" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             About Us
           </Link>
-          <Link href="/contact=" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
+          <Link href="/contact" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             Detailed Quote
           </Link>
         </nav>
@@ -121,9 +163,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
             <PhoneCall className="h-3.5 w-3.5 text-[#b45309] shrink-0" />
             <span>{PHONE_DISPLAY}</span>
           </a>
-          <a
-            href={quoteHref}
-            onClick={closeMenu}
+          <a href={quoteHref} onClick={(e) => triggerQuoteAction(e, quoteHref, closeMenu)}
             className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#F7941D] px-3 sm:px-3.5 py-2 text-xs font-bold text-white hover:bg-[#e08212] transition-colors shadow-2xs whitespace-nowrap"
           >
             <span className="sm:hidden">Quote</span>
@@ -188,7 +228,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
               <span>Coverage: Estates &amp; Two-Way Routes ({FEATURED_ESTATE_PAGES.length + CORRIDORS.length})</span>
               <ChevronDown
                 className={`h-4 w-4 text-[#F7941D] transition-transform duration-150 ${
-                  mobileCoverageOpen ? "rotate-180=" : ""
+                  mobileCoverageOpen ? "rotate-180" : ""
                 }`}
               />
             </button>
@@ -332,10 +372,10 @@ export function SiteFooter() {
         <div className="pt-5 border-t border-white/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-slate-200">
           <span>&copy; {new Date().getFullYear()} {SITE_CONFIG.businessName}</span>
           <div className="flex flex-wrap items-center gap-5 font-semibold">
-            <Link href="/privacy=" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
+            <Link href="/privacy" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
               Privacy Policy
             </Link>
-            <Link href="/terms=" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
+            <Link href="/terms" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
               Terms of Service
             </Link>
           </div>
@@ -345,7 +385,7 @@ export function SiteFooter() {
   );
 }
 
-export function MobileBottomBar({ quoteHref = "#quick-quote" }) {
+export function MobileBottomBar({ quoteHref = "/contact" }) {
   const digitsOnly = (SITE_CONFIG.whatsappNumber || SITE_CONFIG.phoneInternational || "").replace(/\D/g, "");
   const whatsappHref = digitsOnly
     ? `https://wa.me/${digitsOnly}?text=${encodeURIComponent("Hello Swift Relocation Movers, I would like a moving quote.")}`
@@ -354,7 +394,7 @@ export function MobileBottomBar({ quoteHref = "#quick-quote" }) {
   return (
     <div
       aria-label="Quick Mobile Actions"
-      className="md:hidden fixed bottom-0 inset-x-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur px-3 py-2 shadow-lg"
+      className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur px-3 py-2 shadow-lg"
     >
       <div className="mx-auto max-w-md grid grid-cols-3 gap-2">
         <a
@@ -375,9 +415,7 @@ export function MobileBottomBar({ quoteHref = "#quick-quote" }) {
           <span>WhatsApp</span>
         </a>
 
-        <a
-          href={quoteHref}
-          className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#F7941D] px-2.5 py-2 text-xs font-bold text-white hover:bg-[#e08212] transition-colors"
+        <a href={quoteHref} onClick={(e) => triggerQuoteAction(e, quoteHref)} className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#F7941D] px-2.5 py-2 text-xs font-bold text-white hover:bg-[#e08212] transition-colors"
         >
           <FileText className="h-4 w-4 shrink-0" />
           <span>Quote</span>

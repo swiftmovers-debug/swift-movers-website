@@ -18,14 +18,14 @@ export default function QuickQuoteDock() {
   useEffect(() => {
     const handleOpenEvent = () => setQuoteOpen(true);
     const handleHashChange = () => {
-      if (window.location.hash === "#quick-quote=" || window.location.hash === "#detailed-quote=" || window.location.hash === "#hero-quote-form") {
+      if (window.location.hash === "#quick-quote" || window.location.hash === "#detailed-quote" || window.location.hash === "#hero-quote-form") {
         setQuoteOpen(true);
       }
     };
     const handleDocumentClick = (event) => {
       const target = event.target instanceof Element ? event.target.closest("a, button") : null;
       if (!target) return;
-      const href = target.getAttribute("href=") || "";
+      const href = target.getAttribute("href") || "";
       const labelText = (target.textContent || "").trim().toLowerCase();
       if (
         href.endsWith("#quick-quote") ||
