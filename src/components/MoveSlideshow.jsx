@@ -105,7 +105,7 @@ export default function MoveSlideshow() {
               className="inline-flex items-center gap-1 rounded-full bg-[#122d49]/75 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-[#122d49] transition-colors cursor-pointer"
             >
               {paused ? <Play className="h-3 w-3 text-[#FDB913]" /> : <Pause className="h-3 w-3 text-[#FDB913]" />}
-              <span>{paused ? "Paused=" : "Auto"}</span>
+              <span>{paused ? "Paused" : "Auto"}</span>
             </button>
           </div>
         </div>
@@ -126,7 +126,7 @@ export default function MoveSlideshow() {
       <div className="mx-5 sm:mx-6 mb-5 sm:mb-6 rounded-xl border border-[#1E4976]/15 bg-slate-50 px-4 py-3 flex items-center gap-2.5 text-xs text-slate-700">
         <ShieldCheck className="h-4 w-4 text-[#1E4976] shrink-0" />
         <span>
-          Direct support on <strong className="text-[#1E4976]">0113 769 913</strong> " no hidden surprises.
+          Direct support on <strong className="text-[#1E4976]">0113 769 913</strong> — no hidden surprises.
         </span>
       </div>
     </div>

@@ -190,7 +190,7 @@ export default function HomePage() {
             src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
             alt="Swift Relocation Movers trucks and crew serving Naivasha and Kenya"
             className="absolute inset-0 h-full w-full object-cover object-[58%_center]"
-          />
+          fetchPriority="high" />
           <div
             className="absolute inset-0 bg-gradient-to-b from-[#122d49]/75 via-[#122d49]/65 to-[#122d49]/85"
             aria-hidden="true"

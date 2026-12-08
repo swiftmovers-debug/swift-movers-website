@@ -135,7 +135,7 @@ export default function EstateLandingPage() {
             src={encodeURI("/Images/Swift Movers Hero Image.jpg")}
             alt="Swift Relocation Movers fleet serving Naivasha residential estates"
             className="absolute inset-0 h-full w-full object-cover object-[58%_center]"
-          />
+          fetchPriority="high" />
           <div
             className="absolute inset-0 bg-gradient-to-b from-[#122d49]/80 via-[#122d49]/70 to-[#122d49]/88"
             aria-hidden="true"
