@@ -621,7 +621,7 @@ export default function InquiryForm({
           </span>
         </div>
 
-        <div className="grid grid-cols-3 gap-2">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
           {[
             { num: 1, title: "1. You & House", icon: User },
             { num: 2, title: "2. Route & Items", icon: MapPin },
@@ -644,7 +644,7 @@ export default function InquiryForm({
                     setDetailStep(3);
                   }
                 }}
-                className={`flex items-center justify-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-bold transition-colors cursor-pointer ${
+                className={`min-h-[44px] flex items-center justify-center gap-2 rounded-xl border px-3.5 py-2.5 text-xs font-bold transition-colors cursor-pointer ${
                   active
                     ? "border-[#1E4976] bg-[#1E4976] text-white"
                     : done
@@ -653,7 +653,7 @@ export default function InquiryForm({
                 }`}
               >
                 <Icon className="h-3.5 w-3.5 shrink-0" />
-                <span className="truncate">{tab.title}</span>
+                <span>{tab.title}</span>
               </button>
             );
           })}
