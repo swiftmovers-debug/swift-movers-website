@@ -8,39 +8,40 @@ export const GOOGLE_REVIEWS_URL = "https://share.google/kDCyvxSGNqBlxgIYr";
 
 export const VERIFIED_GMB_REVIEWS = [
   {
+    author: "Dr Wealth",
+    rating: 5,
+    quote:
+      "Thank so much Swift Movers in Naivasha for taking away my moving stress. Swift Movers collected my keys, wrapped my seats, boxed and packed every house hold item in my One Bedroom, loaded to their Truck and moved my Items from Naivasha to Fedha, Nairobi. They arranged my house, fitted my curtains and spread my bed. I can't thank you enough Madam Aisha and Swift movers at large. They called to update me during transportation period too. All this happened while I was away. After work I just moved into the new house as if nothing had changed. I recommend Swift movers and the iron lady, Madam Aisha. Thank you so much."
+  },
+  {
     author: "Patrick Chege",
-    location: "Naivasha to Eldoret",
-    serviceOrEstate: "Relocation",
-    date: "12 weeks ago (GMB)",
-    quote: "Thank you Swift Movers for making my relocation from Naivasha to Eldoret convenient and stress free. You are the real..."
+    rating: 5,
+    quote:
+      "Thank you Swift Movers for making my relocation from Naivasha to Eldoret convenient and stress free. You are the real deal bwana... You came packed my household items carefully, wrapped furnitures and loaded the lorry and safely transported them. You showcased professionalism from the moment I contacted you to confirmation of my booking and the D-Day... The interesting part you left my bed well spread and curtains placed. Kudos good job done asanteni sana...Customer service was really great I felt the load of moving lifted and being carried by you... Thank you will surely recommend you..."
   },
   {
     author: "Digifyme Tech",
-    location: "Naivasha",
-    serviceOrEstate: "Last-Minute Move",
-    date: "12 weeks ago (GMB)",
-    quote: "Swift Movers Naivasha genuinely saved me. Another company had let me down last minute, and I was panicking on my..."
+    rating: 5,
+    quote:
+      "Swift Movers Naivasha genuinely saved me. Another company had let me down last minute, and I was panicking on my deadline day with a deposit on the line. I reached out to Swift Movers and they squeezed me in despite their tight schedule.They arrived by 6am and had me packed and on the road to Nairobi within two hours. Everything was handled with so much care — my furniture was well wrapped and packaged, nothing shifted or broke during the whole trip. The team was friendly, professional, and honestly took all the stress off my hands. They even helped arrange things at my new place before they left.If you're relocating in or out of Naivasha, I highly recommend this team. Affordable, reliable, and they treat your things like their own. Couldn't have asked for a smoother move."
   },
   {
     author: "Dennotruevillus Kirui",
-    location: "Naivasha to Nakuru",
-    serviceOrEstate: "Home Move",
-    date: "Apr 26, 2025",
-    quote: "Just a short move but an emotional one -- I was leaving my childhood home in Naivasha moving to Nakuru. The Swift Movers..."
+    rating: 5,
+    quote:
+      "Just a short move but an emotional one — I was leaving my childhood home in Naivasha moving to Nakuru. The Swift Movers team was gentle, understanding, and patient. They took time to listen, labeled all the boxes properly, and handled sentimental items like photo frames and books with such kindness. I genuinely felt supported during the whole process."
   },
   {
     author: "James Amani",
-    location: "Kenya Relocation",
-    serviceOrEstate: "Relocation",
-    date: "Apr 25, 2025 (Moved Apr 5, 2024)",
-    quote: "I Moved on April 5, 2024 I was really anxious about relocating my..."
+    rating: 5,
+    quote:
+      "I Moved on April 5, 2024I was really anxious about relocating my home from Naivasha to Kisumu, especially with my glass furnitures and vintage piano. But Swift Movers came through in the best way possible. They arrived on time at 6:30 AM, packed everything with care, and updated me constantly throughout the journey. By 9 PM, everything was intact. I didn’t even have to lift a finger. Highly recommend them!"
   },
   {
     author: "Samuel Gitonga",
-    location: "Naivasha to Machakos",
-    serviceOrEstate: "Short-Notice Move",
-    date: "Apr 23, 2025",
-    quote: "I honestly cannot thank them enough. I had to move from Naivasha to Machakos on very short notice, and they completely..."
+    rating: 5,
+    quote:
+      "I honestly can’t thank them enough. I had to move from Naivasha to Machakos on very short notice, and they completely took the stress off my shoulders. I simply handed them the keys and a list of what needed to be moved — and they handled everything with such care. They wrapped all my fragile antiques so well. I’d 100% recommend them to anyone looking for a smooth, worry-free move.Swift mover Naivasha"
   }
 ];
 
@@ -62,26 +63,19 @@ export default function ReviewsSection({
     return null;
   }
 
-  const reviewSchema = {
+    const reviewSchema = {
     "@context": "https://schema.org",
     "@type": "MovingCompany",
     "@id": `${SITE_CONFIG.domain}#moving-company-reviews`,
     name: SITE_CONFIG.businessName,
     url: SITE_CONFIG.domain,
     aggregateRating: {
-
       "@type": "AggregateRating",
-
       ratingValue: 5,
-
       bestRating: 5,
-
       worstRating: 1,
-
       reviewCount: verifiedReviews.length
-
     },
-
     review: verifiedReviews.map((item) => ({
       "@type": "Review",
       author: {
@@ -90,7 +84,7 @@ export default function ReviewsSection({
       },
       reviewRating: {
         "@type": "Rating",
-        ratingValue: 5,
+        ratingValue: item.rating ?? 5,
         bestRating: 5,
         worstRating: 1
       },
