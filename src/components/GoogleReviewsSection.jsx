@@ -17,7 +17,7 @@ export default function GoogleReviewsSection() {
           <p className="text-sm text-slate-600 leading-relaxed">
             See feedback from clients who moved with us across {SITE_CONFIG.gbpLocation} and two-way routes across Kenya.
           </p>
-          <div className="flex items-center gap-1 text-[#F7941D] pt-1=" aria-label="5 out of 5 stars">
+          <div role="img" className="flex items-center gap-1 text-[#F7941D] pt-1" aria-label="5 out of 5 stars">
             <Star className="h-4 w-4 fill-current" />
             <Star className="h-4 w-4 fill-current" />
             <Star className="h-4 w-4 fill-current" />
