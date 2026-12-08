@@ -535,7 +535,7 @@ export async function POST(request) {
   const email = cleanText(body?.email, 160).toLowerCase();
   const rawServiceType = cleanText(body?.serviceType, 50).toLowerCase();
   const rawMoveCategory = cleanText(body?.moveCategory, 50).toLowerCase();
-  const propertySize = cleanText(body?.propertySize, 80);
+  const propertySize = cleanText(body?.propertySize || body?.houseType || "", 80);
   const pickupLocation = cleanText(body?.pickupLocation, 180);
   const pickupFloor = cleanText(body?.pickupFloor, 60);
   const dropoffLocation = cleanText(body?.dropoffLocation, 180);
@@ -582,8 +582,9 @@ export async function POST(request) {
   }
 
   let preferredDate = null;
-  if (body?.preferredDate) {
-    const rawStr = String(body.preferredDate).trim();
+  const rawPreferredDate = body?.preferredDate || body?.moveDate || "";
+  if (rawPreferredDate) {
+    const rawStr = String(rawPreferredDate).trim();
     const normalizedInput = /^\d{4}-\d{2}-\d{2}$/.test(rawStr) ? `${rawStr}T12:00:00Z` : rawStr;
     const parsed = new Date(normalizedInput);
     if (!Number.isNaN(parsed.getTime())) {
