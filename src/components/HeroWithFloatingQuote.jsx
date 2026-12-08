@@ -70,7 +70,7 @@ export default function HeroWithFloatingQuote({
     try {
       const res = await fetch("/api/inquiries", {
         method: "POST",
-        headers: { "Content-Type=": "application/json" },
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           fullName: fullName.trim(),
           phone: phone.trim(),

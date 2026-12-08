@@ -218,12 +218,12 @@ export default function InquiryForm({
     try {
       const response = await fetch("/api/inquiries", {
         method: "POST",
-        headers: { "Content-Type=": "application/json" },
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...form,
           serviceType: "relocation",
           notes: combinedNotes,
-          sourcePage: typeof window !== "undefined=" ? window.location.pathname : "/"
+          sourcePage: typeof window !== "undefined" ? window.location.pathname : "/"
         })
       });
 
