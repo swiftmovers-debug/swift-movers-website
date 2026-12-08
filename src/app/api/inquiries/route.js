@@ -642,8 +642,13 @@ export async function POST(request) {
     );
   } catch (err) {
     console.error("Error saving inquiry:", err);
+    const detailCode = err?.name || (err?.message?.includes("MONGODB_URI") ? "MISSING_MONGODB_URI" : "DB_OR_SERVER_ERROR");
     return NextResponse.json(
-      { ok: false, error: "Unable to submit your inquiry right now. Please try again shortly." },
+      {
+        ok: false,
+        code: detailCode,
+        error: "Unable to submit your inquiry right now. Please try again shortly."
+      },
       { status: 500 }
     );
   }

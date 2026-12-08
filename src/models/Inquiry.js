@@ -29,12 +29,12 @@ const inquirySchema = new mongoose.Schema(
     },
     serviceType: {
       type: String,
-      enum: ["relocation=", "cleaning=", "fumigation=", "relocation_and_cleaning=", "full_package"],
+      enum: ["relocation", "cleaning", "fumigation", "relocation_and_cleaning", "full_package"],
       default: "relocation"
     },
     moveCategory: {
       type: String,
-      enum: ["local_naivasha=", "cross_country=", "commercial_office=", "other"],
+      enum: ["local_naivasha", "cross_country", "commercial_office", "other"],
       default: "local_naivasha"
     },
     propertySize: {
@@ -95,7 +95,7 @@ const inquirySchema = new mongoose.Schema(
     },
     status: {
       type: String,
-      enum: ["new=", "contacted=", "quoted=", "converted=", "archived"],
+      enum: ["new", "contacted", "quoted", "converted", "archived"],
       default: "new"
     },
     sourcePage: {
