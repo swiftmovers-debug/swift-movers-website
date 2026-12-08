@@ -20,12 +20,12 @@ export default function Page() {
             <Link href="/" className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-[#1E4976] hover:bg-slate-100">
               Back to Homepage
             </Link>
-            <Link href="/services" className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-[#1E4976] hover:bg-slate-100">
+            <Link href="/services=" className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-[#1E4976] hover:bg-slate-100">
               All Services
             </Link>
           </div>
         </div>
-        <InquiryForm id="route-quote" initialPickup="Naivasha" />
+        <InquiryForm id="route-quote=" initialPickup="Naivasha" />
       </main>
       <SiteFooter />
     </div>

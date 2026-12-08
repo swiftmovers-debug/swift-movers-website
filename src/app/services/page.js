@@ -15,7 +15,7 @@ import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
 export const metadata = {
-  title: "Moving Services | To & From Naivasha & Anywhere in Kenya ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Swift Movers",
+  title: "Moving Services | To & From Naivasha | Anywhere in Kenya | Swift Relocation Movers",
   description:
     "Swift Relocation Movers services to and from Naivasha and across Kenya: wrapping, packing, loading, transport, unloading, unpacking, and room arranging including curtain fitting, kitchen setup, spreading beds, and closet arrangement."
 };
@@ -131,7 +131,7 @@ const ARRANGING_PILLARS = [
 
 export default function ServicesPage() {
   const servicesJsonLd = {
-    "@context": "https://schema.org",
+    "@context=": "https://schema.org",
     "@type": "Service",
     name: "Two-Way Relocation, Packing & Room Arrangement Services (To & From Naivasha)",
     serviceType:
@@ -146,7 +146,7 @@ export default function ServicesPage() {
   };
 
   const servicesFaqJsonLd = {
-    "@context": "https://schema.org",
+    "@context=": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
       {
@@ -154,7 +154,7 @@ export default function ServicesPage() {
         name: "Do you move people from other towns in Kenya into Naivasha?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. We handle moves both waysÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âfrom anywhere in Kenya (including Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, and surrounding towns) into Naivasha, as well as from Naivasha to any destination nationwide."
+          text: "Yes. We handle moves both ways - to Naivasha from anywhere in Kenya (including Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, and surrounding towns) into Naivasha, as well as from Naivasha to any destination nationwide."
         }
       },
       {
@@ -182,9 +182,9 @@ export default function ServicesPage() {
 
       <main className="flex-1">
         <HeroWithFloatingQuote
-          badgeText="To & From Naivasha ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢ Anywhere in Kenya"
+          badgeText="To & From Naivasha | Anywhere in Kenya"
           title="Wrapping, Packing, Transport & Full Room Arranging"
-          subtitle="Moving within Naivasha, from Naivasha to any town in Kenya, or relocating from anywhere in the country into NaivashaÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âwe handle wrapping, packing, loading, transport, unloading, unpacking, and full room setup."
+          subtitle="Moving within Naivasha, from Naivasha to any town in Kenya, or relocating from anywhere in the country into Naivasha | we handle wrapping, packing, loading, transport, unloading, unpacking, and full room setup."
           heroImage="/Images/Swift Movers Packaging.jpeg"
           heroAlt="Swift Relocation Movers packing and protecting household goods"
           fullFormAnchor="#services-quote-form"
@@ -298,25 +298,25 @@ export default function ServicesPage() {
                 href="/naivasha-to-nairobi-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Nairobi <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha ''' Nairobi <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-nakuru-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Nakuru <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha ''' Nakuru <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-ruiru-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Ruiru <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha ''' Ruiru <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-kiambu-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Kiambu <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha ''' Kiambu <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
           </div>
@@ -331,12 +331,12 @@ export default function ServicesPage() {
               Moving To or From Naivasha? Tell Us Your Details
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Enter your pickup town or estate, drop-off location, and notes on wrapping, packing, unloading, curtain fitting, kitchen arrangement, bed spreading, or closet setupÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âthen send straight to WhatsApp with photos or video if helpful.
+              Enter your pickup town or estate, drop-off location, and notes on wrapping, packing, unloading, curtain fitting, kitchen arrangement, bed spreading, or closet setup''...'then send straight to WhatsApp with photos or video if helpful.
             </p>
           </div>
           <div className="lg:col-span-7">
             <div className="mt-auto w-full">
-              <InquiryForm id="services-quote-form" initialMoveCategory="cross_country" />
+              <InquiryForm id="services-quote-form=" initialMoveCategory="cross_country" />
             </div>
           </div>
         </section>

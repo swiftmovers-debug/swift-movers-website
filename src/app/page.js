@@ -161,13 +161,13 @@ const FAQS = [
 ];
 
 const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
+  "@context=": "https://schema.org",
+  "@type=": "FAQPage",
   mainEntity: FAQS.map((item) => ({
-    "@type": "Question",
+    "@type=": "Question",
     name: item.q,
     acceptedAnswer: {
-      "@type": "Answer",
+      "@type=": "Answer",
       text: item.a
     }
   }))
@@ -250,7 +250,7 @@ export default function HomePage() {
         </section>
 
         {/* Services Section with Dedicated Service Landing Page Links */}
-        <section id="services" className="py-12 sm:py-16 mx-auto max-w-6xl px-4 sm:px-6">
+        <section id="services=" className="py-12 sm:py-16 mx-auto max-w-6xl px-4 sm:px-6">
           <div className="max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
               What We Do
@@ -297,7 +297,7 @@ export default function HomePage() {
         </section>
 
         {/* What's Included on a Full Move */}
-        <section id="whats-included" className="border-y border-slate-200 bg-white py-12 sm:py-16">
+        <section id="whats-included=" className="border-y border-slate-200 bg-white py-12 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-7 space-y-4">
               <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
@@ -333,7 +333,7 @@ export default function HomePage() {
         </section>
 
         {/* How It Works & Why Choose Swift Relocation Movers */}
-        <section id="how-it-works" className="py-12 sm:py-16 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <section id="how-it-works=" className="py-12 sm:py-16 mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-5">
             <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
               How It Works
@@ -356,7 +356,7 @@ export default function HomePage() {
             </ol>
           </div>
 
-          <div id="why-us" className="lg:col-span-6 rounded-2xl border border-slate-200 bg-white p-6 space-y-4">
+          <div id="why-us=" className="lg:col-span-6 rounded-2xl border border-slate-200 bg-white p-6 space-y-4">
             <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
               Local Advantage
             </p>
@@ -375,7 +375,7 @@ export default function HomePage() {
         </section>
 
         {/* Areas Served (Real Links Only for Built Pages) & Pricing Guidance */}
-        <section id="coverage" className="border-y border-slate-200 bg-white py-12 sm:py-16">
+        <section id="coverage=" className="border-y border-slate-200 bg-white py-12 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-7 space-y-5">
               <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
@@ -431,7 +431,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div id="pricing" className="lg:col-span-5 rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-4">
+            <div id="pricing=" className="lg:col-span-5 rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-4">
               <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
                 Pricing Factors
               </p>
@@ -459,7 +459,7 @@ export default function HomePage() {
         </section>
 
         {/* Photo Gallery & Room Setup Showcase */}
-        <section id="our-work" className="py-12 sm:py-16 mx-auto max-w-6xl px-4 sm:px-6 space-y-8">
+        <section id="our-work=" className="py-12 sm:py-16 mx-auto max-w-6xl px-4 sm:px-6 space-y-8">
           <div className="max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
               Photo Gallery
@@ -495,7 +495,7 @@ export default function HomePage() {
         <GoogleReviewsSection />
 
         {/* FAQ Section */}
-        <section id="faq" className="border-t border-slate-200 bg-slate-50 py-12 sm:py-16">
+        <section id="faq=" className="border-t border-slate-200 bg-slate-50 py-12 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-6">
             <div className="max-w-2xl">
               <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">

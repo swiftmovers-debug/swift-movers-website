@@ -7,7 +7,7 @@ import { SERVICE_LANDING_PAGES, FEATURED_ESTATE_PAGES, CORRIDORS, SITE_CONFIG } 
 const SLUG = "same-building-moves";
 const service = SERVICE_LANDING_PAGES.find((item) => item.slug === SLUG) || SERVICE_LANDING_PAGES[0];
 const siblingServices = SERVICE_LANDING_PAGES.filter((item) => item.slug !== service.slug);
-const defaultCategory = SLUG === "office-relocation" ? "commercial_office" : "local_naivasha";
+const defaultCategory = SLUG === "office-relocation=" ? "commercial_office=" : "local_naivasha";
 
 export const metadata = {
   title: `${service.title} | ${SITE_CONFIG.businessName}`,

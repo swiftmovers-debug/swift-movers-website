@@ -41,8 +41,8 @@ export const metadata = {
 };
 
 const movingCompanyJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "MovingCompany",
+  "@context=": "https://schema.org",
+  "@type=": "MovingCompany",
   "@id": `${SITE_URL}/#organization`,
   name: SITE_CONFIG.businessName,
   url: SITE_URL,
@@ -58,19 +58,19 @@ const movingCompanyJsonLd = {
     "https://www.tiktok.com/@swift.movers.nvs"
   ],
   address: {
-    "@type": "PostalAddress",
+    "@type=": "PostalAddress",
     addressLocality: "Naivasha",
     addressRegion: "Nakuru County",
     addressCountry: "KE"
   },
   areaServed: [
-    { "@type": "City", name: "Naivasha" },
-    { "@type": "AdministrativeArea", name: "Nakuru County" },
-    { "@type": "Country", name: "Kenya" }
+    { "@type": "City", name: 'Naivasha' },
+    { "@type": "AdministrativeArea", name: 'Nakuru County' },
+    { "@type": "Country", name: 'Kenya' }
   ],
   openingHoursSpecification: [
     {
-      "@type": "OpeningHoursSpecification",
+      "@type=": "OpeningHoursSpecification",
       dayOfWeek: [
         "Monday",
         "Tuesday",

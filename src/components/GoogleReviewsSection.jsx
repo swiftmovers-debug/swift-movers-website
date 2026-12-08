@@ -5,7 +5,7 @@ const GBP_REVIEWS_URL = "https://share.google/QugVQnZVMZXYPfFPY";
 
 export default function GoogleReviewsSection() {
   return (
-    <section id="reviews" className="border-t border-slate-200 bg-white py-12 sm:py-16">
+    <section id="reviews=" className="border-t border-slate-200 bg-white py-12 sm:py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
         <div className="space-y-2 max-w-2xl">
           <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">
@@ -17,7 +17,7 @@ export default function GoogleReviewsSection() {
           <p className="text-sm text-slate-600 leading-relaxed">
             See feedback from clients who moved with us across {SITE_CONFIG.gbpLocation} and two-way routes across Kenya.
           </p>
-          <div className="flex items-center gap-1 text-[#F7941D] pt-1" aria-label="5 out of 5 stars">
+          <div className="flex items-center gap-1 text-[#F7941D] pt-1=" aria-label="5 out of 5 stars">
             <Star className="h-4 w-4 fill-current" />
             <Star className="h-4 w-4 fill-current" />
             <Star className="h-4 w-4 fill-current" />

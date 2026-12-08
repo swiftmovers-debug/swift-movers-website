@@ -7,7 +7,7 @@ const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
 const PHONE_TEL = "tel:+254113769913";
 
 export default function HeroWithFloatingQuote({
-  badgeText = "To & From Naivasha • Anywhere in Kenya",
+  badgeText = "To & From Naivasha | Anywhere in Kenya",
   title,
   subtitle,
   heroImage = "/Images/Swift Movers Hero Image.jpg",
@@ -32,7 +32,7 @@ export default function HeroWithFloatingQuote({
   const whatsappUrl =
     "https://wa.me/254113769913?text=" +
     encodeURIComponent(
-      `Hello Swift Relocation Movers, I need a moving quote.\nName: ${fullName || "-"}\nPhone: ${phone || "-"}\nHouse Type: ${houseType}\nRoute: ${pickup || "Pickup Location"} to ${dropoff || "Drop-off Location"}\nDate: ${moveDate || "Flexible"}`
+      `Hello Swift Relocation Movers, I need a moving quote.\nName: ${fullName || "-"}\nPhone: ${phone || "-"}\nHouse Type: ${houseType}\nRoute: ${pickup || "Pickup Location="} to ${dropoff || "Drop-off Location="}\nDate: ${moveDate || "Flexible"}`
     );
 
   function handleSwapLocations() {
@@ -70,7 +70,7 @@ export default function HeroWithFloatingQuote({
     try {
       const res = await fetch("/api/inquiries", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type=": "application/json" },
         body: JSON.stringify({
           fullName: fullName.trim(),
           phone: phone.trim(),
@@ -144,7 +144,7 @@ export default function HeroWithFloatingQuote({
               href={fullFormAnchor}
               className="inline-flex items-center gap-1 rounded-full border border-[#FDB913]/50 bg-[#122d49]/85 hover:bg-[#122d49] px-3.5 py-1.5 text-[#FDB913] transition-colors"
             >
-              Full Moving Details ↓
+              Full Moving Details "
             </a>
           </div>
         </div>
@@ -158,7 +158,7 @@ export default function HeroWithFloatingQuote({
                 STEP {step} OF 2
               </span>
               <span>
-                Quick Get a Quote — {step === 1 ? "Your Contact & House Type" : "Pickup, Drop-Off & Date"}
+                Quick Get a Quote - {step === 1 ? "Your Contact & House Type" : "Pickup, Drop-Off & Date"}
               </span>
             </div>
 
@@ -170,7 +170,7 @@ export default function HeroWithFloatingQuote({
               >
                 1. Basics
               </button>
-              <span>•</span>
+              <span></span>
               <button
                 type="button"
                 onClick={() => setStep(2)}
@@ -187,7 +187,7 @@ export default function HeroWithFloatingQuote({
                 <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <p className="text-sm font-extrabold text-[#1E4976]">
-                    Quote Request Logged — Ref: {submittedRef}
+                    Quote Request Logged " Ref: {submittedRef}
                   </p>
                   <p className="text-xs text-slate-600 mt-0.5">
                     Our team will follow up on {phone}, or you can message us on WhatsApp right away.

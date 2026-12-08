@@ -5,9 +5,9 @@ import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
 export const metadata = {
-  title: "About Us | Swift Relocation Movers — To & From Naivasha & Across Kenya",
+  title: "About Us | Swift Relocation Movers  To & From Naivasha & Across Kenya",
   description:
-    "Learn about Swift Relocation Movers based in Naivasha, Nakuru County—providing structured home, apartment, and office relocation within Naivasha, from Naivasha nationwide, and from anywhere in Kenya into Naivasha."
+    'Learn about Swift Relocation Movers based in Naivasha, Nakuru County providing structured home, apartment, and office relocation within Naivasha, from Naivasha nationwide, and from anywhere in Kenya into Naivasha.'
 };
 
 const TEAM_FLEET_PHOTOS = [
@@ -32,10 +32,10 @@ const TEAM_FLEET_PHOTOS = [
 ];
 
 const CORRIDOR_LINKS = [
-  { href: "/naivasha-to-nairobi-movers", label: "Naivasha ↔ Nairobi Movers" },
-  { href: "/naivasha-to-nakuru-movers", label: "Naivasha ↔ Nakuru Movers" },
-  { href: "/naivasha-to-ruiru-movers", label: "Naivasha ↔ Ruiru Movers" },
-  { href: "/naivasha-to-kiambu-movers", label: "Naivasha ↔ Kiambu Movers" }
+  { href: '/naivasha-to-nairobi-movers', label: "Naivasha <-> Nairobi Movers" },
+  { href: '/naivasha-to-nakuru-movers', label: "Naivasha <-> Nakuru Movers" },
+  { href: '/naivasha-to-ruiru-movers', label: "Naivasha <-> Ruiru Movers" },
+  { href: '/naivasha-to-kiambu-movers', label: "Naivasha <-> Kiambu Movers" }
 ];
 
 export default function AboutPage() {
@@ -45,9 +45,9 @@ export default function AboutPage() {
 
       <main className="flex-1">
         <HeroWithFloatingQuote
-          badgeText="Based in Naivasha • Two-Way Moves Across Kenya"
+          badgeText="Based in Naivasha  Two-Way Moves Across Kenya"
           title="About Swift Relocation Movers"
-          subtitle="Rooted in Naivasha, Nakuru County, Swift Relocation Movers handles organized home, apartment, and office relocation—within Naivasha, from Naivasha to any town in Kenya, and from anywhere in the country into Naivasha."
+          subtitle="Rooted in Naivasha, Nakuru County, Swift Relocation Movers handles organized home, apartment, and office relocation within Naivasha, from Naivasha to any town in Kenya, and from anywhere in the country into Naivasha."
           heroImage="/Images/Swift Movers Team Naivasha.jpeg"
           heroAlt="Swift Relocation Movers team in Naivasha"
           initialMoveCategory="cross_country"
@@ -110,7 +110,7 @@ export default function AboutPage() {
             </div>
             <h2 className="mt-3 text-lg font-extrabold text-[#1E4976]">Both Ways Across Kenya</h2>
             <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-              Structured relocations from anywhere in Kenya (Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, Ruiru, Kiambu &amp; beyond) into Naivasha—and from Naivasha to any destination nationwide.
+              Structured relocations from anywhere in Kenya (Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, Ruiru, Kiambu &amp; beyond) into Naivasha"and from Naivasha to any destination nationwide.
             </p>
           </div>
 
@@ -120,7 +120,7 @@ export default function AboutPage() {
             </div>
             <h2 className="mt-3 text-lg font-extrabold text-[#1E4976]">Care From Start to Setup</h2>
             <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-              Focused on careful wrapping, packing, loading, transport, unloading, unpacking, and room arranging—including curtain fitting, kitchen setup, bed spreading, and closet arrangement.
+              Focused on careful wrapping, packing, loading, transport, unloading, unpacking, and room arranging"including curtain fitting, kitchen setup, bed spreading, and closet arrangement.
             </p>
           </div>
         </section>
@@ -155,17 +155,17 @@ export default function AboutPage() {
               Share your house or office size, pickup town or estate, drop-off location, floor details, and preferred moving date to receive a reference number and fast follow-up.
             </p>
             <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold">
-              <Link href="/services" className="text-[#1E4976] hover:text-[#F7941D]">
-                Explore Services →
+              <Link href="/services=" className="text-[#1E4976] hover:text-[#F7941D]">
+                Explore Services '
               </Link>
-              <Link href="/contact" className="text-[#1E4976] hover:text-[#F7941D]">
-                Contact Us →
+              <Link href="/contact=" className="text-[#1E4976] hover:text-[#F7941D]">
+                Contact Us '
               </Link>
             </div>
           </div>
 
           <div className="lg:col-span-7">
-            <InquiryForm id="about-quote-form" initialMoveCategory="cross_country" />
+            <InquiryForm id="about-quote-form=" initialMoveCategory="cross_country" />
           </div>
         </section>
       </main>

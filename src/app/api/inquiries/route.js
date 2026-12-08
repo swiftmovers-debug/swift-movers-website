@@ -1,10 +1,13 @@
-import crypto from "node:crypto";
+﻿import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { connectToDatabase } from "@/lib/mongodb";
 import Inquiry from "@/models/Inquiry";
 
-const DEFAULT_WHATSAPP_TO = "254113769913";
+const DEFAULT_WHATSAPP_TO =
+  process.env.WHATSAPP_ALERT_TO ||
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ||
+  "254113769913";
 
 const ALLOWED_SERVICES = new Set([
   "relocation",
@@ -84,7 +87,7 @@ function generateReferenceCode() {
 
 function formatWhatsAppPhone(raw) {
   const digits = String(raw || DEFAULT_WHATSAPP_TO).replace(/\D/g, "");
-  if (!digits) return DEFAULT_WHATSAPP_TO;
+  if (!digits) return String(DEFAULT_WHATSAPP_TO).replace(/\D/g, "");
   if (digits.startsWith("0") && digits.length === 10) {
     return `254${digits.slice(1)}`;
   }
@@ -383,7 +386,6 @@ async function sendOptionalEmailAlert(inquiryDoc) {
     return;
   }
 
-  
   const transporter = nodemailer.createTransport({
     host: smtpHost,
     port: smtpPort,

@@ -11,7 +11,7 @@ const WHATSAPP_LINK =
   encodeURIComponent("Hello Swift Relocation Movers, I would like to ask about a relocation quote.");
 
 export const metadata = {
-  title: "Contact Us | Swift Relocation Movers — To & From Naivasha & Across Kenya",
+  title: "Contact Us | Swift Relocation Movers  To & From Naivasha & Across Kenya",
   description:
     "Contact Swift Relocation Movers in Naivasha, Nakuru County. Call or WhatsApp 0113 769 913 for local Naivasha moves, outbound relocations nationwide, or moves from anywhere in Kenya into Naivasha."
 };
@@ -23,7 +23,7 @@ export default function ContactPage() {
 
       <main className="flex-1">
         <HeroWithFloatingQuote
-          badgeText="Direct Relocation Desk • To & From Naivasha"
+          badgeText="Direct Relocation Desk  To & From Naivasha"
           title="Contact Swift Relocation Movers"
           subtitle="Call or WhatsApp 0113 769 913 or start a quick quote above for local Naivasha moves, outbound relocations nationwide, and moves from anywhere in Kenya into Naivasha."
           heroImage="/Images/Swift Movers Team Uniform 1.jpeg"
@@ -81,7 +81,7 @@ export default function ContactPage() {
                     rel="noopener noreferrer"
                     className="inline-block mt-1 text-xs font-bold text-emerald-700 hover:underline"
                   >
-                    Open WhatsApp Chat →
+                    Open WhatsApp Chat '
                   </a>
                 </div>
               </div>
@@ -91,7 +91,7 @@ export default function ContactPage() {
                 <div>
                   <h2 className="text-sm font-extrabold text-[#1E4976]">Base &amp; Two-Way Coverage</h2>
                   <p className="text-xs text-slate-600 mt-0.5">
-                    Based in Naivasha, Nakuru County • Moving within Naivasha, from Naivasha nationwide, and from anywhere in Kenya (Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, Ruiru, Kiambu &amp; beyond) into Naivasha.
+                    Based in Naivasha, Nakuru County  Moving within Naivasha, from Naivasha nationwide, and from anywhere in Kenya (Nairobi, Nakuru, Mombasa, Eldoret, Kisumu, Ruiru, Kiambu &amp; beyond) into Naivasha.
                   </p>
                 </div>
               </div>
@@ -107,14 +107,14 @@ export default function ContactPage() {
               </div>
 
               <div className="pt-3 border-t border-slate-100 flex flex-wrap gap-3 text-xs font-bold">
-                <Link href="/services" className="text-[#1E4976] hover:text-[#F7941D]">View Services →</Link>
-                <Link href="/about" className="text-[#1E4976] hover:text-[#F7941D]">About Us →</Link>
+                <Link href="/services=" className="text-[#1E4976] hover:text-[#F7941D]">View Services "</Link>
+                <Link href="/about=" className="text-[#1E4976] hover:text-[#F7941D]">About Us "</Link>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-7">
-            <InquiryForm id="contact-quote-form" initialMoveCategory="cross_country" />
+            <InquiryForm id="contact-quote-form=" initialMoveCategory="cross_country" />
           </div>
         </section>
       </main>

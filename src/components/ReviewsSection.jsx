@@ -40,7 +40,7 @@ export const VERIFIED_GMB_REVIEWS = [
     location: "Naivasha to Machakos",
     serviceOrEstate: "Short-Notice Move",
     date: "Apr 23, 2025",
-    quote: "I honestly can't thank them enough. I had to move from Naivasha to Machakos on very short notice, and they completely..."
+    quote: "I honestly cannot thank them enough. I had to move from Naivasha to Machakos on very short notice, and they completely..."
   }
 ];
 
@@ -63,15 +63,15 @@ export default function ReviewsSection({
   }
 
   const reviewSchema = {
-    "@context": "https://schema.org",
-    "@type": "MovingCompany",
+    "@context=": "https://schema.org",
+    "@type=": "MovingCompany",
     "@id": `${SITE_CONFIG.domain}#moving-company-reviews`,
     name: SITE_CONFIG.businessName,
     url: SITE_CONFIG.domain,
     review: verifiedReviews.map((item) => ({
-      "@type": "Review",
+      "@type=": "Review",
       author: {
-        "@type": "Person",
+        "@type=": "Person",
         name: item.author
       },
       reviewBody: item.quote

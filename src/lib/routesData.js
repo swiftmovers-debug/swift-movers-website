@@ -167,7 +167,7 @@ export const CORRIDORS = [
       "Kitchen, Sitting Area & Bedroom Setup",
       "M-Pesa | Mon-Sat, 24 Hours"
     ],
-    routeProfile: "A long-distance move between Naivasha and Mombasa covers serious mileage, so items need solid protective wrapping, tight strapping, and realistic scheduling from loading to delivery. Once unloaded, our crew helps set up your roomsspreading beds, fitting curtains, and organizing the kitchen, sitting area, and bedroomsso you aren't left surrounded by unpacked clutter. Flatbed with hydraulic lift transport is provided in Naivasha.",
+    routeProfile: "A long-distance move between Naivasha and Mombasa covers serious mileage, so items need solid protective wrapping, tight strapping, and realistic scheduling from loading to delivery. Once unloaded, our crew helps set up your roomsspreading beds, fitting curtains, and organizing the kitchen, sitting area, and bedroomsso you are not left surrounded by unpacked clutter. Flatbed with hydraulic lift transport is provided in Naivasha.",
     whatWeHandle: [
       "Long-distance two-way house, apartment, and office moves between Naivasha and Mombasa",
       "Protective wrapping and load securing for appliances, mattresses, glass, and furniture over long highway distances",
@@ -362,7 +362,7 @@ export const CORRIDORS = [
 ];
 
 const SHARED_GATE_PASS_PARAGRAPHS = [
-  "Our truck needs a gate pass to enter __ESTATE__. The client approves the gate pass and confirms our arrival with the security officer before move day. At the gate, the pass, permit and security check takes about 5 minutes, and our entry and exit times are recorded. Send us your move date and preferred arrival time, and let the security officer know we're coming, so the truck isn't held at the gate."
+  "Our truck needs a gate pass to enter __ESTATE__. The client approves the gate pass and confirms our arrival with the security officer before move day. At the gate, the pass, permit and security check takes about 5 minutes, and our entry and exit times are recorded. Send us your move date and preferred arrival time, and let the security officer know we are coming, so the truck is not held at the gate."
 ];
 
 const SHARED_GATE_FAQS = [
@@ -388,7 +388,7 @@ export const FEATURED_ESTATE_PAGES = [
     subheading:
       "Careful packing, protective wrapping and full room setup for homes in Green Park.",
     intro:
-      "Moving in or out of Green Park? Swift Relocation Movers handles the whole job: packing, disassembly, loading, transport, offloading, reassembly and arranging your rooms. We've completed 7 moves in Green Park and plan each one around the estate's gate pass process.",
+      "Moving in or out of Green Park? Swift Relocation Movers handles the whole job: packing, disassembly, loading, transport, offloading, reassembly and arranging your rooms. We have completed 7 moves in Green Park and plan each one around the estate's gate pass process.",
     whatWeHandle: [
       "Moves for bungalows, guest houses and mansionettes",
       "Protective wrapping for glass dining tables, TVs, art, mattresses and other high-value items",
@@ -398,13 +398,13 @@ export const FEATURED_ESTATE_PAGES = [
       "Two-way moves between Green Park and Nairobi, Nakuru and other towns"
     ],
     gatePassParagraphs: [
-      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Green Park"),
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__=", "Green Park"),
       "When you request a quote, tell us the number of rooms, floors and stairs, and any large items such as sofa sets, so we send the right vehicle and crew."
     ],
     faqs: [
       {
         q: "How much does it cost to move house in Green Park?",
-        a: "The price depends on house size, floors and stairs, distance, packing needs and the vehicle required. Send your details and we'll quote before move day."
+        a: "The price depends on house size, floors and stairs, distance, packing needs and the vehicle required. Send your details and we will quote before move day."
       },
       SHARED_GATE_FAQS[0],
       SHARED_GATE_FAQS[1],
@@ -440,13 +440,13 @@ export const FEATURED_ESTATE_PAGES = [
       "Moves within Villa View, to other Naivasha estates, or to Nairobi, Nakuru, Kiambu and other towns"
     ],
     gatePassParagraphs: [
-      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Villa View"),
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__=", "Villa View"),
       "The earlier you share your floor levels, stairs and large items, the better we can match the vehicle and crew."
     ],
     faqs: [
       {
         q: "How much does it cost to move house in Villa View?",
-        a: "It depends on size, floors, distance, packing and vehicle. Share your details and we'll confirm a quote."
+        a: "It depends on size, floors, distance, packing and vehicle. Share your details and we will confirm a quote."
       },
       {
         q: "Do you protect floors and walls?",
@@ -472,7 +472,7 @@ export const FEATURED_ESTATE_PAGES = [
     subheading:
       "Full packing, careful loading and room-by-room setup for homes in Panda.",
     intro:
-      "Looking for movers in Panda, Naivasha? We've completed 13 moves in Panda, covering bungalows, guest houses and mansionettes. Our crew wraps, disassembles, loads, transports, offloads and sets up each room, whether you're moving within Panda or across Kenya.",
+      "Looking for movers in Panda, Naivasha? We have completed 13 moves in Panda, covering bungalows, guest houses and mansionettes. Our crew wraps, disassembles, loads, transports, offloads and sets up each room, whether you're moving within Panda or across Kenya.",
     whatWeHandle: [
       "Multi-layer wrapping for appliances, leather and fabric sofas, and glass items",
       "Disassembly and reassembly of beds, wardrobes and modular furniture",
@@ -481,7 +481,7 @@ export const FEATURED_ESTATE_PAGES = [
       "Two-way highway moves to Nairobi, Nakuru and other towns"
     ],
     gatePassParagraphs: [
-      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Panda"),
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__=", "Panda"),
       "For homes with several rooms, tell us the room count, floors and large items so we plan the right crew size."
     ],
     faqs: [

@@ -15,19 +15,19 @@ export const metadata = {
 
 export default function CorridorLandingPage() {
   const movingCompanySchema = {
-    "@context": "https://schema.org",
-    "@type": "MovingCompany",
+    "@context=": "https://schema.org",
+    "@type=": "MovingCompany",
     "@id": `${SITE_CONFIG.domain}/${corridor.slug}#moving-company`,
     name: SITE_CONFIG.businessName,
     url: `${SITE_CONFIG.domain}/${corridor.slug}`,
     telephone: SITE_CONFIG.phoneInternational,
     email: SITE_CONFIG.email,
     areaServed: [
-      { "@type": "Place", name: "Naivasha, Kenya" },
-      { "@type": "Place", name: `${corridor.town}, Kenya` }
+      { "@type": "Place", name: 'Naivasha, Kenya' },
+      { "@type=": "Place", name: `${corridor.town}, Kenya` }
     ],
     address: {
-      "@type": "PostalAddress",
+      "@type=": "PostalAddress",
       addressLocality: "Naivasha",
       addressRegion: "Nakuru County",
       addressCountry: "KE"
@@ -35,25 +35,25 @@ export default function CorridorLandingPage() {
   };
 
   const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
+    "@context=": "https://schema.org",
+    "@type=": "FAQPage",
     mainEntity: corridor.faqs.map((item) => ({
-      "@type": "Question",
+      "@type=": "Question",
       name: item.q,
       acceptedAnswer: {
-        "@type": "Answer",
+        "@type=": "Answer",
         text: item.a
       }
     }))
   };
 
   const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
+    "@context=": "https://schema.org",
+    "@type=": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE_CONFIG.domain },
-      { "@type": "ListItem", position: 2, name: "Coverage", item: `${SITE_CONFIG.domain}/#coverage` },
-      { "@type": "ListItem", position: 3, name: corridor.label, item: `${SITE_CONFIG.domain}/${corridor.slug}` }
+      { "@type": "ListItem", position: 1, name: 'Home', item: SITE_CONFIG.domain },
+      { "@type": "ListItem", position: 2, name: 'Coverage', item: `${SITE_CONFIG.domain}/#coverage` },
+      { "@type=": "ListItem", position: 3, name: corridor.label, item: `${SITE_CONFIG.domain}/${corridor.slug}` }
     ]
   };
 
@@ -213,7 +213,7 @@ export default function CorridorLandingPage() {
                 Book a two-way move on {corridor.label}
               </h2>
               <p className="text-xs text-slate-200">
-                {SITE_CONFIG.hoursLabel} â€¢ Call or WhatsApp {SITE_CONFIG.phoneDisplay} â€¢ M-Pesa accepted
+                {SITE_CONFIG.hoursLabel}  Call or WhatsApp {SITE_CONFIG.phoneDisplay}  M-Pesa accepted
               </p>
             </div>
             <a

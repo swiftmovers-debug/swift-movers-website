@@ -56,7 +56,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
           <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             Home
           </Link>
-          <Link href="/services" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
+          <Link href="/services=" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             Services
           </Link>
 
@@ -105,10 +105,10 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
             </div>
           </div>
 
-          <Link href="/about" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
+          <Link href="/about=" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             About Us
           </Link>
-          <Link href="/contact" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
+          <Link href="/contact=" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             Detailed Quote
           </Link>
         </nav>
@@ -188,7 +188,7 @@ export function SiteHeader({ quoteHref = "#quick-quote" }) {
               <span>Coverage: Estates &amp; Two-Way Routes ({FEATURED_ESTATE_PAGES.length + CORRIDORS.length})</span>
               <ChevronDown
                 className={`h-4 w-4 text-[#F7941D] transition-transform duration-150 ${
-                  mobileCoverageOpen ? "rotate-180" : ""
+                  mobileCoverageOpen ? "rotate-180=" : ""
                 }`}
               />
             </button>
@@ -332,10 +332,10 @@ export function SiteFooter() {
         <div className="pt-5 border-t border-white/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-slate-200">
           <span>&copy; {new Date().getFullYear()} {SITE_CONFIG.businessName}</span>
           <div className="flex flex-wrap items-center gap-5 font-semibold">
-            <Link href="/privacy" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
+            <Link href="/privacy=" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
+            <Link href="/terms=" className="underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]">
               Terms of Service
             </Link>
           </div>

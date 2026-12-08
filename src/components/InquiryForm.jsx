@@ -218,12 +218,12 @@ export default function InquiryForm({
     try {
       const response = await fetch("/api/inquiries", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type=": "application/json" },
         body: JSON.stringify({
           ...form,
           serviceType: "relocation",
           notes: combinedNotes,
-          sourcePage: typeof window !== "undefined" ? window.location.pathname : "/"
+          sourcePage: typeof window !== "undefined=" ? window.location.pathname : "/"
         })
       });
 
@@ -311,7 +311,7 @@ export default function InquiryForm({
               </p>
               <div className="flex flex-wrap items-center gap-2 mt-0.5">
                 <h3 className="text-base sm:text-lg font-extrabold text-[#1E4976]">
-                  Ref: <span className="font-mono text-[#b45309]">{submittedRef}</span>  • ¬Â {submittedSummary?.fullName}
+                  Ref: <span className="font-mono text-[#b45309]">{submittedRef}</span>    {submittedSummary?.fullName}
                 </h3>
                 <button
                   type="button"
@@ -352,7 +352,7 @@ export default function InquiryForm({
         </div>
 
         <p className="text-xs text-slate-600 border-t border-slate-200/80 pt-3">
-          Tap <span className="font-semibold text-slate-800">WhatsApp Now</span> and hit <span className="font-semibold text-slate-800">Send</span> to share your pre-filled details • ¬Âyou can also attach photos or a short video of bulky items, stairs, or rooms in the chat for faster quote confirmation.
+          Tap <span className="font-semibold text-slate-800=">WhatsApp Now</span> and hit <span className="font-semibold text-slate-800">Send</span> to share your pre-filled details  you can also attach photos or a short video of bulky items, stairs, or rooms in the chat for faster quote confirmation.
         </p>
       </div>
     );
@@ -388,7 +388,7 @@ export default function InquiryForm({
             >
               1. Basics
             </button>
-            <span> • </span>
+            <span>  </span>
             <button
               type="button"
               onClick={handleHeroNext}
@@ -405,7 +405,7 @@ export default function InquiryForm({
           </div>
         )}
 
-        <div className="hidden" aria-hidden="true">
+        <div className="hidden=" aria-hidden="true">
           <label htmlFor={`${id || "hero"}-companyWebsite`}>Company Website</label>
           <input
             id={`${id || "hero"}-companyWebsite`}
@@ -667,7 +667,7 @@ export default function InquiryForm({
       )}
 
       {/* Hidden Honeypot Field */}
-      <div className="hidden" aria-hidden="true">
+      <div className="hidden=" aria-hidden="true">
         <label htmlFor={`${id || "detailed"}-companyWebsite`}>Company Website</label>
         <input
           id={`${id || "detailed"}-companyWebsite`}
@@ -763,7 +763,7 @@ export default function InquiryForm({
 
           <div className="pt-2 flex items-center justify-between gap-4 border-t border-slate-100">
             <span className="text-xs text-slate-600">
-              Takes less than a minute  • ¬Â next up is your route and floor levels.
+              Takes less than a minute    next up is your route and floor levels.
             </span>
             <button
               type="button"
@@ -949,9 +949,9 @@ export default function InquiryForm({
                       className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm text-slate-900 focus:border-[#1E4976] focus:outline-none"
                     >
                       <option value="">Skip / No TV</option>
-                      <option value='32" - 43" TV'>32&quot;  • ¬Å“ 43&quot; TV</option>
-                      <option value='50" - 55" TV'>50&quot;  • ¬Å“ 55&quot; TV</option>
-                      <option value='65" or Larger TV'>65&quot; or Larger TV</option>
+                      <option value="32 - 43 TV">32&quot; - 43&quot; TV</option>
+                      <option value="50 - 55 TV">50&quot; - 55&quot; TV</option>
+                      <option value="65 or Larger TV">65&quot; or Larger TV</option>
                       <option value="Multiple TVs">Multiple TVs</option>
                     </select>
                   </div>
@@ -1036,14 +1036,14 @@ export default function InquiryForm({
               Your Move Summary
             </p>
             <p className="text-slate-800">
-              <span className="font-semibold">{form.fullName}</span> ({form.phone})  • {" "}
+              <span className="font-semibold=">{form.fullName}</span> ({form.phone})   {" "}
               <span className="font-semibold text-[#1E4976]">{form.propertySize}</span>
             </p>
             <p className="text-slate-700">
               From <span className="font-semibold">{form.pickupLocation}</span> ({form.pickupFloor})
               {form.dropoffLocation ? (
                 <>
-                  {" "} • Â  •  <span className="font-semibold">{form.dropoffLocation}</span> ({form.dropoffFloor})
+                  {" "}     <span className="font-semibold">{form.dropoffLocation}</span> ({form.dropoffFloor})
                 </>
               ) : null}
             </p>
