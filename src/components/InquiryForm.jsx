@@ -405,7 +405,7 @@ export default function InquiryForm({
           </div>
         )}
 
-        <div className="hidden=" aria-hidden="true">
+        <div className="sr-only" aria-hidden="true" style={{ position: "fixed", left: "-9999px", top: 0, width: "1px", height: "1px", overflow: "hidden" }}>
           <label htmlFor={`${id || "hero"}-companyWebsite`}>Company Website</label>
           <input
             id={`${id || "hero"}-companyWebsite`}
@@ -667,7 +667,7 @@ export default function InquiryForm({
       )}
 
       {/* Hidden Honeypot Field */}
-      <div className="hidden=" aria-hidden="true">
+      <div className="sr-only" aria-hidden="true" style={{ position: "fixed", left: "-9999px", top: 0, width: "1px", height: "1px", overflow: "hidden" }}>
         <label htmlFor={`${id || "detailed"}-companyWebsite`}>Company Website</label>
         <input
           id={`${id || "detailed"}-companyWebsite`}
