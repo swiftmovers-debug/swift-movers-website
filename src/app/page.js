@@ -13,7 +13,6 @@ import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import QuickQuoteDock from "@/components/QuickQuoteDock";
 import InquiryForm from "@/components/InquiryForm";
 import MoveSlideshow from "@/components/MoveSlideshow";
-import GoogleReviewsSection from "@/components/GoogleReviewsSection";
 import {
   SITE_CONFIG,
   CORRIDORS,
@@ -492,7 +491,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        <GoogleReviewsSection />
 
         {/* FAQ Section */}
         <section id="faq=" className="border-t border-slate-200 bg-slate-50 py-12 sm:py-16">

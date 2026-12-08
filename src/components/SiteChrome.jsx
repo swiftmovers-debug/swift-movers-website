@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ChevronDown, Menu, X, PhoneCall, Mail, MapPin, MessageCircle, FileText } from "lucide-react";
 import { CORRIDORS, FEATURED_ESTATE_PAGES, SITE_CONFIG } from "@/lib/routesData";
-import ReviewsSection from "@/components/ReviewsSection";
 
 const PHONE_DISPLAY = SITE_CONFIG.phoneDisplay;
 const PHONE_TEL = `tel:${SITE_CONFIG.phoneInternational}`;
@@ -283,7 +282,6 @@ export function SiteFooter() {
   return (
     <footer className="bg-[#1E4976] text-white pt-12 pb-24 md:pb-12">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-8">
-        <ReviewsSection compact id="footer-reviews" />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-4 space-y-3">
             <div className="flex items-center gap-3">
