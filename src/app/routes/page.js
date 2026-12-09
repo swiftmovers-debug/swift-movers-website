@@ -20,7 +20,7 @@ export default function RoutesHubPage() {
             Two-Way Moving Routes &amp; Corridors
           </h1>
           <p className="text-sm sm:text-base text-slate-700 max-w-3xl">
-            {totalCorridorMoves} corridor moves completed with 4-8 crew members and boxed enclosed trucks (Dyna, 403, Canter, FH). TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).
+            {totalCorridorMoves} corridor moves completed with 4-8 crew members and boxed enclosed trucks (Dyna, 403, Canter, FH). TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.
           </p>
         </div>
 
