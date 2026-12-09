@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CheckCircle2, Route, ArrowRight, PhoneCall, Truck, Clock, MapPin, ShieldCheck } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import InquiryForm from "@/components/InquiryForm";
-import { CORRIDORS, FEATURED_ESTATE_PAGES, SERVICE_LANDING_PAGES, SITE_CONFIG } from "@/lib/routesData";
+import { CORRIDORS, FEATURED_ESTATE_PAGES, MOVE_TIME_BENCHMARKS, SERVICE_LANDING_PAGES, SITE_CONFIG } from "@/lib/routesData";
 
 export const dynamicParams = false;
 
@@ -240,6 +240,51 @@ export default async function CorridorLandingPage({ params }) {
               <div className="rounded-xl bg-amber-50/70 border border-amber-200/80 p-4 text-xs sm:text-sm text-slate-800">
                 <strong>Route Proof:</strong> {corridor.proof.jobNote}
               </div>
+            </div>
+          </section>
+
+          <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 space-y-5">
+            <div className="space-y-1.5">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
+                How We Estimate Move Time &amp; Settle Your Home
+              </h2>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                {MOVE_TIME_BENCHMARKS.settledValueSummary}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+              <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
+                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">1-Bedroom Pack &amp; Load</p>
+                <p className="mt-1 text-base font-extrabold text-[#1E4976]">{MOVE_TIME_BENCHMARKS.packAndLoadHours.oneBedroom}</p>
+                <p className="mt-1 text-xs text-slate-600">Packing, boxing, wrapping &amp; loading benchmark</p>
+              </div>
+              <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
+                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">2-Bedroom Pack &amp; Load</p>
+                <p className="mt-1 text-base font-extrabold text-[#1E4976]">{MOVE_TIME_BENCHMARKS.packAndLoadHours.twoBedroom}</p>
+                <p className="mt-1 text-xs text-slate-600">Packing, boxing, wrapping &amp; loading benchmark</p>
+              </div>
+              <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
+                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">3-Bedroom Pack &amp; Load</p>
+                <p className="mt-1 text-base font-extrabold text-[#1E4976]">{MOVE_TIME_BENCHMARKS.packAndLoadHours.threeBedroom}</p>
+                <p className="mt-1 text-xs text-slate-600">Packing, boxing, wrapping &amp; loading benchmark</p>
+              </div>
+            </div>
+
+            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <strong>What Shifts the Clock:</strong> Trucks average ~{MOVE_TIME_BENCHMARKS.averageTruckSpeedKmh} km/h in clear flow, and {MOVE_TIME_BENCHMARKS.variables.charAt(0).toLowerCase() + MOVE_TIME_BENCHMARKS.variables.slice(1)}
+            </p>
+
+            <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
+              <p className="text-xs sm:text-sm font-extrabold text-[#1E4976]">
+                {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.title}
+              </p>
+              <p className="text-xs sm:text-sm font-semibold text-slate-900">
+                {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.breakdown}
+              </p>
+              <p className="text-xs text-slate-700 leading-relaxed">
+                {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.detail}
+              </p>
             </div>
           </section>
 

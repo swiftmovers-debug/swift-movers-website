@@ -34,6 +34,26 @@ const SHARED_GATE_PASS_PARAGRAPHS = [
   "When you request a quote, tell us the number of rooms, floors and stairs, and any large items such as sofa sets, beds, wardrobes, fridges, or office equipment. That helps us assign the right vehicle and crew size before move day."
 ];
 
+export const MOVE_TIME_BENCHMARKS = {
+  averageTruckSpeedKmh: 60,
+  packAndLoadHours: {
+    oneBedroom: "~1.5 hrs",
+    twoBedroom: "~2.5 hrs",
+    threeBedroom: "~3 hrs"
+  },
+  variables:
+    "Actual duration depends on floor level, stairway layout, truck access and parking distance, and highway traffic.",
+  settledValueSummary:
+    "We focus on saving your time and leaving your home ready for normal daily life—clothes arranged in the closet, shoes on the shoe rack, kitchenware placed in kitchen cabinets, beds spread, and curtains fitted so you do not have to adjust a single thing.",
+  nakuruCaseStudy: {
+    title: "Real Move Breakdown: Villa View (Naivasha) to Nakuru (2-Bedroom)",
+    breakdown:
+      "2 hrs packing, boxing, wrapping & loading + 3 hrs in heavy traffic + 2 hrs unpacking & arranging = 7 hrs total from start to a settled, move-in-ready home.",
+    detail:
+      "At a ~60 km/h average truck speed, open ~70-75 km highway transit takes ~1.2-1.25 hrs, while heavy traffic extends the drive—still delivering a complete setup where closets, shoe racks, kitchen cabinets, beds, and curtains are in place for daily life."
+  }
+};
+
 export const CORRIDORS = [
   {
     slug: "naivasha-to-nairobi-movers",
@@ -77,7 +97,7 @@ export const CORRIDORS = [
       "Kasarani", "Mirema", "Parklands", "Ngong Road", "Dagoretti", "Kinoo", "Mountain View",
       "Runda", "Muthaiga", "Rosslyn", "Gigiri"
     ],
-    routeConditions: "Covering roughly 95-100 km in about 2-2.5 hours, early loading helps avoid highway bottlenecks and estate peak hours so our 4-8 crew can wrap, transport in boxed enclosed trucks, and set up rooms in daylight. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Covering roughly 95-100 km in about 2-2.5 hours, early loading helps avoid highway bottlenecks and estate peak hours so our 4-8 crew can wrap, transport in boxed enclosed trucks, and set up rooms in daylight. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting rates begin at KES 24,550 (1 Bedroom), KES 26,950 (2 Bedroom), and KES 29,850 (3 Bedroom), adjusted by total item volume, truck size (Dyna, 403, Canter, or FH), stairs/lifts, and exact pickup/drop-off points.",
     proof: {
       movesCompleted: 47,
@@ -149,7 +169,7 @@ export const CORRIDORS = [
       "Barnabas", "London", "Kiamunyi", "Kabarak", "Olive Inn", "Shaabab", "Racecourse",
       "Ngata", "Salgaa", "Njoro", "Molo", "Subukia"
     ],
-    routeConditions: "Roughly 70-75 km (~1.5 hours) along the Rift Valley highway, with crew sizing (4-8 members) and truck choice (Dyna, 403, Canter, or FH) matched to house size and estate access. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Roughly 70-75 km (~1.5 hours) along the Rift Valley highway, with crew sizing (4-8 members) and truck choice (Dyna, 403, Canter, or FH) matched to house size and estate access. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 22,550 (1 Bedroom), KES 24,950 (2 Bedroom), and KES 27,850 (3 Bedroom), shaped by load size, truck type, stairs or tight lanes, and distance from the main road.",
     proof: {
       movesCompleted: 32,
@@ -220,7 +240,7 @@ export const CORRIDORS = [
       "Gilgil Town", "Elementaita", "Kikopey", "Kasambara", "Kambi Somali",
       "Teacher's Estate", "Karunga", "Eburru", "Marula", "Malewa"
     ],
-    routeConditions: "About 30 km (~35-45 minutes) connecting Naivasha and Gilgil, making same-day loading and room setup straightforward when access and parking are clear. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "About 30 km (~35-45 minutes) connecting Naivasha and Gilgil, making same-day loading and room setup straightforward when access and parking are clear. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 20,350 (1 Bedroom), KES 22,550 (2 Bedroom), and KES 25,550 (3 Bedroom), varying with household volume, truck choice, and stairs or interior plot access.",
     proof: {
       movesCompleted: 17,
@@ -242,7 +262,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -292,7 +312,7 @@ export const CORRIDORS = [
       "Limuru", "Tigoni", "Banana Hill", "Karuri", "Kikuyu", "Thogoto", "Ondiri", "Regen",
       "Gitaru", "Wangige", "Kabete", "Githunguri"
     ],
-    routeConditions: "Roughly 95-110 km (~2-2.5 hours), with careful attention to compound/estate driveways, turning space, and weather protection during transit. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Roughly 95-110 km (~2-2.5 hours), with careful attention to compound/estate driveways, turning space, and weather protection during transit. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 25,650 (1 Bedroom), KES 27,750 (2 Bedroom), and KES 30,150 (3 Bedroom), adjusted by item volume, truck size, stairs/access, and exact estate location.",
     proof: {
       movesCompleted: 39,
@@ -314,7 +334,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -364,7 +384,7 @@ export const CORRIDORS = [
       "Kahawa Wendani", "Kenyatta University (KU) Area", "Githurai 44 & 45", "Kimbo",
       "Toll Station", "Mugutha", "Juja", "Kalimoni", "Witeithie"
     ],
-    routeConditions: "Approximately 110-115 km (~2.5 hours), dispatched same-day with 4-8 crew members and boxed enclosed trucks. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Approximately 110-115 km (~2.5 hours), dispatched same-day with 4-8 crew members and boxed enclosed trucks. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 25,950 (1 Bedroom), KES 28,750 (2 Bedroom), and KES 31,550 (3 Bedroom), depending on load volume, truck size, stairs/floors, and estate access.",
     proof: {
       movesCompleted: 19,
@@ -386,7 +406,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -436,7 +456,7 @@ export const CORRIDORS = [
       "Biafra", "Starehe", "Garissa Road", "Kilimambogo", "Munyu", "Gatuanyaga", "Gatundu",
       "Juja Farm", "Kenol", "Kabati"
     ],
-    routeConditions: "Approximately 130 km (~2.5-3 hours), operated as a same-day two-way move with 4-8 crew members and boxed enclosed trucks. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Approximately 130 km (~2.5-3 hours), operated as a same-day two-way move with 4-8 crew members and boxed enclosed trucks. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 25,950 (1 Bedroom), KES 28,750 (2 Bedroom), and KES 31,550 (3 Bedroom), shaped by item volume, truck choice, floor/stair access, and drop-off distance.",
     proof: {
       movesCompleted: 19,
@@ -458,7 +478,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -508,7 +528,7 @@ export const CORRIDORS = [
       "Kangemi (Nyeri)", "Classic", "Pembe Tatu", "Karatina", "Mweiga", "Naro Moru",
       "Othaya", "Mukurweini", "Chaka"
     ],
-    routeConditions: "Approximately 145-160 km (~3-3.5 hours) on a same-day schedule, with enclosed wrapping helping protect items against cooler highland conditions and road changes. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Approximately 145-160 km (~3-3.5 hours) on a same-day schedule, with enclosed wrapping helping protect items against cooler highland conditions and road changes. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 36,550 (1 Bedroom), KES 38,750 (2 Bedroom), and KES 39,950 (3 Bedroom), influenced by household volume, truck size, access conditions, and exact town/estate stop.",
     proof: {
       movesCompleted: 9,
@@ -530,7 +550,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -580,7 +600,7 @@ export const CORRIDORS = [
       "Chepkoilel", "Maili Nne", "Huruma (Eldoret)", "West Indies", "Sosiani", "Eldoret CBD",
       "Turbo", "Burnt Forest"
     ],
-    routeConditions: "Approximately 230 km (~4-4.5 hours) on a same-day schedule, so starting early matters for daylight unloading and room arrangement. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Approximately 230 km (~4-4.5 hours) on a same-day schedule, so starting early matters for daylight unloading and room arrangement. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 41,750 (1 Bedroom), KES 43,850 (2 Bedroom), and KES 45,950 (3 Bedroom), depending on item volume, truck size, access, and exact drop-off estate.",
     proof: {
       movesCompleted: 3,
@@ -602,7 +622,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -652,7 +672,7 @@ export const CORRIDORS = [
       "Polyview", "Tom Mboya Estate", "Arina", "Kibos", "Nyahera", "Obunga",
       "Nyamasaria", "Ahero", "Maseno"
     ],
-    routeConditions: "Approximately 260 km (~4.5-5.5 hours) on a same-day schedule, with early dispatch recommended so offloading and room setup finish comfortably. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Approximately 260 km (~4.5-5.5 hours) on a same-day schedule, with early dispatch recommended so offloading and room setup finish comfortably. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 43,550 (1 Bedroom), KES 45,850 (2 Bedroom), and KES 47,950 (3 Bedroom), depending on volume, truck size, access, and destination neighborhood.",
     proof: {
       movesCompleted: 3,
@@ -674,7 +694,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -724,7 +744,7 @@ export const CORRIDORS = [
       "Makupa", "Changamwe", "Mikindani", "Miritini", "Port Reitz", "Likoni",
       "Diani (Ukunda)", "Kwale", "Kilifi"
     ],
-    routeConditions: "Approximately 575-590 km (~9-11 hours) operated as an overnight move, with boxed enclosed transport protecting items over long distance and coastal weather. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Approximately 575-590 km (~9-11 hours) operated as an overnight move, with boxed enclosed transport protecting items over long distance and coastal weather. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "All moves towards the Coast vary since they involve overnight travel; pricing is confirmed upon request based on load size, truck type, overnight schedule, and destination.",
     proof: {
       movesCompleted: 1,
@@ -746,7 +766,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -800,7 +820,7 @@ export const CORRIDORS = [
       "Koinange", "Losogwa", "Mutanga", "Marmanet", "Rumuruti", "Ndaragwa", "Shamata",
       "Maili Nne (Nyahururu)"
     ],
-    routeConditions: "Approximately 125-140 km (~1.5-3 hours) on a same-day schedule, with enclosed trucks protecting goods across highland stretches and rural/town access roads. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Approximately 125-140 km (~1.5-3 hours) on a same-day schedule, with enclosed trucks protecting goods across highland stretches and rural/town access roads. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 23,750 (1 Bedroom), KES 25,550 (2 Bedroom), and KES 28,550 (3 Bedroom), depending on load size, truck type, and road/compound access.",
     proof: {
       movesCompleted: 1,
@@ -822,7 +842,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
@@ -872,7 +892,7 @@ export const CORRIDORS = [
       "Mumbuni", "Mutituni", "Kimutwa", "Kyumvi", "Makutano", "Mua Hills",
       "Athi River", "Kitengela", "Joska", "Malaa", "Kangundo", "Tala"
     ],
-    routeConditions: "Roughly 175-190 km (~2-3.5 hours) on a same-day schedule, with boxed enclosed transport protecting items across highway and town stretches. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Roughly 175-190 km (~2-3.5 hours) on a same-day schedule, with boxed enclosed transport protecting items across highway and town stretches. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 39,350 (1 Bedroom), KES 41,650 (2 Bedroom), and KES 43,750 (3 Bedroom), depending on household volume, truck type, and access conditions.",
     proof: {
       movesCompleted: 1,
@@ -894,7 +914,7 @@ export const CORRIDORS = [
       },
       {
         q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
-        a: "TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
+        a: "Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha."
       }
     ],
     related: [
