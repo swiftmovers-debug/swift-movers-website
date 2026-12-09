@@ -7,6 +7,7 @@ export default function sitemap() {
   const staticRoutes = [
     "",
     "/services",
+    "/routes",
     "/about",
     "/contact",
     "/privacy",

@@ -18,353 +18,6 @@ export const SITE_CONFIG = {
   hoursLabel: "Monday to Saturday, 24 hours"
 };
 
-export const CORRIDORS = [
-  {
-    slug: "naivasha-to-nairobi-movers",
-    town: "Nairobi",
-    label: "Naivasha <-> Nairobi",
-    directionalHeading: "Movers from Naivasha to Nairobi & Nairobi to Naivasha",
-    summary: "Two-way house, apartment, and office moves between Naivasha and Nairobi with full room setuparranging your kitchen, sitting area, and bedrooms, spreading beds, and fitting curtains. Flatbed with hydraulic lift transport is provided in Naivasha.",
-    highlights: [
-      "Naivasha <-> Nairobi Two-Way Moves",
-      "Kitchen, Sitting Area & Bedroom Setup",
-      "Beds Spread & Curtains Fitted on Arrival",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "Moving between Naivasha and Nairobi comes down to timing and building/estate logistics. Whether you are leaving a Naivasha compound or heading into a Nairobi apartment or estate, early morning loading helps beat highway congestion and gives the crew enough daylight to wrap, offload, assemble beds, fit curtains, and arrange the kitchen, sitting area, and bedrooms without rushing at night.",
-    whatWeHandle: [
-      "Two-way moves between Naivasha and Nairobi for bedsitters, apartments, bungalows, mansionettes, and offices",
-      "Protective wrapping for sofas, glass tables, TVs, cookers, fridges, and fragile kitchenware before highway transit",
-      "Full room arrangement on arrival: spreading beds, fitting curtains, and setting up the sitting area, bedrooms, and kitchen",
-      "Note: Flatbed with hydraulic lift transport is offered in Naivasha rather than as a long-haul highway corridor service"
-    ],
-    faqs: [
-      {
-        q: "How do you plan a Naivasha to Nairobi (or Nairobi to Naivasha) move around traffic?",
-        a: "We confirm your pickup time, floor/stair layout, and estate or apartment access rules ahead of move day so loading starts on time and your rooms get arranged smoothly on arrival."
-      },
-      {
-        q: "Does the crew arrange the kitchen, sitting area, and bedrooms after a Nairobi move?",
-        a: "Yes. We place furniture in the right rooms, spread beds, fit curtains, and organize your kitchen, sitting area, and bedrooms so the house feels settled."
-      },
-      {
-        q: "Is flatbed with hydraulic lift transport available on the Nairobi highway?",
-        a: "We provide flatbed with hydraulic lift service in Naivasha; for Naivasha-Nairobi moves, tell us your household or office items so we assign the right moving truck or pickup."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-nakuru-movers",
-    town: "Nakuru",
-    label: "Naivasha <-> Nakuru",
-    directionalHeading: "Movers from Naivasha to Nakuru & Nakuru to Naivasha",
-    summary: "Two-way household shifts and furniture transport between Naivasha and Nakuru, complete with protective wrapping and room arrangement. Flatbed with hydraulic lift service is offered in Naivasha.",
-    highlights: [
-      "Naivasha <-> Nakuru Rift Valley Moves",
-      "Sofas, Beds, Wardrobes & Shop Furniture",
-      "Kitchen, Living & Bedroom Arrangement",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "Because Naivasha and Nakuru are relatively close along the Rift Valley, clients frequently use this route for full household moves, shifting between rental homes, or moving newly bought furniture and appliances. Sharing whether your drop-off has tight estate lanes, stairs, or ground-floor parking helps us pick the right vehicle and crew size before dispatch.",
-    whatWeHandle: [
-      "Two-way residential moves and furniture transport between Naivasha and Nakuru",
-      "Disassembly and reassembly of beds and wardrobes plus protective wrapping for delicate items",
-      "Setting up the kitchen, sitting area, and bedroomsincluding spreading beds and fitting curtains",
-      "Note: Flatbed with hydraulic lift transport is provided in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "What details matter most for a Naivasha to Nakuru move quote?",
-        a: "Let us know the house size or items moving, pickup and drop-off areas, stairs or upper floors, and your preferred date via 0113 769 913 or WhatsApp."
-      },
-      {
-        q: "Can you move furniture from a shop or home between Naivasha and Nakuru?",
-        a: "Yes. We wrap, load, transport, and place furniture into your sitting area, bedrooms, or kitchen."
-      },
-      {
-        q: "Do you accept M-Pesa for Naivasha-Nakuru bookings?",
-        a: "Yes, we accept M-Pesa and confirm all booking details before move day."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-ruiru-movers",
-    town: "Ruiru",
-    label: "Naivasha <-> Ruiru",
-    directionalHeading: "Movers from Naivasha to Ruiru & Ruiru to Naivasha",
-    summary: "Two-way relocations between Naivasha and Ruiru courts, gated estates, and homes, with careful wrapping and full room arrangement. Flatbed with hydraulic lift service is available in Naivasha.",
-    highlights: [
-      "Naivasha <-> Ruiru Estate & Court Moves",
-      "Advance Gate & Access Coordination",
-      "Beds Spread, Curtains & Room Setup",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "Many moves between Naivasha and Ruiru involve gated courts, estates with security checks, or multi-storey residential blocks where truck turnaround space and arrival time matter. Letting security know your expected arrival windowand telling us about stairs or large sofaskeeps unloading and room setup moving cleanly.",
-    whatWeHandle: [
-      "Two-way moves between Naivasha and Ruiru apartments, courts, bungalows, and mansionettes",
-      "Protective wrapping for electronics, glass, mattresses, and household furniture",
-      "Arranging your kitchen, sitting area, and bedrooms, including spreading beds and fitting curtains",
-      "Note: Flatbed with hydraulic lift transport is provided in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "How should I handle gate security for a move in Ruiru or Naivasha?",
-        a: "Confirm your move date and expected arrival time early and notify estate security or management in advance if a gate pass or visitor clearance is required."
-      },
-      {
-        q: "Will your crew spread beds and fit curtains when we arrive?",
-        a: "Yes. We handle bed spreading, curtain fitting, and arranging the kitchen, sitting area, and bedrooms."
-      },
-      {
-        q: "How do I pay?",
-        a: "We accept M-Pesa. Confirm payment details when booking via 0113 769 913 or WhatsApp."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-kiambu-movers",
-    town: "Kiambu",
-    label: "Naivasha <-> Kiambu",
-    directionalHeading: "Movers from Naivasha to Kiambu & Kiambu to Naivasha",
-    summary: "Two-way home and mansionette moves between Naivasha and Kiambu with protective wrapping and complete room arrangement. Flatbed with hydraulic lift service is offered in Naivasha.",
-    highlights: [
-      "Naivasha <-> Kiambu Two-Way Moves",
-      "Mansionettes, Compounds & Homes",
-      "Kitchen, Sitting Area & Bedroom Setup",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "Moving between Naivasha and Kiambu often brings together highway travel and residential compounds or multi-room homes with sloped access, steps, or tight turns. Sharing your floor levels, compound layout, and large items ahead of time lets us send the right crew and wrapping materials.",
-    whatWeHandle: [
-      "Two-way moves between Naivasha and Kiambu for family homes, mansionettes, apartments, and compounds",
-      "Disassembly and reassembly of beds and furniture with protective wrapping",
-      "Full room arrangement across the kitchen, sitting area, and bedroomsincluding spreading beds and fitting curtains",
-      "Note: Flatbed with hydraulic lift transport is provided in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "Do you move larger homes and mansionettes between Naivasha and Kiambu?",
-        a: "Yes. Tell us your room count, floors or stairs, and large items such as sofa sets or wardrobes so we match the crew and vehicle."
-      },
-      {
-        q: "What does room arrangement include on arrival?",
-        a: "We place items in their rooms, arrange the kitchen, sitting area, and bedrooms, spread beds, and fit curtains."
-      },
-      {
-        q: "Is M-Pesa accepted?",
-        a: "Yes. We accept M-Pesa and confirm details before move day via 0113 769 913."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-mombasa-movers",
-    town: "Mombasa",
-    label: "Naivasha <-> Mombasa",
-    directionalHeading: "Movers from Naivasha to Mombasa & Mombasa to Naivasha",
-    summary: "Long-distance two-way household and office moves between Naivasha and Mombasa with thorough wrapping and room arrangement. Flatbed with hydraulic lift transport is provided in Naivasha.",
-    highlights: [
-      "Naivasha <-> Mombasa Long-Distance Moves",
-      "Multi-Layer Wrapping & Load Securing",
-      "Kitchen, Sitting Area & Bedroom Setup",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "A long-distance move between Naivasha and Mombasa covers serious mileage, so items need solid protective wrapping, tight strapping, and realistic scheduling from loading to delivery. Once unloaded, our crew helps set up your roomsspreading beds, fitting curtains, and organizing the kitchen, sitting area, and bedroomsso you are not left surrounded by unpacked clutter. Flatbed with hydraulic lift transport is provided in Naivasha.",
-    whatWeHandle: [
-      "Long-distance two-way house, apartment, and office moves between Naivasha and Mombasa",
-      "Protective wrapping and load securing for appliances, mattresses, glass, and furniture over long highway distances",
-      "Arranging your kitchen, sitting area, and bedrooms on arrival, including bed spreading and curtain fitting",
-      "Note: Flatbed with hydraulic lift transport is offered in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "How do you prepare household items for a long trip between Naivasha and Mombasa?",
-        a: "We wrap fragile and bulky items protectively, secure loads carefully inside the vehicle, and plan the schedule so offloading and room setup stay organized."
-      },
-      {
-        q: "Do you arrange rooms after a long-distance move to or from Mombasa?",
-        a: "Yes. We arrange the kitchen, sitting area, and bedrooms, spread beds, and fit curtains on arrival."
-      },
-      {
-        q: "Is flatbed with hydraulic lift service available in Mombasa?",
-        a: "Nowe provide flatbed with hydraulic lift service in Naivasha. Contact 0113 769 913 or WhatsApp to confirm the right truck for your Naivasha-Mombasa move."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-eldoret-movers",
-    town: "Eldoret",
-    label: "Naivasha <-> Eldoret",
-    directionalHeading: "Movers from Naivasha to Eldoret & Eldoret to Naivasha",
-    summary: "Two-way Rift Valley house and office moves between Naivasha and Eldoret with protective wrapping and room arrangement. Flatbed with hydraulic lift service is provided in Naivasha.",
-    highlights: [
-      "Naivasha <-> Eldoret Two-Way Moves",
-      "Wrapping, Assembly & Room Setup",
-      "Beds Spread & Curtains Fitted",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "Moving between Naivasha and Eldoret is a substantial Rift Valley run where clear pickup timing, careful item wrapping, and organized arrival setup keep the whole shift manageable. Share your room count, stairs, and large items early so we plan the load and crew properly.",
-    whatWeHandle: [
-      "Two-way house, apartment, and office moves between Naivasha and Eldoret",
-      "Protective wrapping for TVs, glass, kitchenware, and furniture plus bed/furniture assembly",
-      "Room setup across the kitchen, sitting area, and bedrooms, including spreading beds and fitting curtains",
-      "Note: Flatbed with hydraulic lift transport is provided in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "Do you handle moves both from Naivasha to Eldoret and from Eldoret to Naivasha?",
-        a: "Yes. We run two-way relocations in both directions between Naivasha and Eldoret."
-      },
-      {
-        q: "Does the move include bed spreading, curtain fitting, and room arrangement?",
-        a: "Yes. We arrange your kitchen, sitting area, and bedrooms, spread beds, and fit curtains."
-      },
-      {
-        q: "How do we confirm payment?",
-        a: "We accept M-Pesa. Confirm payment details when booking via 0113 769 913 or WhatsApp."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-kisumu-movers",
-    town: "Kisumu",
-    label: "Naivasha <-> Kisumu",
-    directionalHeading: "Movers from Naivasha to Kisumu & Kisumu to Naivasha",
-    summary: "Two-way household and office moves between Naivasha and Kisumu with protective wrapping and room setup. Flatbed with hydraulic lift service is provided in Naivasha.",
-    highlights: [
-      "Naivasha <-> Kisumu Two-Way Moves",
-      "Careful Wrapping & Transit Securing",
-      "Kitchen, Sitting Area & Bedroom Setup",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "A move between Naivasha and Kisumu takes careful planning around item protection, departure timing, and room-by-room placement at the destination. Telling us early about fragile items, stairs, and preferred move dates helps us coordinate the right vehicle and crew.",
-    whatWeHandle: [
-      "Two-way residential and office moves between Naivasha and Kisumu",
-      "Protective wrapping for appliances, electronics, mattresses, and furniture",
-      "Setting up the kitchen, sitting area, and bedroomsincluding spreading beds and fitting curtains",
-      "Note: Flatbed with hydraulic lift transport is provided in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "How do I request a quote for a Naivasha-Kisumu move?",
-        a: "Send your pickup and drop-off points, house or office size, floors/stairs, large items, and preferred date via the quote form or call/WhatsApp 0113 769 913."
-      },
-      {
-        q: "Will your crew arrange our rooms on arrival?",
-        a: "Yes. We arrange the kitchen, sitting area, and bedrooms, spread beds, and fit curtains."
-      },
-      {
-        q: "Do you accept M-Pesa?",
-        a: "Yes, we accept M-Pesa and confirm details before move day."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-nyeri-movers",
-    town: "Nyeri",
-    label: "Naivasha <-> Nyeri",
-    directionalHeading: "Movers from Naivasha to Nyeri & Nyeri to Naivasha",
-    summary: "Two-way moves and furniture transport between Naivasha and Nyeri with wrapping, assembly, and room arrangement. Flatbed with hydraulic lift service is provided in Naivasha.",
-    highlights: [
-      "Naivasha <-> Nyeri Two-Way Moves",
-      "Wrapping, Bed Setup & Curtains",
-      "Kitchen, Living & Bedroom Arrangement",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "Relocating between Naivasha and Nyeri involves varying road gradients, compound access, and home sizes. Sharing details on stairs, driveways, and bulky items ahead of time helps us prepare the right wrapping materials, assembly tools, and crew support.",
-    whatWeHandle: [
-      "Two-way residential moves and furniture transport between Naivasha and Nyeri",
-      "Disassembly and reassembly of beds and household furniture with protective wrapping",
-      "Arranging your kitchen, sitting area, and bedrooms, including spreading beds and fitting curtains",
-      "Note: Flatbed with hydraulic lift transport is provided in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "Can you move furniture only or a full house between Naivasha and Nyeri?",
-        a: "Yes. We handle full house moves as well as furniture transport and room arrangement."
-      },
-      {
-        q: "Are beds spread and curtains fitted as part of room setup?",
-        a: "Yes. Spreading beds, fitting curtains, and arranging the kitchen, sitting area, and bedrooms are included in our room setup."
-      },
-      {
-        q: "Do you accept M-Pesa?",
-        a: "Yes. We accept M-Pesa and confirm payment details before move day."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-thika-movers",
-    town: "Thika",
-    label: "Naivasha <-> Thika",
-    directionalHeading: "Movers from Naivasha to Thika & Thika to Naivasha",
-    summary: "Two-way home, shop, and office moves between Naivasha and Thika with protective wrapping and room arrangement. Flatbed with hydraulic lift service is provided in Naivasha.",
-    highlights: [
-      "Naivasha <-> Thika Two-Way Moves",
-      "Homes, Shops & Office Shifts",
-      "Beds Spread & Curtains Fitted",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "Moving between Naivasha and Thika covers family homes, apartments, and shop or office relocations where clear scheduling and careful item handling keep downtime low. Let us know your room count, access stairs, and large items when booking so we plan the dispatch properly.",
-    whatWeHandle: [
-      "Two-way house, apartment, shop, and office moves between Naivasha and Thika",
-      "Protective wrapping for household furniture, appliances, and commercial items",
-      "Full room arrangement across the kitchen, sitting area, and bedrooms, including spreading beds and fitting curtains",
-      "Note: Flatbed with hydraulic lift transport is provided in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "Do you handle office or shop moves alongside house moves between Naivasha and Thika?",
-        a: "Yes. We support residential moves as well as office, shop, and furniture transport between Naivasha and Thika."
-      },
-      {
-        q: "Does the crew arrange rooms on arrival?",
-        a: "Yes. We arrange the kitchen, sitting area, and bedrooms, spread beds, and fit curtains."
-      },
-      {
-        q: "Is M-Pesa accepted?",
-        a: "Yes, M-Pesa is accepted; confirm details with our team at 0113 769 913 before move day."
-      }
-    ]
-  },
-  {
-    slug: "naivasha-to-gilgil-movers",
-    town: "Gilgil",
-    label: "Naivasha <-> Gilgil",
-    directionalHeading: "Movers from Naivasha to Gilgil & Gilgil to Naivasha",
-    summary: "Two-way house moves and furniture transport between Naivasha and Gilgil with protective wrapping and full room setup. Flatbed with hydraulic lift service is provided in Naivasha.",
-    highlights: [
-      "Naivasha <-> Gilgil Local Corridor",
-      "House Moves & Furniture Delivery",
-      "Kitchen, Sitting Area & Bedroom Setup",
-      "M-Pesa | Mon-Sat, 24 Hours"
-    ],
-    routeProfile: "Because Gilgil is right next door to Naivasha, moves between the two towns are straightforward to schedule for full homes, furniture loads, or quick shifts when crew slots allowstill with full protective wrapping, bed assembly, bed spreading, curtain fitting, and kitchen/sitting area/bedroom arrangement.",
-    whatWeHandle: [
-      "Two-way house moves and furniture transport between Naivasha and Gilgil",
-      "Protective wrapping, disassembly, and reassembly of beds and furniture",
-      "Room setup covering the kitchen, sitting area, and bedrooms, plus spreading beds and fitting curtains",
-      "Note: Flatbed with hydraulic lift transport is provided in Naivasha"
-    ],
-    faqs: [
-      {
-        q: "Can you handle smaller furniture shifts as well as full house moves between Naivasha and Gilgil?",
-        a: "Yes. We handle single-item or furniture transport as well as full house moves between Naivasha and Gilgil."
-      },
-      {
-        q: "Will your team spread beds, fit curtains, and arrange rooms on arrival?",
-        a: "Yes. We spread beds, fit curtains, and arrange your kitchen, sitting area, and bedrooms."
-      },
-      {
-        q: "Do you accept M-Pesa?",
-        a: "Yes. We accept M-Pesa and confirm details before move day via 0113 769 913 or WhatsApp."
-      }
-    ]
-  }
-];
-
-const SHARED_GATE_PASS_PARAGRAPHS = [
-  "Our truck needs a gate pass to enter __ESTATE__. The client approves the gate pass and confirms our arrival with the security officer before move day. At the gate, the pass, permit and security check takes about 5 minutes, and our entry and exit times are recorded. Send us your move date and preferred arrival time, and let the security officer know we are coming, so the truck is not held at the gate."
-];
-
 const SHARED_GATE_FAQS = [
   {
     q: "Do I need a gate pass for the moving truck?",
@@ -373,6 +26,883 @@ const SHARED_GATE_FAQS = [
   {
     q: "How long does gate clearance take?",
     a: "About 5 minutes for the pass, permit and security check. Entry and exit times are recorded."
+  }
+];
+
+const SHARED_GATE_PASS_PARAGRAPHS = [
+  "Many gated estates and apartments around __ESTATE__ require gate passes, advance security notification, or designated moving windows for trucks and crew. Share your move date, estimated arrival window, and any management or landlord rules when booking so we can coordinate smoothly.",
+  "When you request a quote, tell us the number of rooms, floors and stairs, and any large items such as sofa sets, beds, wardrobes, fridges, or office equipment. That helps us assign the right vehicle and crew size before move day."
+];
+
+export const CORRIDORS = [
+  {
+    slug: "naivasha-to-nairobi-movers",
+    town: "Nairobi",
+    label: "Naivasha <-> Nairobi",
+    metaTitle: "Naivasha to Nairobi Movers (Two-Way) | House & Office Moving",
+    metaDescription: "Naivasha to Nairobi and Nairobi to Naivasha movers (47 moves completed). Same-day enclosed trucks, 4-8 crew, standard 1-3BR apartment starting rates from KES 24,550.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers runs same-day two-way house and office moves between Naivasha and Nairobi (~95-100 km, ~2-2.5 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 24,550 (1BR), KES 26,950 (2BR), and KES 29,850 (3BR). Paid via M-Pesa, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 47,
+      distance: "~95-100 km",
+      driveTime: "~2-2.5 hours",
+      usualCustomer: "1 Bedroom and 2 Bedroom houses (plus standard 3BR apartments & offices)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Nairobi)",
+      startingPrices: "Standard 1BR from KES 24,550 | 2BR from KES 26,950 | 3BR from KES 29,850"
+    },
+    summary: "Two-way house, apartment, and office moves between Naivasha and Nairobi with protective wrapping and room arrangement on arrival. Flatbed with hydraulic lift transport is provided in Naivasha.",
+    highlights: [
+      "47 Moves Completed on Route",
+      "Same-Day Enclosed Truck & 4-8 Crew",
+      "1BR From KES 24,550 | 2BR From KES 26,950",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "Apartment & Family Transfers Both Ways",
+        detail: "Designed for 1-bedroom and 2-bedroom houses—as well as standard 3-bedroom apartments—moving out of Naivasha or relocating back from Nairobi with beds spread, curtains fitted, and kitchen, sitting area, and bedrooms arranged."
+      },
+      {
+        title: "Estate, Lift & Parking Coordination",
+        detail: "Handles Nairobi apartments and gated estates where lift booking, loading bay access, visitor/gate clearance, or tight parking affects offloading speed."
+      }
+    ],
+    destinationAreas: [
+      "Fedha", "Westlands", "Embakasi", "Ngara", "Wangige", "Uthiru", "Kilimani", "Kileleshwa",
+      "Lavington", "Karen", "Lang'ata", "South B", "South C", "Nairobi West", "Syokimau",
+      "Mlolongo", "Donholm", "Buruburu", "Umoja", "Kahawa West", "Roysambu", "Zimmerman",
+      "Kasarani", "Mirema", "Parklands", "Ngong Road", "Dagoretti", "Kinoo", "Mountain View",
+      "Runda", "Muthaiga", "Rosslyn", "Gigiri"
+    ],
+    routeConditions: "Covering roughly 95-100 km in about 2-2.5 hours, early loading helps avoid highway bottlenecks and estate peak hours so our 4-8 crew can wrap, transport in boxed enclosed trucks, and set up rooms in daylight. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting rates begin at KES 24,550 (1 Bedroom), KES 26,950 (2 Bedroom), and KES 29,850 (3 Bedroom), adjusted by total item volume, truck size (Dyna, 403, Canter, or FH), stairs/lifts, and exact pickup/drop-off points.",
+    proof: {
+      movesCompleted: 47,
+      jobNote: "47 completed moves along the Naivasha-Nairobi corridor using 4-8 crew members and boxed enclosed trucks, with identical two-way handling and M-Pesa settlement."
+    },
+    whatWeHandle: [
+      "Two-way moves between Naivasha and Nairobi for 1-3BR homes, apartments, and offices",
+      "Protective wrapping before transit in boxed & enclosed Dyna, 403, Canter, or FH trucks",
+      "Room setup on arrival: spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
+    ],
+    faqs: [
+      {
+        q: "How much does a standard move between Naivasha and Nairobi start at?",
+        a: "For standard apartments, starting rates are KES 24,550 for a 1-bedroom, KES 26,950 for a 2-bedroom, and KES 29,850 for a 3-bedroom, depending on items and access."
+      },
+      {
+        q: "Is the Naivasha-Nairobi move same-day in both directions?",
+        a: "Yes. It is a ~95-100 km (~2-2.5 hour) same-day move with 4-8 crew members and works the same whether moving from Naivasha to Nairobi or Nairobi to Naivasha."
+      },
+      {
+        q: "Are TV mounting, DSTV, internet, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we can help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha <-> Kiambu Movers" },
+      { href: "/naivasha-to-ruiru-movers", label: "Naivasha <-> Ruiru Movers" },
+      { href: "/naivasha-to-gilgil-movers", label: "Naivasha <-> Gilgil Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-nakuru-movers",
+    town: "Nakuru",
+    label: "Naivasha <-> Nakuru",
+    metaTitle: "Naivasha to Nakuru Movers (Two-Way) | Rift Valley Moving",
+    metaDescription: "Naivasha to Nakuru and Nakuru to Naivasha movers (32 moves completed). Same-day enclosed trucks, ~70-75 km / ~1.5 hrs, standard 1-3BR apartment rates from KES 22,550.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers handles same-day two-way moves between Naivasha and Nakuru (~70-75 km, ~1.5 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 22,550 (1BR), KES 24,950 (2BR), and KES 27,850 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 32,
+      distance: "~70-75 km",
+      driveTime: "~1.5 hours",
+      usualCustomer: "1 Bedroom and 2 Bedroom houses (plus standard 3BR apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Nakuru)",
+      startingPrices: "Standard 1BR from KES 22,550 | 2BR from KES 24,950 | 3BR from KES 27,850"
+    },
+    summary: "Same-day two-way residential moves and household transport between Naivasha and Nakuru with protective wrapping and room arrangement.",
+    highlights: [
+      "32 Moves Completed on Route",
+      "~70-75 km / ~1.5 Hrs Same-Day Move",
+      "1BR From KES 22,550 | 2BR From KES 24,950",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "Rift Valley 1BR & 2BR House Shifts",
+        detail: "Built around 1-bedroom and 2-bedroom household relocations (plus standard 3-bedroom apartments) between Naivasha and Nakuru estates."
+      },
+      {
+        title: "Direct Same-Day Setup",
+        detail: "With ~1.5 hours transit time on the ~70-75 km corridor, loading and room arrangement—spreading beds, fitting curtains, and setting up living and kitchen spaces—can happen smoothly on the same day."
+      }
+    ],
+    destinationAreas: [
+      "Milimani", "Section 58", "Naka", "Whitehouse", "Lanet", "Free Area", "Pipeline",
+      "Barnabas", "London", "Kiamunyi", "Kabarak", "Olive Inn", "Shaabab", "Racecourse",
+      "Ngata", "Salgaa", "Njoro", "Molo", "Subukia"
+    ],
+    routeConditions: "Roughly 70-75 km (~1.5 hours) along the Rift Valley highway, with crew sizing (4-8 members) and truck choice (Dyna, 403, Canter, or FH) matched to house size and estate access. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 22,550 (1 Bedroom), KES 24,950 (2 Bedroom), and KES 27,850 (3 Bedroom), shaped by load size, truck type, stairs or tight lanes, and distance from the main road.",
+    proof: {
+      movesCompleted: 32,
+      jobNote: "32 completed moves between Naivasha and Nakuru with 4-8 crew members, enclosed trucks, and consistent same-day two-way service."
+    },
+    whatWeHandle: [
+      "Two-way moves between Naivasha and Nakuru for 1-3BR standard apartments and houses",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
+    ],
+    faqs: [
+      {
+        q: "What are the starting prices for a standard Naivasha-Nakuru apartment move?",
+        a: "Starting prices for standard apartments are KES 22,550 for a 1-bedroom, KES 24,950 for a 2-bedroom, and KES 27,850 for a 3-bedroom."
+      },
+      {
+        q: "How long does the drive between Naivasha and Nakuru take?",
+        a: "It is roughly 70-75 km and about 1.5 hours of driving, operated as a same-day move in both directions."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights part of the homepage package?",
+        a: "No—those installations are not included in the homepage moving package, though we can help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-gilgil-movers", label: "Naivasha <-> Gilgil Movers" },
+      { href: "/naivasha-to-eldoret-movers", label: "Naivasha <-> Eldoret Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha <-> Nairobi Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-gilgil-movers",
+    town: "Gilgil",
+    label: "Naivasha <-> Gilgil",
+    metaTitle: "Naivasha to Gilgil Movers (Two-Way) | Fast Local Corridor",
+    metaDescription: "Naivasha to Gilgil and Gilgil to Naivasha movers (17 moves completed). ~30 km / ~35-45 mins same-day enclosed trucks, standard 1-3BR apartment rates from KES 20,350.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers provides same-day two-way moves between Naivasha and Gilgil (~30 km, ~35-45 mins) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 20,350 (1BR), KES 22,550 (2BR), and KES 25,550 (3BR). Paid via M-Pesa, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 17,
+      distance: "~30 km",
+      driveTime: "~35-45 minutes",
+      usualCustomer: "1 Bedroom and 2 Bedroom houses (plus standard 3BR apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Gilgil)",
+      startingPrices: "Standard 1BR from KES 20,350 | 2BR from KES 22,550 | 3BR from KES 25,550"
+    },
+    summary: "Quick same-day two-way moves between Naivasha and Gilgil with protective wrapping and room arrangement.",
+    highlights: [
+      "17 Moves Completed on Route",
+      "~30 km / ~35-45 Mins Quick Turnaround",
+      "1BR From KES 20,350 | 2BR From KES 22,550",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "Short-Distance 1BR & 2BR Moves",
+        detail: "Ideal for 1-bedroom and 2-bedroom houses—or standard 3-bedroom apartments—moving between Naivasha and Gilgil on a fast ~35-45 minute hop."
+      },
+      {
+        title: "Two-Way Flexibility",
+        detail: "Whether moving out of Gilgil into Naivasha or heading from Naivasha to Gilgil or Elementaita, the same crew and boxed enclosed truck standards apply."
+      }
+    ],
+    destinationAreas: [
+      "Gilgil Town", "Elementaita", "Kikopey", "Kasambara", "Kambi Somali",
+      "Teacher's Estate", "Karunga", "Eburru", "Marula", "Malewa"
+    ],
+    routeConditions: "About 30 km (~35-45 minutes) connecting Naivasha and Gilgil, making same-day loading and room setup straightforward when access and parking are clear. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 20,350 (1 Bedroom), KES 22,550 (2 Bedroom), and KES 25,550 (3 Bedroom), varying with household volume, truck choice, and stairs or interior plot access.",
+    proof: {
+      movesCompleted: 17,
+      jobNote: "17 completed moves on the Naivasha-Gilgil route with 4-8 crew members and enclosed transport."
+    },
+    whatWeHandle: [
+      "Same-day two-way moves between Naivasha and Gilgil for 1-3BR standard apartments and houses",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging rooms on arrival"
+    ],
+    faqs: [
+      {
+        q: "How much does a standard move between Naivasha and Gilgil start from?",
+        a: "Standard apartment moves start from KES 20,350 (1 Bedroom), KES 22,550 (2 Bedroom), and KES 25,550 (3 Bedroom)."
+      },
+      {
+        q: "How far and how fast is the Naivasha to Gilgil move?",
+        a: "It is roughly 30 km and about 35-45 minutes of driving, handled same-day in both directions."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha <-> Nakuru Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha <-> Nairobi Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha <-> Kiambu Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-kiambu-movers",
+    town: "Kiambu",
+    label: "Naivasha <-> Kiambu",
+    metaTitle: "Naivasha to Kiambu Movers (Two-Way) | Home Moving",
+    metaDescription: "Naivasha to Kiambu and Kiambu to Naivasha movers (39 moves completed). ~95-110 km / ~2-2.5 hrs same-day enclosed trucks, standard 1-3BR apartment rates from KES 25,650.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers operates same-day two-way moves between Naivasha and Kiambu (~95-110 km, ~2-2.5 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 25,650 (1BR), KES 27,750 (2BR), and KES 30,150 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 39,
+      distance: "~95-110 km",
+      driveTime: "~2-2.5 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Kiambu)",
+      startingPrices: "Standard 1BR from KES 25,650 | 2BR from KES 27,750 | 3BR from KES 30,150"
+    },
+    summary: "Same-day two-way moves between Naivasha and Kiambu for 1-3 bedroom homes with protective wrapping and full room setup.",
+    highlights: [
+      "39 Moves Completed on Route",
+      "~95-110 km / ~2-2.5 Hrs Same-Day Move",
+      "1BR From KES 25,650 | 2BR From KES 27,750",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "1BR to 3BR Household Relocations",
+        detail: "Covers 1-bedroom and 2-3 bedroom standard apartment and house moves between Naivasha and Kiambu towns and estates."
+      },
+      {
+        title: "Room Arrangement & Curtain Fitting",
+        detail: "Crew places furniture, spreads beds, fits curtains, and arranges kitchen, sitting area, and bedrooms on arrival."
+      }
+    ],
+    destinationAreas: [
+      "Kiambu Town", "Ruaka", "Runda Mumwe", "Ndumberi", "Kirigiti", "Ridgeways", "Fourways",
+      "Limuru", "Tigoni", "Banana Hill", "Karuri", "Kikuyu", "Thogoto", "Ondiri", "Regen",
+      "Gitaru", "Wangige", "Kabete", "Githunguri"
+    ],
+    routeConditions: "Roughly 95-110 km (~2-2.5 hours), with careful attention to compound/estate driveways, turning space, and weather protection during transit. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 25,650 (1 Bedroom), KES 27,750 (2 Bedroom), and KES 30,150 (3 Bedroom), adjusted by item volume, truck size, stairs/access, and exact estate location.",
+    proof: {
+      movesCompleted: 39,
+      jobNote: "39 completed moves between Naivasha and Kiambu with 4-8 crew members and enclosed truck dispatch."
+    },
+    whatWeHandle: [
+      "Two-way moves between Naivasha and Kiambu for 1-3BR standard apartments and houses",
+      "Boxed & enclosed transport (Dyna, 403, Canter, or FH) with protective wrapping",
+      "Spreading beds, fitting curtains, and arranging bedrooms, sitting area, and kitchen"
+    ],
+    faqs: [
+      {
+        q: "What are the starting rates for a standard Naivasha-Kiambu move?",
+        a: "Starting rates for standard apartments are KES 25,650 (1 Bedroom), KES 27,750 (2 Bedroom), and KES 30,150 (3 Bedroom)."
+      },
+      {
+        q: "Is the Naivasha-Kiambu move same-day in both directions?",
+        a: "Yes. It is ~95-110 km (~2-2.5 hours) and works the same in both directions."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-ruiru-movers", label: "Naivasha <-> Ruiru Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha <-> Nairobi Movers" },
+      { href: "/naivasha-to-thika-movers", label: "Naivasha <-> Thika Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-ruiru-movers",
+    town: "Ruiru",
+    label: "Naivasha <-> Ruiru",
+    metaTitle: "Naivasha to Ruiru Movers (Two-Way) | Estate Moving",
+    metaDescription: "Naivasha to Ruiru and Ruiru to Naivasha movers (19 moves completed). ~110-115 km / ~2.5 hrs same-day enclosed trucks, standard 1-3BR apartment rates from KES 25,950.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers handles same-day two-way moves between Naivasha and Ruiru (~110-115 km, ~2.5 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 25,950 (1BR), KES 28,750 (2BR), and KES 31,550 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 19,
+      distance: "~110-115 km",
+      driveTime: "~2.5 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Ruiru)",
+      startingPrices: "Standard 1BR from KES 25,950 | 2BR from KES 28,750 | 3BR from KES 31,550"
+    },
+    summary: "Same-day two-way moves between Naivasha and Ruiru estates, courts, and homes with protective wrapping and room setup.",
+    highlights: [
+      "19 Moves Completed on Route",
+      "~110-115 km / ~2.5 Hrs Same-Day Move",
+      "1BR From KES 25,950 | 2BR From KES 28,750",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "Gated Courts & Apartment Moves",
+        detail: "Suited to 1-bedroom and 2-3 bedroom standard apartment moves across Ruiru estates and bypass corridors."
+      },
+      {
+        title: "Gate & Arrival Coordination",
+        detail: "Planning arrival windows ahead helps clear estate gates, parking, and room setup without delay."
+      }
+    ],
+    destinationAreas: [
+      "Membley", "Kamakis", "Eastern Bypass", "Ruiru Town", "Tatu City", "Kahawa Sukari",
+      "Kahawa Wendani", "Kenyatta University (KU) Area", "Githurai 44 & 45", "Kimbo",
+      "Toll Station", "Mugutha", "Juja", "Kalimoni", "Witeithie"
+    ],
+    routeConditions: "Approximately 110-115 km (~2.5 hours), dispatched same-day with 4-8 crew members and boxed enclosed trucks. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 25,950 (1 Bedroom), KES 28,750 (2 Bedroom), and KES 31,550 (3 Bedroom), depending on load volume, truck size, stairs/floors, and estate access.",
+    proof: {
+      movesCompleted: 19,
+      jobNote: "19 completed moves on the Naivasha-Ruiru route with 4-8 crew members and enclosed transport."
+    },
+    whatWeHandle: [
+      "Two-way moves between Naivasha and Ruiru for 1-3BR standard apartments and houses",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
+    ],
+    faqs: [
+      {
+        q: "What are the starting rates for a standard Naivasha-Ruiru apartment move?",
+        a: "Starting rates for standard apartments are KES 25,950 (1 Bedroom), KES 28,750 (2 Bedroom), and KES 31,550 (3 Bedroom)."
+      },
+      {
+        q: "How long does the Naivasha-Ruiru move take?",
+        a: "It is roughly 110-115 km (~2.5 hours) and operates as a same-day move in both directions."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-thika-movers", label: "Naivasha <-> Thika Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha <-> Kiambu Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha <-> Nairobi Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-thika-movers",
+    town: "Thika",
+    label: "Naivasha <-> Thika",
+    metaTitle: "Naivasha to Thika Movers (Two-Way) | Home Moving",
+    metaDescription: "Naivasha to Thika and Thika to Naivasha movers (19 moves completed). ~130 km / ~2.5-3 hrs same-day enclosed trucks, standard 1-3BR apartment rates from KES 25,950.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers runs same-day two-way moves between Naivasha and Thika (~130 km, ~2.5-3 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 25,950 (1BR), KES 28,750 (2BR), and KES 31,550 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 19,
+      distance: "~130 km",
+      driveTime: "~2.5-3 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Thika)",
+      startingPrices: "Standard 1BR from KES 25,950 | 2BR from KES 28,750 | 3BR from KES 31,550"
+    },
+    summary: "Same-day two-way household moves between Naivasha and Thika with protective wrapping and complete room arrangement.",
+    highlights: [
+      "19 Moves Completed on Route",
+      "~130 km / ~2.5-3 Hrs Same-Day Move",
+      "1BR From KES 25,950 | 2BR From KES 28,750",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "1BR to 3BR Apartment & Estate Moves",
+        detail: "Built for 1-bedroom and 2-3 bedroom standard apartment moves between Naivasha and Thika neighborhoods."
+      },
+      {
+        title: "Full Room Setup on Arrival",
+        detail: "Crew offloads, spreads beds, fits curtains, and sets up living, bedroom, and kitchen spaces."
+      }
+    ],
+    destinationAreas: [
+      "Thika Town", "Makongeni", "Section 9", "Section 2", "Ngoingwa", "Landless", "Pilot",
+      "Biafra", "Starehe", "Garissa Road", "Kilimambogo", "Munyu", "Gatuanyaga", "Gatundu",
+      "Juja Farm", "Kenol", "Kabati"
+    ],
+    routeConditions: "Approximately 130 km (~2.5-3 hours), operated as a same-day two-way move with 4-8 crew members and boxed enclosed trucks. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 25,950 (1 Bedroom), KES 28,750 (2 Bedroom), and KES 31,550 (3 Bedroom), shaped by item volume, truck choice, floor/stair access, and drop-off distance.",
+    proof: {
+      movesCompleted: 19,
+      jobNote: "19 completed moves along the Naivasha-Thika corridor with 4-8 crew members and boxed enclosed transport."
+    },
+    whatWeHandle: [
+      "Two-way moves between Naivasha and Thika for 1-3BR standard apartments and houses",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
+    ],
+    faqs: [
+      {
+        q: "What are the starting prices for a standard Naivasha-Thika move?",
+        a: "Starting prices for standard apartments are KES 25,950 (1 Bedroom), KES 28,750 (2 Bedroom), and KES 31,550 (3 Bedroom)."
+      },
+      {
+        q: "How long does the drive between Naivasha and Thika take?",
+        a: "It is roughly 130 km and about 2.5-3 hours, run as a same-day two-way move."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-ruiru-movers", label: "Naivasha <-> Ruiru Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha <-> Kiambu Movers" },
+      { href: "/naivasha-to-nyeri-movers", label: "Naivasha <-> Nyeri Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-nyeri-movers",
+    town: "Nyeri",
+    label: "Naivasha <-> Nyeri",
+    metaTitle: "Naivasha to Nyeri Movers (Two-Way) | Highland Moving",
+    metaDescription: "Naivasha to Nyeri and Nyeri to Naivasha movers (9 moves completed). ~145-160 km / ~3-3.5 hrs same-day enclosed trucks, standard 1-3BR apartment rates from KES 36,550.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers operates same-day two-way moves between Naivasha and Nyeri (~145-160 km, ~3-3.5 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 36,550 (1BR), KES 38,750 (2BR), and KES 39,950 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 9,
+      distance: "~145-160 km",
+      driveTime: "~3-3.5 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Nyeri)",
+      startingPrices: "Standard 1BR from KES 36,550 | 2BR from KES 38,750 | 3BR from KES 39,950"
+    },
+    summary: "Same-day two-way household moves between Naivasha and Nyeri with protective wrapping and room arrangement.",
+    highlights: [
+      "9 Moves Completed on Route",
+      "~145-160 km / ~3-3.5 Hrs Same-Day Move",
+      "1BR From KES 36,550 | 2BR From KES 38,750",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "1BR to 3BR Moves Across Central Highlands",
+        detail: "Handles 1-bedroom and 2-3 bedroom standard apartment and house shifts between Naivasha and Nyeri towns."
+      },
+      {
+        title: "Protected Transit & Room Setup",
+        detail: "Boxed enclosed trucks shield furniture on the ~145-160 km run before our crew sets up rooms on arrival."
+      }
+    ],
+    destinationAreas: [
+      "Nyeri Town", "Ruring'u", "King'ong'o", "Skuta", "Ring Road", "Asian Quarter", "Kamakwa",
+      "Kangemi (Nyeri)", "Classic", "Pembe Tatu", "Karatina", "Mweiga", "Naro Moru",
+      "Othaya", "Mukurweini", "Chaka"
+    ],
+    routeConditions: "Approximately 145-160 km (~3-3.5 hours) on a same-day schedule, with enclosed wrapping helping protect items against cooler highland conditions and road changes. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 36,550 (1 Bedroom), KES 38,750 (2 Bedroom), and KES 39,950 (3 Bedroom), influenced by household volume, truck size, access conditions, and exact town/estate stop.",
+    proof: {
+      movesCompleted: 9,
+      jobNote: "9 completed moves on the Naivasha-Nyeri route with 4-8 crew members and enclosed truck dispatch."
+    },
+    whatWeHandle: [
+      "Two-way moves between Naivasha and Nyeri for 1-3BR standard apartments and houses",
+      "Boxed & enclosed transport (Dyna, 403, Canter, or FH) with protective wrapping",
+      "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
+    ],
+    faqs: [
+      {
+        q: "What are the starting rates for a standard Naivasha-Nyeri move?",
+        a: "Starting rates for standard apartments are KES 36,550 (1 Bedroom), KES 38,750 (2 Bedroom), and KES 39,950 (3 Bedroom)."
+      },
+      {
+        q: "How long does the Naivasha-Nyeri move take?",
+        a: "It is roughly 145-160 km (~3-3.5 hours) and runs as a same-day two-way move."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-thika-movers", label: "Naivasha <-> Thika Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha <-> Kiambu Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha <-> Nakuru Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-eldoret-movers",
+    town: "Eldoret",
+    label: "Naivasha <-> Eldoret",
+    metaTitle: "Naivasha to Eldoret Movers (Two-Way) | Long-Haul Moving",
+    metaDescription: "Naivasha to Eldoret and Eldoret to Naivasha movers (3 moves completed). ~230 km / ~4-4.5 hrs same-day enclosed trucks, standard 1-3BR apartment rates from KES 41,750.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers runs same-day two-way moves between Naivasha and Eldoret (~230 km, ~4-4.5 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 41,750 (1BR), KES 43,850 (2BR), and KES 45,950 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 3,
+      distance: "~230 km",
+      driveTime: "~4-4.5 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Eldoret)",
+      startingPrices: "Standard 1BR from KES 41,750 | 2BR from KES 43,850 | 3BR from KES 45,950"
+    },
+    summary: "Same-day two-way moves between Naivasha and Eldoret with protective wrapping and room arrangement.",
+    highlights: [
+      "3 Moves Completed on Route",
+      "~230 km / ~4-4.5 Hrs Same-Day Move",
+      "1BR From KES 41,750 | 2BR From KES 43,850",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "Rift Valley to North Rift Relocations",
+        detail: "Designed for 1-bedroom and 2-3 bedroom standard apartment and house transfers between Naivasha and Eldoret."
+      },
+      {
+        title: "Two-Way Same-Day Execution",
+        detail: "Handles moves in either direction with boxed enclosed trucks and room setup on arrival."
+      }
+    ],
+    destinationAreas: [
+      "Elgon View", "Kapsoya", "Pioneer", "Langas", "Annex", "Action", "Munyaka", "Kimumu",
+      "Chepkoilel", "Maili Nne", "Huruma (Eldoret)", "West Indies", "Sosiani", "Eldoret CBD",
+      "Turbo", "Burnt Forest"
+    ],
+    routeConditions: "Approximately 230 km (~4-4.5 hours) on a same-day schedule, so starting early matters for daylight unloading and room arrangement. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 41,750 (1 Bedroom), KES 43,850 (2 Bedroom), and KES 45,950 (3 Bedroom), depending on item volume, truck size, access, and exact drop-off estate.",
+    proof: {
+      movesCompleted: 3,
+      jobNote: "3 completed moves on the Naivasha-Eldoret route with 4-8 crew members and enclosed transport."
+    },
+    whatWeHandle: [
+      "Two-way moves between Naivasha and Eldoret for 1-3BR standard apartments and houses",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging rooms on arrival"
+    ],
+    faqs: [
+      {
+        q: "What are the starting rates for a standard Naivasha-Eldoret move?",
+        a: "Starting prices for standard apartments are KES 41,750 (1 Bedroom), KES 43,850 (2 Bedroom), and KES 45,950 (3 Bedroom)."
+      },
+      {
+        q: "How long does the Naivasha-Eldoret move take?",
+        a: "It is roughly 230 km and about 4-4.5 hours, operated as a same-day move in both directions."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha <-> Nakuru Movers" },
+      { href: "/naivasha-to-kisumu-movers", label: "Naivasha <-> Kisumu Movers" },
+      { href: "/naivasha-to-gilgil-movers", label: "Naivasha <-> Gilgil Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-kisumu-movers",
+    town: "Kisumu",
+    label: "Naivasha <-> Kisumu",
+    metaTitle: "Naivasha to Kisumu Movers (Two-Way) | Lake Region Moving",
+    metaDescription: "Naivasha to Kisumu and Kisumu to Naivasha movers (3 moves completed). ~260 km / ~4.5-5.5 hrs same-day enclosed trucks, standard 1-3BR apartment rates from KES 43,550.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers runs same-day two-way moves between Naivasha and Kisumu (~260 km, ~4.5-5.5 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 43,550 (1BR), KES 45,850 (2BR), and KES 47,950 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 3,
+      distance: "~260 km",
+      driveTime: "~4.5-5.5 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways (Naivasha <-> Kisumu)",
+      startingPrices: "Standard 1BR from KES 43,550 | 2BR from KES 45,850 | 3BR from KES 47,950"
+    },
+    summary: "Same-day two-way moves between Naivasha and Kisumu with protective wrapping and room arrangement.",
+    highlights: [
+      "3 Moves Completed on Route",
+      "~260 km / ~4.5-5.5 Hrs Same-Day Move",
+      "1BR From KES 43,550 | 2BR From KES 45,850",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "1BR to 3BR Moves to & From Kisumu",
+        detail: "Handles 1-bedroom and 2-3 bedroom standard apartment and house relocations between Naivasha and Kisumu."
+      },
+      {
+        title: "Enclosed Long-Distance Transit",
+        detail: "Boxed enclosed trucks protect furniture and household items over the ~260 km route before room setup."
+      }
+    ],
+    destinationAreas: [
+      "Milimani", "Kondele", "Mamboleo", "Nyalenda", "Riat Hills", "Lolwe", "Migosi",
+      "Polyview", "Tom Mboya Estate", "Arina", "Kibos", "Nyahera", "Obunga",
+      "Nyamasaria", "Ahero", "Maseno"
+    ],
+    routeConditions: "Approximately 260 km (~4.5-5.5 hours) on a same-day schedule, with early dispatch recommended so offloading and room setup finish comfortably. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 43,550 (1 Bedroom), KES 45,850 (2 Bedroom), and KES 47,950 (3 Bedroom), depending on volume, truck size, access, and destination neighborhood.",
+    proof: {
+      movesCompleted: 3,
+      jobNote: "3 completed moves on the Naivasha-Kisumu corridor with 4-8 crew members and enclosed transport."
+    },
+    whatWeHandle: [
+      "Two-way moves between Naivasha and Kisumu for 1-3BR standard apartments and houses",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
+    ],
+    faqs: [
+      {
+        q: "What are the starting prices for a standard Naivasha-Kisumu move?",
+        a: "Starting prices for standard apartments are KES 43,550 (1 Bedroom), KES 45,850 (2 Bedroom), and KES 47,950 (3 Bedroom)."
+      },
+      {
+        q: "How long does the Naivasha-Kisumu move take?",
+        a: "It is roughly 260 km and about 4.5-5.5 hours, run as a same-day two-way move."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-eldoret-movers", label: "Naivasha <-> Eldoret Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha <-> Nakuru Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha <-> Nairobi Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-mombasa-movers",
+    town: "Mombasa",
+    label: "Naivasha <-> Mombasa",
+    metaTitle: "Naivasha to Mombasa Movers (Two-Way) | Coastal Moving",
+    metaDescription: "Naivasha to Mombasa and Mombasa to Naivasha movers (1 move completed). ~575-590 km / ~9-11 hrs overnight move with 4-8 crew and boxed enclosed trucks.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers handles overnight two-way moves between Naivasha and Mombasa (~575-590 km, ~9-11 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Coastal moves vary because they involve overnight travel and are quoted upon request via M-Pesa, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 1,
+      distance: "~575-590 km",
+      driveTime: "~9-11 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Overnight Move",
+      returnLeg: "Works the same both ways (Naivasha <-> Mombasa)",
+      startingPrices: "Quoted upon request (varies with overnight plan, volume & truck size)"
+    },
+    summary: "Overnight two-way moves between Naivasha and the Coast with protective wrapping and room arrangement.",
+    highlights: [
+      "1 Move Completed on Route",
+      "~575-590 km / ~9-11 Hrs Overnight Move",
+      "Boxed & Enclosed Trucks + 4-8 Crew",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "Long-Distance Coastal Household Moves",
+        detail: "Designed for 1-bedroom and 2-3 bedroom standard apartment and house relocations between Naivasha and Mombasa/coastal towns."
+      },
+      {
+        title: "Overnight Transit & Room Setup",
+        detail: "Planned as an overnight move over ~575-590 km (~9-11 hours) with protective wrapping and room arrangement on arrival."
+      }
+    ],
+    destinationAreas: [
+      "Nyali", "Bamburi", "Shanzu", "Mtwapa", "Tudor", "Kizingo", "Ganjoni", "Tononoka",
+      "Makupa", "Changamwe", "Mikindani", "Miritini", "Port Reitz", "Likoni",
+      "Diani (Ukunda)", "Kwale", "Kilifi"
+    ],
+    routeConditions: "Approximately 575-590 km (~9-11 hours) operated as an overnight move, with boxed enclosed transport protecting items over long distance and coastal weather. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "All moves towards the Coast vary since they involve overnight travel; pricing is confirmed upon request based on load size, truck type, overnight schedule, and destination.",
+    proof: {
+      movesCompleted: 1,
+      jobNote: "1 completed coastal move on the Naivasha-Mombasa route with 4-8 crew members and boxed enclosed transport."
+    },
+    whatWeHandle: [
+      "Overnight two-way moves between Naivasha and Mombasa for 1-3BR homes and apartments",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging rooms on arrival"
+    ],
+    faqs: [
+      {
+        q: "How is pricing handled for Naivasha to Mombasa moves?",
+        a: "All moves towards the Coast vary since they involve overnight travel, so inquiries and quotes are handled upon request."
+      },
+      {
+        q: "How far and how long is the Naivasha-Mombasa move?",
+        a: "It is roughly 575-590 km (~9-11 hours) and is scheduled as an overnight move in both directions."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha <-> Nairobi Movers" },
+      { href: "/naivasha-to-machakos-movers", label: "Naivasha <-> Machakos Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha <-> Nakuru Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-ndunyu-njeru-ol-kalou-nyahururu-movers",
+    town: "Ndunyu Njeru, Ol Kalou & Nyahururu",
+    label: "Naivasha <-> Ndunyu Njeru, Ol Kalou & Nyahururu",
+    metaTitle: "Naivasha to Ndunyu Njeru, Ol Kalou & Nyahururu Movers",
+    metaDescription: "Same-day two-way movers between Naivasha and Ndunyu Njeru, Ol Kalou & Nyahururu (1 move completed). ~125-140 km / ~1.5-3 hrs, standard 1-3BR rates from KES 23,750.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers runs same-day two-way moves between Naivasha and Ndunyu Njeru, Ol Kalou, and Nyahururu (~125-140 km, ~1.5-3 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 23,750 (1BR), KES 25,550 (2BR), and KES 28,550 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 1,
+      distance: "~125-140 km",
+      driveTime: "~1.5-3 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways",
+      startingPrices: "Standard 1BR from KES 23,750 | 2BR from KES 25,550 | 3BR from KES 28,550"
+    },
+    summary: "Same-day two-way moves linking Naivasha with Ndunyu Njeru, Ol Kalou, and Nyahururu with protective wrapping and room arrangement.",
+    highlights: [
+      "1 Move Completed on Route",
+      "~125-140 km / ~1.5-3 Hrs Same-Day Move",
+      "1BR From KES 23,750 | 2BR From KES 25,550",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "Kinangop, Ol Kalou & Nyahururu Moves",
+        detail: "Covers 1-bedroom and 2-3 bedroom standard apartment and house shifts across Ndunyu Njeru, Ol Kalou, and Nyahururu areas."
+      },
+      {
+        title: "Same-Day Two-Way Coordination",
+        detail: "Operates the same way in both directions with boxed enclosed trucks and room setup on arrival."
+      }
+    ],
+    destinationAreas: [
+      "Ndunyu Njeru Town", "Engineer", "Njabini", "Kinangop", "North Kinangop", "South Kinangop",
+      "Magumu", "Sasumua", "Munyaka", "Murungaru", "Bamboo", "Haraka",
+      "Ol Kalou Town", "Rurii", "Passenga", "Gichungo", "Captain", "Kaimbaga", "Tumaini",
+      "Mirangine", "Dundori", "Boiman", "Silibwet",
+      "Nyahururu Town", "Core Area", "Manguo", "Maina Village", "Asian Quarter", "Igwamiti",
+      "Koinange", "Losogwa", "Mutanga", "Marmanet", "Rumuruti", "Ndaragwa", "Shamata",
+      "Maili Nne (Nyahururu)"
+    ],
+    routeConditions: "Approximately 125-140 km (~1.5-3 hours) on a same-day schedule, with enclosed trucks protecting goods across highland stretches and rural/town access roads. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 23,750 (1 Bedroom), KES 25,550 (2 Bedroom), and KES 28,550 (3 Bedroom), depending on load size, truck type, and road/compound access.",
+    proof: {
+      movesCompleted: 1,
+      jobNote: "1 completed move recorded on the Ndunyu Njeru - Ol Kalou corridor with 4-8 crew members and enclosed transport."
+    },
+    whatWeHandle: [
+      "Same-day two-way moves across Ndunyu Njeru, Ol Kalou, and Nyahururu for 1-3BR homes",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
+    ],
+    faqs: [
+      {
+        q: "What are the starting rates for standard apartments on this route?",
+        a: "Starting prices for standard apartments are KES 23,750 (1 Bedroom), KES 25,550 (2 Bedroom), and KES 28,550 (3 Bedroom)."
+      },
+      {
+        q: "How long does the trip take and is it same-day?",
+        a: "It is roughly 125-140 km (~1.5-3 hours) and operates as a same-day two-way move."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-nyeri-movers", label: "Naivasha <-> Nyeri Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha <-> Nakuru Movers" },
+      { href: "/naivasha-to-gilgil-movers", label: "Naivasha <-> Gilgil Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
+  },
+  {
+    slug: "naivasha-to-machakos-movers",
+    town: "Machakos",
+    label: "Naivasha <-> Machakos",
+    metaTitle: "Naivasha to Machakos Movers (Two-Way) | Home Moving",
+    metaDescription: "Naivasha to Machakos and Machakos to Naivasha movers (1 move completed). ~175-190 km / ~2-3.5 hrs same-day enclosed trucks, standard 1-3BR apartment rates from KES 39,350.",
+    lastUpdated: "2026-12-09",
+    shortAnswer: "Swift Relocation Movers runs same-day two-way moves between Naivasha and Machakos (~175-190 km, ~2-3.5 hrs) with 4-8 crew and boxed enclosed Dyna, 403, Canter, or FH trucks. Standard apartments start from KES 39,350 (1BR), KES 41,650 (2BR), and KES 43,750 (3BR). M-Pesa accepted, Mon-Sat, 24 hours.",
+    facts: {
+      movesCompleted: 1,
+      distance: "~175-190 km",
+      driveTime: "~2-3.5 hours",
+      usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
+      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      scheduleType: "Same Day",
+      returnLeg: "Works the same both ways",
+      startingPrices: "Standard 1BR from KES 39,350 | 2BR from KES 41,650 | 3BR from KES 43,750"
+    },
+    summary: "Same-day two-way moves between Naivasha and Machakos areas with protective wrapping and room setup.",
+    highlights: [
+      "1 Move Completed on Route",
+      "~175-190 km / ~2-3.5 Hrs Same-Day Move",
+      "1BR From KES 39,350 | 2BR From KES 41,650",
+      "M-Pesa | Mon-Sat, 24 Hours"
+    ],
+    scenarios: [
+      {
+        title: "1BR to 3BR Moves Between Naivasha & Machakos",
+        detail: "Covers 1-bedroom and 2-3 bedroom standard apartment and house moves across Machakos towns and surrounding corridors."
+      },
+      {
+        title: "Two-Way Same-Day Dispatch",
+        detail: "Operates the same way in both directions with boxed enclosed trucks and full room arrangement."
+      }
+    ],
+    destinationAreas: [
+      "Machakos Town", "Miwani", "Eastleigh (Machakos)", "Katoloni", "Kariobangi (Machakos)",
+      "Mumbuni", "Mutituni", "Kimutwa", "Kyumvi", "Makutano", "Mua Hills",
+      "Athi River", "Kitengela", "Joska", "Malaa", "Kangundo", "Tala"
+    ],
+    routeConditions: "Roughly 175-190 km (~2-3.5 hours) on a same-day schedule, with boxed enclosed transport protecting items across highway and town stretches. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in the homepage package (we help organize those within Naivasha).",
+    priceDrivers: "Standard apartment starting prices are KES 39,350 (1 Bedroom), KES 41,650 (2 Bedroom), and KES 43,750 (3 Bedroom), depending on household volume, truck type, and access conditions.",
+    proof: {
+      movesCompleted: 1,
+      jobNote: "1 completed move recorded on the Naivasha-Machakos route with 4-8 crew members and enclosed transport."
+    },
+    whatWeHandle: [
+      "Same-day two-way moves between Naivasha and Machakos for 1-3BR homes and apartments",
+      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
+    ],
+    faqs: [
+      {
+        q: "What are the starting prices for a standard Naivasha-Machakos move?",
+        a: "Starting prices for standard apartments are KES 39,350 (1 Bedroom), KES 41,650 (2 Bedroom), and KES 43,750 (3 Bedroom)."
+      },
+      {
+        q: "How long does the Naivasha-Machakos trip take?",
+        a: "It is roughly 175-190 km (~2-3.5 hours) and operates as a same-day two-way move."
+      },
+      {
+        q: "Are TV mounting, internet, DSTV, solar, or flood lights included?",
+        a: "No—those installations are not included in the homepage moving package, though we help organize them within Naivasha."
+      }
+    ],
+    related: [
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha <-> Nairobi Movers" },
+      { href: "/naivasha-to-mombasa-movers", label: "Naivasha <-> Mombasa Movers" },
+      { href: "/naivasha-to-thika-movers", label: "Naivasha <-> Thika Movers" },
+      { href: "/services/house-and-office-moving", label: "House & Office Moving Service" }
+    ]
   }
 ];
 
@@ -398,7 +928,7 @@ export const FEATURED_ESTATE_PAGES = [
       "Two-way moves between Green Park and Nairobi, Nakuru and other towns"
     ],
     gatePassParagraphs: [
-      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__=", "Green Park"),
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Green Park"),
       "When you request a quote, tell us the number of rooms, floors and stairs, and any large items such as sofa sets, so we send the right vehicle and crew."
     ],
     faqs: [
@@ -440,7 +970,7 @@ export const FEATURED_ESTATE_PAGES = [
       "Moves within Villa View, to other Naivasha estates, or to Nairobi, Nakuru, Kiambu and other towns"
     ],
     gatePassParagraphs: [
-      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__=", "Villa View"),
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Villa View"),
       "The earlier you share your floor levels, stairs and large items, the better we can match the vehicle and crew."
     ],
     faqs: [
@@ -481,7 +1011,7 @@ export const FEATURED_ESTATE_PAGES = [
       "Two-way highway moves to Nairobi, Nakuru and other towns"
     ],
     gatePassParagraphs: [
-      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__=", "Panda"),
+      SHARED_GATE_PASS_PARAGRAPHS[0].replaceAll("__ESTATE__", "Panda"),
       "For homes with several rooms, tell us the room count, floors and large items so we plan the right crew size."
     ],
     faqs: [
