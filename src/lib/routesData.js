@@ -16,7 +16,8 @@ export const SITE_CONFIG = {
     panda: 13
   },
   crewSummary: "10-person crew (8 men, 2 women)",
-  hoursLabel: "Monday to Saturday, 24 hours"
+  hoursLabel: "Monday to Saturday, 24 hours",
+  fleetSummary: "Right-sized enclosed moving trucks matched to your load"
 };
 
 const SHARED_GATE_FAQS = [
@@ -69,7 +70,7 @@ export const CORRIDORS = [
       distance: "~95-100 km",
       driveTime: "~2-2.5 hours",
       usualCustomer: "1 Bedroom and 2 Bedroom houses (plus standard 3BR apartments & offices)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Nairobi)",
       startingPrices: "Standard 1BR from KES 24,550 | 2BR from KES 26,950 | 3BR from KES 29,850"
@@ -99,7 +100,7 @@ export const CORRIDORS = [
       "Runda", "Muthaiga", "Rosslyn", "Gigiri"
     ],
     routeConditions: "Covering roughly 95-100 km in about 2-2.5 hours, early loading helps avoid highway bottlenecks and estate peak hours so our 4-8 crew can wrap, transport in boxed enclosed trucks, and set up rooms in daylight. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
-    priceDrivers: "Standard apartment starting rates begin at KES 24,550 (1 Bedroom), KES 26,950 (2 Bedroom), and KES 29,850 (3 Bedroom), adjusted by total item volume, truck size (Dyna, 403, Canter, or FH), stairs/lifts, and exact pickup/drop-off points.",
+    priceDrivers: "Standard apartment starting rates begin at KES 24,550 (1 Bedroom), KES 26,950 (2 Bedroom), and KES 29,850 (3 Bedroom), adjusted by total item volume, right-sized enclosed truck, stairs/lifts, and exact pickup/drop-off points.",
     proof: {
       movesCompleted: 47,
       jobNote: "47 completed moves along the Naivasha-Nairobi corridor using 4-8 crew members and boxed enclosed trucks, with identical two-way handling and M-Pesa settlement."
@@ -143,7 +144,7 @@ export const CORRIDORS = [
       distance: "~70-75 km",
       driveTime: "~1.5 hours",
       usualCustomer: "1 Bedroom and 2 Bedroom houses (plus standard 3BR apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Nakuru)",
       startingPrices: "Standard 1BR from KES 22,550 | 2BR from KES 24,950 | 3BR from KES 27,850"
@@ -170,7 +171,7 @@ export const CORRIDORS = [
       "Barnabas", "London", "Kiamunyi", "Kabarak", "Olive Inn", "Shaabab", "Racecourse",
       "Ngata", "Salgaa", "Njoro", "Molo", "Subukia"
     ],
-    routeConditions: "Roughly 70-75 km (~1.5 hours) along the Rift Valley highway, with crew sizing (4-8 members) and truck choice (Dyna, 403, Canter, or FH) matched to house size and estate access. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
+    routeConditions: "Roughly 70-75 km (~1.5 hours) along the Rift Valley highway, with crew sizing (4-8 members) and right-sized enclosed truck matched to house size and estate access. Typical packing, boxing, wrapping, and loading run around ~1.5 hrs (1BR), ~2.5 hrs (2BR), and ~3 hrs (3BR) at ~60 km/h average truck pace, shifting with floor level, stairs, truck access, and traffic while finishing with clothes in closets, shoes on racks, and kitchenware in cabinets. TV mounting, internet, DSTV, solar panel, and flood lights installation are not included in our moving package, though we can help organize them within Naivasha.",
     priceDrivers: "Standard apartment starting prices are KES 22,550 (1 Bedroom), KES 24,950 (2 Bedroom), and KES 27,850 (3 Bedroom), shaped by load size, truck type, stairs or tight lanes, and distance from the main road.",
     proof: {
       movesCompleted: 32,
@@ -178,7 +179,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Two-way moves between Naivasha and Nakuru for 1-3BR standard apartments and houses",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
     ],
     faqs: [
@@ -215,7 +216,7 @@ export const CORRIDORS = [
       distance: "~30 km",
       driveTime: "~35-45 minutes",
       usualCustomer: "1 Bedroom and 2 Bedroom houses (plus standard 3BR apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Gilgil)",
       startingPrices: "Standard 1BR from KES 20,350 | 2BR from KES 22,550 | 3BR from KES 25,550"
@@ -249,7 +250,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Same-day two-way moves between Naivasha and Gilgil for 1-3BR standard apartments and houses",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging rooms on arrival"
     ],
     faqs: [
@@ -286,7 +287,7 @@ export const CORRIDORS = [
       distance: "~95-110 km",
       driveTime: "~2-2.5 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Kiambu)",
       startingPrices: "Standard 1BR from KES 25,650 | 2BR from KES 27,750 | 3BR from KES 30,150"
@@ -358,7 +359,7 @@ export const CORRIDORS = [
       distance: "~110-115 km",
       driveTime: "~2.5 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Ruiru)",
       startingPrices: "Standard 1BR from KES 25,950 | 2BR from KES 28,750 | 3BR from KES 31,550"
@@ -393,7 +394,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Two-way moves between Naivasha and Ruiru for 1-3BR standard apartments and houses",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
     ],
     faqs: [
@@ -430,7 +431,7 @@ export const CORRIDORS = [
       distance: "~130 km",
       driveTime: "~2.5-3 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Thika)",
       startingPrices: "Standard 1BR from KES 25,950 | 2BR from KES 28,750 | 3BR from KES 31,550"
@@ -465,7 +466,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Two-way moves between Naivasha and Thika for 1-3BR standard apartments and houses",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
     ],
     faqs: [
@@ -502,7 +503,7 @@ export const CORRIDORS = [
       distance: "~145-160 km",
       driveTime: "~3-3.5 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Nyeri)",
       startingPrices: "Standard 1BR from KES 36,550 | 2BR from KES 38,750 | 3BR from KES 39,950"
@@ -574,7 +575,7 @@ export const CORRIDORS = [
       distance: "~230 km",
       driveTime: "~4-4.5 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Eldoret)",
       startingPrices: "Standard 1BR from KES 41,750 | 2BR from KES 43,850 | 3BR from KES 45,950"
@@ -609,7 +610,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Two-way moves between Naivasha and Eldoret for 1-3BR standard apartments and houses",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging rooms on arrival"
     ],
     faqs: [
@@ -646,7 +647,7 @@ export const CORRIDORS = [
       distance: "~260 km",
       driveTime: "~4.5-5.5 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways (Naivasha <-> Kisumu)",
       startingPrices: "Standard 1BR from KES 43,550 | 2BR from KES 45,850 | 3BR from KES 47,950"
@@ -681,7 +682,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Two-way moves between Naivasha and Kisumu for 1-3BR standard apartments and houses",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
     ],
     faqs: [
@@ -718,7 +719,7 @@ export const CORRIDORS = [
       distance: "~575-590 km",
       driveTime: "~9-11 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Overnight Move",
       returnLeg: "Works the same both ways (Naivasha <-> Mombasa)",
       startingPrices: "Quoted upon request (varies with overnight plan, volume & truck size)"
@@ -753,7 +754,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Overnight two-way moves between Naivasha and Mombasa for 1-3BR homes and apartments",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging rooms on arrival"
     ],
     faqs: [
@@ -790,7 +791,7 @@ export const CORRIDORS = [
       distance: "~125-140 km",
       driveTime: "~1.5-3 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways",
       startingPrices: "Standard 1BR from KES 23,750 | 2BR from KES 25,550 | 3BR from KES 28,550"
@@ -829,7 +830,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Same-day two-way moves across Ndunyu Njeru, Ol Kalou, and Nyahururu for 1-3BR homes",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
     ],
     faqs: [
@@ -866,7 +867,7 @@ export const CORRIDORS = [
       distance: "~175-190 km",
       driveTime: "~2-3.5 hours",
       usualCustomer: "1 Bedroom and 2, 3 Bedroom houses (standard apartments)",
-      vehicleAndCrew: "4-8 crew members; boxed & enclosed Dyna, 403, Canter, or FH",
+      vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
       returnLeg: "Works the same both ways",
       startingPrices: "Standard 1BR from KES 39,350 | 2BR from KES 41,650 | 3BR from KES 43,750"
@@ -901,7 +902,7 @@ export const CORRIDORS = [
     },
     whatWeHandle: [
       "Same-day two-way moves between Naivasha and Machakos for 1-3BR homes and apartments",
-      "Protective wrapping and boxed enclosed transport (Dyna, 403, Canter, or FH)",
+      "Protective wrapping and boxed enclosed transport",
       "Spreading beds, fitting curtains, and arranging kitchen, sitting area, and bedrooms"
     ],
     faqs: [
