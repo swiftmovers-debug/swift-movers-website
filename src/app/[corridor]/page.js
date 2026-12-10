@@ -179,9 +179,11 @@ export default async function CorridorLandingPage({ params }) {
               <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
                 Route Facts: {corridor.label}
               </h2>
-              <span className="text-xs font-semibold text-slate-500">
-                Updated {corridor.lastUpdated}
-              </span>
+              {corridor.lastUpdated && (
+                <span className="text-xs font-semibold text-slate-500">
+                  Updated {corridor.lastUpdated}
+                </span>
+              )}
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
               <div className="rounded-xl bg-slate-50 p-4 border border-slate-100 space-y-1">
@@ -276,26 +278,45 @@ export default async function CorridorLandingPage({ params }) {
               <strong>What Shifts the Clock:</strong> Trucks average ~{MOVE_TIME_BENCHMARKS.averageTruckSpeedKmh} km/h in clear flow, and {MOVE_TIME_BENCHMARKS.variables.charAt(0).toLowerCase() + MOVE_TIME_BENCHMARKS.variables.slice(1)}
             </p>
 
-            <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
-              <p className="text-xs sm:text-sm font-extrabold text-[#1E4976]">
-                {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.title}
-              </p>
-              <p className="text-xs sm:text-sm font-semibold text-slate-900">
-                {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.breakdown}
-              </p>
-              <p className="text-xs text-slate-700 leading-relaxed">
-                {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.detail}
-              </p>
-            </div>
+            {corridor.slug === "naivasha-to-nakuru-movers" && (
+              <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
+                <p className="text-xs sm:text-sm font-extrabold text-[#1E4976]">
+                  {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.title}
+                </p>
+                <p className="text-xs sm:text-sm font-semibold text-slate-900">
+                  {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.breakdown}
+                </p>
+                <p className="text-xs text-slate-700 leading-relaxed">
+                  {MOVE_TIME_BENCHMARKS.nakuruCaseStudy.detail}
+                </p>
+              </div>
+            )}
           </section>
 
-          <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 space-y-3">
+          <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 space-y-4">
             <h2 className="text-xl font-extrabold text-[#1E4976]">
-              Areas &amp; Neighbourhoods Covered ({corridor.town})
+              Pickup &amp; Drop-Off Areas ({corridor.label})
             </h2>
-            <p className="text-sm text-slate-700 leading-relaxed">
-              {corridor.destinationAreas.join(", ")}.
-            </p>
+            <div className="space-y-1">
+              <p className="text-xs font-bold uppercase tracking-wider text-slate-500">Naivasha Pickup Areas</p>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                {SITE_CONFIG.naivashaPickupAreas.join(", ")}.
+              </p>
+            </div>
+            {corridor.gilgilPickupAreas && (
+              <div className="space-y-1">
+                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">Gilgil Two-Way Pickup Areas</p>
+                <p className="text-sm text-slate-700 leading-relaxed">
+                  {corridor.gilgilPickupAreas.join(", ")}.
+                </p>
+              </div>
+            )}
+            <div className="space-y-1">
+              <p className="text-xs font-bold uppercase tracking-wider text-slate-500">{corridor.town} Corridor Areas</p>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                {corridor.destinationAreas.join(", ")}.
+              </p>
+            </div>
           </section>
 
           <section className="space-y-4">
@@ -325,7 +346,7 @@ export default async function CorridorLandingPage({ params }) {
                     {rel.label}
                   </Link>
                 ))}
-                {SERVICE_LANDING_PAGES.slice(0, 2).map((srv) => (
+                {[SERVICE_LANDING_PAGES[0], SERVICE_LANDING_PAGES[2]].filter(Boolean).map((srv) => (
                   <Link
                     key={srv.slug}
                     href={`/services/${srv.slug}`}

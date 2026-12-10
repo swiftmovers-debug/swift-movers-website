@@ -18,6 +18,10 @@ export const SITE_CONFIG = {
   crewSummary: "10-person crew (8 men, 2 women)",
   hoursLabel: "Monday to Saturday, 24 hours",
   paymentMethods: ["M-Pesa"],
+  naivashaPickupAreas: [
+    "Lake View", "Upper Kayole", "Lower Kayole", "Mirera", "Karagita",
+    "Kihoto", "Kinamba", "Longonot", "High Peak", "Site", "Kabati"
+  ],
   pricesReviewedDate: "10 December 2026",
   googleBusinessProfile: {
     status: "created_pending_verification",
@@ -137,7 +141,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
       { href: "/naivasha-to-ruiru-movers", label: "Naivasha to Ruiru Movers" },
       { href: "/naivasha-to-gilgil-movers", label: "Naivasha to Gilgil Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -207,8 +211,8 @@ export const CORRIDORS = [
     related: [
       { href: "/naivasha-to-gilgil-movers", label: "Naivasha to Gilgil Movers" },
       { href: "/naivasha-to-eldoret-movers", label: "Naivasha to Eldoret Movers" },
-      { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/naivasha-to-kisumu-movers", label: "Naivasha to Kisumu Movers" },
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -245,6 +249,10 @@ export const CORRIDORS = [
             "detail": "Handles gravel or interior compound approaches in Gilgil and Naivasha where truck clearance and carry distance matter most."
       }
 ],
+    gilgilPickupAreas: [
+      "Gilgil Town", "Elementaita", "Kikopey", "Kasambara", "Kambi Somali",
+      "Teacher's Estate", "Karunga", "Eburru", "Marula", "Malewa"
+    ],
     destinationAreas: [
       "Gilgil Town", "Elementaita", "Kikopey", "Kasambara", "Kambi Somali",
       "Teacher's Estate", "Karunga", "Eburru", "Marula", "Malewa"
@@ -277,8 +285,8 @@ export const CORRIDORS = [
     related: [
       { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
       { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
-      { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/naivasha-to-ndunyu-njeru-ol-kalou-nyahururu-movers", label: "Naivasha to Ndunyu Njeru, Ol Kalou & Nyahururu Movers" },
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -349,7 +357,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-ruiru-movers", label: "Naivasha to Ruiru Movers" },
       { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
       { href: "/naivasha-to-thika-movers", label: "Naivasha to Thika Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -420,7 +428,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-thika-movers", label: "Naivasha to Thika Movers" },
       { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
       { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -491,7 +499,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-ruiru-movers", label: "Naivasha to Ruiru Movers" },
       { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
       { href: "/naivasha-to-nyeri-movers", label: "Naivasha to Nyeri Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -562,7 +570,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-thika-movers", label: "Naivasha to Thika Movers" },
       { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
       { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -633,7 +641,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
       { href: "/naivasha-to-kisumu-movers", label: "Naivasha to Kisumu Movers" },
       { href: "/naivasha-to-gilgil-movers", label: "Naivasha to Gilgil Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -704,7 +712,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-eldoret-movers", label: "Naivasha to Eldoret Movers" },
       { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
       { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -775,7 +783,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
       { href: "/naivasha-to-machakos-movers", label: "Naivasha to Machakos Movers" },
       { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -850,7 +858,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-nyeri-movers", label: "Naivasha to Nyeri Movers" },
       { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
       { href: "/naivasha-to-gilgil-movers", label: "Naivasha to Gilgil Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   },
   {
@@ -921,7 +929,7 @@ export const CORRIDORS = [
       { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
       { href: "/naivasha-to-mombasa-movers", label: "Naivasha to Mombasa Movers" },
       { href: "/naivasha-to-thika-movers", label: "Naivasha to Thika Movers" },
-      { href: "/services/full-house-moving", label: "House & Office Moving Service" }
+      { href: "/services/furniture-transport", label: "Furniture & shop furniture transport" }
     ]
   }
 ];
