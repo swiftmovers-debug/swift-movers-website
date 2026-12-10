@@ -32,10 +32,10 @@ const TEAM_FLEET_PHOTOS = [
 ];
 
 const CORRIDOR_LINKS = [
-  { href: '/naivasha-to-nairobi-movers', label: "Naivasha <-> Nairobi Movers" },
-  { href: '/naivasha-to-nakuru-movers', label: "Naivasha <-> Nakuru Movers" },
-  { href: '/naivasha-to-ruiru-movers', label: "Naivasha <-> Ruiru Movers" },
-  { href: '/naivasha-to-kiambu-movers', label: "Naivasha <-> Kiambu Movers" }
+  { href: '/naivasha-to-nairobi-movers', label: "Naivasha and Nairobi Movers" },
+  { href: '/naivasha-to-nakuru-movers', label: "Naivasha and Nakuru Movers" },
+  { href: '/naivasha-to-ruiru-movers', label: "Naivasha and Ruiru Movers" },
+  { href: '/naivasha-to-kiambu-movers', label: "Naivasha and Kiambu Movers" }
 ];
 
 export default function AboutPage() {
