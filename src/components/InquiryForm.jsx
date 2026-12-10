@@ -82,6 +82,20 @@ const CHECKLIST_TABS = [
   }
 ];
 
+function formatKenyanPhoneForClient(rawPhone) {
+  if (typeof rawPhone !== "string") return null;
+  if (/[\u0000-\u001F\u007F]/.test(rawPhone)) return null;
+  const trimmed = rawPhone.trim();
+  if (!trimmed || trimmed.length > 25) return null;
+  if (!/^\+?[\d\s()-]+$/.test(trimmed)) return null;
+  if (trimmed.indexOf("+") > 0) return null;
+
+  const digits = trimmed.replace(/\D/g, "");
+  if (/^0([71]\d{8})$/.test(digits)) return `254${digits.slice(1)}`;
+  if (/^254([71]\d{8})$/.test(digits)) return digits;
+  return null;
+}
+
 const INITIAL_FORM = {
   fullName: "",
   phone: "",
@@ -147,8 +161,8 @@ export default function InquiryForm({
       setError("Please enter your name so we know who to address your quote to.");
       return false;
     }
-    if (form.phone.replace(/\D/g, "").length < 7) {
-      setError("Please enter a valid phone or WhatsApp number so we can reach you.");
+    if (!formatKenyanPhoneForClient(form.phone)) {
+      setError("Please enter a valid Kenyan mobile number (e.g. 0115 013 660 or +254115013660).");
       return false;
     }
     return true;
@@ -445,11 +459,12 @@ export default function InquiryForm({
                 name="phone"
                 type="tel"
                 required
-                placeholder="e.g. 0712 345 678"
+                placeholder="e.g. 0115 013 660"
                 value={form.phone}
                 onChange={handleChange}
                 className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#1E4976] focus:bg-white focus:outline-none"
-              />
+                maxLength={25}
+                />
             </div>
 
             <div className="sm:col-span-3">
@@ -713,11 +728,12 @@ export default function InquiryForm({
                 name="phone"
                 type="tel"
                 required
-                placeholder="e.g. 0712 345 678"
+                placeholder="e.g. 0115 013 660"
                 value={form.phone}
                 onChange={handleChange}
                 className="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 focus:border-[#1E4976] focus:outline-none"
-              />
+                maxLength={25}
+                />
             </div>
           </div>
 
