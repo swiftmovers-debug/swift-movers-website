@@ -74,7 +74,7 @@ export const CORRIDORS = [
   {
     slug: "naivasha-to-nairobi-movers",
     town: "Nairobi",
-    label: "Naivasha and Nairobi",
+    label: "Naivasha to Nairobi",
     metaTitle: "Naivasha to Nairobi Movers (Two-Way) | House & Office Moving",
     metaDescription: "Naivasha to Nairobi and Nairobi to Naivasha movers (47 moves completed). Same-day ~95-100 km / ~2-2.5 hr highway haul with room setup, starting from KES 24,550 via M-Pesa.",
     shortAnswer: "Covering ~95-100 km in ~2-2.5 hours, we run same-day two-way moves between Naivasha and Nairobi starting from KES 24,550. Early dispatch helps beat highway traffic and estate gate or lift rules, with beds spread, curtains hung, and rooms arranged on arrival.",
@@ -85,7 +85,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes, apartments, and offices moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
-      returnLeg: "Works the same both ways (Naivasha and Nairobi)",
+      returnLeg: "Works the same both ways (Naivasha to Nairobi)",
       startingPrices: "Starting from KES 24,550 (varies by load size, truck match & access)"
     },
     summary: "Same-day two-way moves between Naivasha and Nairobi built around highway timing, apartment lift or gate slots, and full kitchen, living, and bedroom setup.",
@@ -134,16 +134,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-kiambu-movers", label: "Naivasha and Kiambu Movers" },
-      { href: "/naivasha-to-ruiru-movers", label: "Naivasha and Ruiru Movers" },
-      { href: "/naivasha-to-gilgil-movers", label: "Naivasha and Gilgil Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
+      { href: "/naivasha-to-ruiru-movers", label: "Naivasha to Ruiru Movers" },
+      { href: "/naivasha-to-gilgil-movers", label: "Naivasha to Gilgil Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-nakuru-movers",
     town: "Nakuru",
-    label: "Naivasha and Nakuru",
+    label: "Naivasha to Nakuru",
     metaTitle: "Naivasha to Nakuru Movers (Two-Way) | Rift Valley Moving",
     metaDescription: "Naivasha to Nakuru and Nakuru to Naivasha movers (32 moves completed). Short ~70-75 km / ~1.5 hr Rift Valley same-day moves starting from KES 22,550 via M-Pesa.",
     shortAnswer: "Spanning ~70-75 km in roughly 1.5 hours along the Rift Valley, our Naivasha-Nakuru same-day moves start from KES 22,550. Short transit makes it practical to pack, haul, offload, and arrange your new rooms in one day.",
@@ -154,7 +154,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes and apartments moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
-      returnLeg: "Works the same both ways (Naivasha and Nakuru)",
+      returnLeg: "Works the same both ways (Naivasha to Nakuru)",
       startingPrices: "Starting from KES 22,550 (varies by load size, truck match & access)"
     },
     summary: "Fast ~70-75 km (~1.5 hour) two-way moves between Naivasha and Nakuru with protective wrapping and room arrangement for homes, flats, and offices.",
@@ -205,16 +205,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-gilgil-movers", label: "Naivasha and Gilgil Movers" },
-      { href: "/naivasha-to-eldoret-movers", label: "Naivasha and Eldoret Movers" },
-      { href: "/naivasha-to-nairobi-movers", label: "Naivasha and Nairobi Movers" },
+      { href: "/naivasha-to-gilgil-movers", label: "Naivasha to Gilgil Movers" },
+      { href: "/naivasha-to-eldoret-movers", label: "Naivasha to Eldoret Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-gilgil-movers",
     town: "Gilgil",
-    label: "Naivasha and Gilgil",
+    label: "Naivasha to Gilgil",
     metaTitle: "Naivasha to Gilgil Movers (Two-Way) | Fast Local Corridor",
     metaDescription: "Naivasha to Gilgil and Gilgil to Naivasha movers (17 moves completed). Short ~30 km / ~35-45 min same-day moves starting from KES 20,350 via M-Pesa.",
     shortAnswer: "Just ~30 km (about 35-45 minutes) from Naivasha, our Gilgil two-way moves start from KES 20,350. Because road time is brief, we focus on careful wrapping, interior plot access, and setting up rooms smoothly.",
@@ -225,7 +225,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes and apartments moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
-      returnLeg: "Works the same both ways (Naivasha and Gilgil)",
+      returnLeg: "Works the same both ways (Naivasha to Gilgil)",
       startingPrices: "Starting from KES 20,350 (varies by load size, truck match & access)"
     },
     summary: "Short-hop ~30 km (~35-45 minute) same-day relocations between Naivasha and Gilgil with protective wrapping and room arrangement.",
@@ -237,7 +237,7 @@ export const CORRIDORS = [
 ],
     scenarios: [
       {
-            "title": "Local Neighboring-Town Shifts (Naivasha and Gilgil)",
+            "title": "Local Neighboring-Town Shifts (Naivasha to Gilgil)",
             "detail": "Built for households and staff moving the short distance between Naivasha and Gilgil who want organized packing, transport, and room setup in hours."
       },
       {
@@ -275,16 +275,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-nakuru-movers", label: "Naivasha and Nakuru Movers" },
-      { href: "/naivasha-to-nairobi-movers", label: "Naivasha and Nairobi Movers" },
-      { href: "/naivasha-to-kiambu-movers", label: "Naivasha and Kiambu Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-kiambu-movers",
     town: "Kiambu",
-    label: "Naivasha and Kiambu",
+    label: "Naivasha to Kiambu",
     metaTitle: "Naivasha to Kiambu Movers (Two-Way) | Home Moving",
     metaDescription: "Naivasha to Kiambu and Kiambu to Naivasha movers (39 moves completed). ~95-110 km / ~2-2.5 hr same-day moves starting from KES 31,150 via M-Pesa.",
     shortAnswer: "Covering ~95-110 km in ~2-2.5 hours, two-way moves between Naivasha and Kiambu start from KES 31,150. We plan around Kiambu estate lanes, slopes, and security gates with protective wrapping and full room arrangement.",
@@ -295,7 +295,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes, apartments, compounds, and offices moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
-      returnLeg: "Works the same both ways (Naivasha and Kiambu)",
+      returnLeg: "Works the same both ways (Naivasha to Kiambu)",
       startingPrices: "Starting from KES 31,150 (varies by load size, truck match & access)"
     },
     summary: "Same-day two-way moves between Naivasha and Kiambu tailored to gated estates, sloped driveways, and full room setup.",
@@ -346,16 +346,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-ruiru-movers", label: "Naivasha and Ruiru Movers" },
-      { href: "/naivasha-to-nairobi-movers", label: "Naivasha and Nairobi Movers" },
-      { href: "/naivasha-to-thika-movers", label: "Naivasha and Thika Movers" },
+      { href: "/naivasha-to-ruiru-movers", label: "Naivasha to Ruiru Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
+      { href: "/naivasha-to-thika-movers", label: "Naivasha to Thika Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-ruiru-movers",
     town: "Ruiru",
-    label: "Naivasha and Ruiru",
+    label: "Naivasha to Ruiru",
     metaTitle: "Naivasha to Ruiru Movers (Two-Way) | Estate Moving",
     metaDescription: "Naivasha to Ruiru and Ruiru to Naivasha movers (19 moves completed). ~110-115 km / ~2.5 hr same-day moves starting from KES 32,550 via M-Pesa.",
     shortAnswer: "Running ~110-115 km in about 2.5 hours, moves between Naivasha and Ruiru start from KES 32,550. We coordinate around Ruiru estate security gates, apartment blocks, and highway timing with complete room setup.",
@@ -366,7 +366,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes, apartments, compounds, and offices moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
-      returnLeg: "Works the same both ways (Naivasha and Ruiru)",
+      returnLeg: "Works the same both ways (Naivasha to Ruiru)",
       startingPrices: "Starting from KES 32,550 (varies by load size, truck match & access)"
     },
     summary: "Same-day two-way moves between Naivasha and Ruiru built for fast-growing estates, apartments, and family houses.",
@@ -417,16 +417,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-thika-movers", label: "Naivasha and Thika Movers" },
-      { href: "/naivasha-to-kiambu-movers", label: "Naivasha and Kiambu Movers" },
-      { href: "/naivasha-to-nairobi-movers", label: "Naivasha and Nairobi Movers" },
+      { href: "/naivasha-to-thika-movers", label: "Naivasha to Thika Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-thika-movers",
     town: "Thika",
-    label: "Naivasha and Thika",
+    label: "Naivasha to Thika",
     metaTitle: "Naivasha to Thika Movers (Two-Way) | Home Moving",
     metaDescription: "Naivasha to Thika and Thika to Naivasha movers (19 moves completed). ~130 km / ~2.5-3 hr same-day moves starting from KES 35,650 via M-Pesa.",
     shortAnswer: "Covering ~130 km in ~2.5-3 hours, moves between Naivasha and Thika start from KES 35,650. We handle wrapping, highway transit, and full room setup in one day across Thika residential and commercial spots.",
@@ -437,7 +437,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes, apartments, compounds, and offices moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
-      returnLeg: "Works the same both ways (Naivasha and Thika)",
+      returnLeg: "Works the same both ways (Naivasha to Thika)",
       startingPrices: "Starting from KES 35,650 (varies by load size, truck match & access)"
     },
     summary: "Same-day two-way moves between Naivasha and Thika with protective wrapping, room setup, and M-Pesa payment.",
@@ -488,16 +488,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-ruiru-movers", label: "Naivasha and Ruiru Movers" },
-      { href: "/naivasha-to-kiambu-movers", label: "Naivasha and Kiambu Movers" },
-      { href: "/naivasha-to-nyeri-movers", label: "Naivasha and Nyeri Movers" },
+      { href: "/naivasha-to-ruiru-movers", label: "Naivasha to Ruiru Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
+      { href: "/naivasha-to-nyeri-movers", label: "Naivasha to Nyeri Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-nyeri-movers",
     town: "Nyeri",
-    label: "Naivasha and Nyeri",
+    label: "Naivasha to Nyeri",
     metaTitle: "Naivasha to Nyeri Movers (Two-Way) | Highland Moving",
     metaDescription: "Naivasha to Nyeri and Nyeri to Naivasha movers (9 moves completed). ~145-160 km / ~3-3.5 hr same-day moves starting from KES 36,550 via M-Pesa.",
     shortAnswer: "Spanning ~145-160 km in ~3-3.5 hours, moves between Naivasha and Nyeri start from KES 36,550. We plan around highland road conditions, compound access, and room arrangement so your household settles in smoothly.",
@@ -508,7 +508,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes, apartments, compounds, and offices moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Same Day",
-      returnLeg: "Works the same both ways (Naivasha and Nyeri)",
+      returnLeg: "Works the same both ways (Naivasha to Nyeri)",
       startingPrices: "Starting from KES 36,550 (varies by load size, truck match & access)"
     },
     summary: "Same-day two-way moves between Naivasha and Nyeri with protective wrapping and room arrangement on arrival.",
@@ -520,7 +520,7 @@ export const CORRIDORS = [
 ],
     scenarios: [
       {
-            "title": "Central Highlands Relocations (Naivasha and Nyeri)",
+            "title": "Central Highlands Relocations (Naivasha to Nyeri)",
             "detail": "Built for households moving between Naivasha and Nyeri towns or estates with secure wrapping and complete room setup."
       },
       {
@@ -559,16 +559,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-thika-movers", label: "Naivasha and Thika Movers" },
-      { href: "/naivasha-to-kiambu-movers", label: "Naivasha and Kiambu Movers" },
-      { href: "/naivasha-to-nakuru-movers", label: "Naivasha and Nakuru Movers" },
+      { href: "/naivasha-to-thika-movers", label: "Naivasha to Thika Movers" },
+      { href: "/naivasha-to-kiambu-movers", label: "Naivasha to Kiambu Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-eldoret-movers",
     town: "Eldoret",
-    label: "Naivasha and Eldoret",
+    label: "Naivasha to Eldoret",
     metaTitle: "Naivasha to Eldoret Movers (Two-Way) | Long-Haul Moving",
     metaDescription: "Naivasha to Eldoret and Eldoret to Naivasha overnight movers (3 moves completed). ~230 km / ~5 hr transit starting from KES 41,750 via M-Pesa.",
     shortAnswer: "Covering ~230 km (~5 hours on the road), Naivasha-Eldoret moves are scheduled as Overnight Moves starting from KES 41,750. Built around safe long-haul pacing, protective wrapping, and full room arrangement.",
@@ -579,7 +579,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes, apartments, compounds, and offices moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Overnight Move",
-      returnLeg: "Works the same both ways (Naivasha and Eldoret)",
+      returnLeg: "Works the same both ways (Naivasha to Eldoret)",
       startingPrices: "Starting from KES 41,750 (varies by load size, truck match & access)"
     },
     summary: "Overnight two-way moves between Naivasha and Eldoret with right-sized enclosed trucks, protective wrapping, and room setup.",
@@ -630,16 +630,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-nakuru-movers", label: "Naivasha and Nakuru Movers" },
-      { href: "/naivasha-to-kisumu-movers", label: "Naivasha and Kisumu Movers" },
-      { href: "/naivasha-to-gilgil-movers", label: "Naivasha and Gilgil Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
+      { href: "/naivasha-to-kisumu-movers", label: "Naivasha to Kisumu Movers" },
+      { href: "/naivasha-to-gilgil-movers", label: "Naivasha to Gilgil Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-kisumu-movers",
     town: "Kisumu",
-    label: "Naivasha and Kisumu",
+    label: "Naivasha to Kisumu",
     metaTitle: "Naivasha to Kisumu Movers (Two-Way) | Lake Region Moving",
     metaDescription: "Naivasha to Kisumu and Kisumu to Naivasha overnight movers (3 moves completed). ~260 km overnight move starting from KES 43,550 via M-Pesa.",
     shortAnswer: "Spanning ~260 km, moves between Naivasha and Kisumu run as Overnight Moves starting from KES 43,550. Designed for long-haul safety, protective wrapping, and complete room setup on arrival.",
@@ -650,7 +650,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes, apartments, compounds, and offices moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Overnight Move",
-      returnLeg: "Works the same both ways (Naivasha and Kisumu)",
+      returnLeg: "Works the same both ways (Naivasha to Kisumu)",
       startingPrices: "Starting from KES 43,550 (varies by load size, truck match & access)"
     },
     summary: "Overnight two-way moves between Naivasha and Kisumu with right-sized enclosed trucks, protective wrapping, and room arrangement.",
@@ -701,16 +701,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-eldoret-movers", label: "Naivasha and Eldoret Movers" },
-      { href: "/naivasha-to-nakuru-movers", label: "Naivasha and Nakuru Movers" },
-      { href: "/naivasha-to-nairobi-movers", label: "Naivasha and Nairobi Movers" },
+      { href: "/naivasha-to-eldoret-movers", label: "Naivasha to Eldoret Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-mombasa-movers",
     town: "Mombasa",
-    label: "Naivasha and Mombasa",
+    label: "Naivasha to Mombasa",
     metaTitle: "Naivasha to Mombasa Movers (Two-Way) | Coastal Moving",
     metaDescription: "Naivasha to Mombasa and Mombasa to Naivasha overnight movers (1 move completed). ~575-590 km / ~9-11 hr coastal haul quoted upon request via M-Pesa.",
     shortAnswer: "Covering ~575-590 km (~9-11 hours driving), Naivasha-Mombasa moves are Overnight Moves quoted upon request. Because coastal hauls involve overnight travel, vehicle setup, and specific load details, we price each move custom via M-Pesa.",
@@ -721,7 +721,7 @@ export const CORRIDORS = [
       usualCustomer: "Homes, apartments, compounds, and offices moving two-way",
       vehicleAndCrew: "4-8 crew members & right-sized enclosed truck",
       scheduleType: "Overnight Move",
-      returnLeg: "Works the same both ways (Naivasha and Mombasa)",
+      returnLeg: "Works the same both ways (Naivasha to Mombasa)",
       startingPrices: "Quoted upon request (varies with overnight plan, volume & truck size)"
     },
     summary: "Overnight long-haul two-way moves between Naivasha and Mombasa (~575-590 km) quoted custom upon request.",
@@ -772,16 +772,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-nairobi-movers", label: "Naivasha and Nairobi Movers" },
-      { href: "/naivasha-to-machakos-movers", label: "Naivasha and Machakos Movers" },
-      { href: "/naivasha-to-nakuru-movers", label: "Naivasha and Nakuru Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
+      { href: "/naivasha-to-machakos-movers", label: "Naivasha to Machakos Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-ndunyu-njeru-ol-kalou-nyahururu-movers",
     town: "Ndunyu Njeru, Ol Kalou & Nyahururu",
-    label: "Naivasha and Ndunyu Njeru, Ol Kalou & Nyahururu",
+    label: "Naivasha to Ndunyu Njeru, Ol Kalou & Nyahururu",
     metaTitle: "Naivasha to Ndunyu Njeru, Ol Kalou & Nyahururu Movers",
     metaDescription: "Naivasha to Ndunyu Njeru, Ol Kalou & Nyahururu movers (1 move completed). ~125-140 km / ~1.5-3 hr same-day moves starting from KES 34,850 via M-Pesa.",
     shortAnswer: "Covering ~125-140 km (~1.5-3 hours), moves between Naivasha and Ndunyu Njeru, Ol Kalou, and Nyahururu start from KES 34,850. Built for rural/town road access, protective wrapping, and room setup.",
@@ -847,16 +847,16 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-nyeri-movers", label: "Naivasha and Nyeri Movers" },
-      { href: "/naivasha-to-nakuru-movers", label: "Naivasha and Nakuru Movers" },
-      { href: "/naivasha-to-gilgil-movers", label: "Naivasha and Gilgil Movers" },
+      { href: "/naivasha-to-nyeri-movers", label: "Naivasha to Nyeri Movers" },
+      { href: "/naivasha-to-nakuru-movers", label: "Naivasha to Nakuru Movers" },
+      { href: "/naivasha-to-gilgil-movers", label: "Naivasha to Gilgil Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   },
   {
     slug: "naivasha-to-machakos-movers",
     town: "Machakos",
-    label: "Naivasha and Machakos",
+    label: "Naivasha to Machakos",
     metaTitle: "Naivasha to Machakos Movers (Two-Way) | Home Moving",
     metaDescription: "Naivasha to Machakos and Machakos to Naivasha movers (1 move completed). ~175-190 km / ~2-3.5 hr same-day moves starting from KES 39,350 via M-Pesa.",
     shortAnswer: "Covering ~175-190 km (~2-3.5 hours), moves between Naivasha and Machakos start from KES 39,350. Planned for long-corridor timing, protective wrapping, and room arrangement on arrival.",
@@ -918,9 +918,9 @@ export const CORRIDORS = [
       }
 ],
     related: [
-      { href: "/naivasha-to-nairobi-movers", label: "Naivasha and Nairobi Movers" },
-      { href: "/naivasha-to-mombasa-movers", label: "Naivasha and Mombasa Movers" },
-      { href: "/naivasha-to-thika-movers", label: "Naivasha and Thika Movers" },
+      { href: "/naivasha-to-nairobi-movers", label: "Naivasha to Nairobi Movers" },
+      { href: "/naivasha-to-mombasa-movers", label: "Naivasha to Mombasa Movers" },
+      { href: "/naivasha-to-thika-movers", label: "Naivasha to Thika Movers" },
       { href: "/services/full-house-moving", label: "House & Office Moving Service" }
     ]
   }
