@@ -8,7 +8,8 @@ export const SITE_CONFIG = {
   gbpLocation: "Naivasha, Nakuru County, Kenya",
   foundingYear: "2023",
   yearsExperience: 3,
-  completedMoves: 191,
+  completedMoves: 254,
+  localMoves: 63,
   estateMoves: {
     greenPark: 7,
     villaView: 23,
