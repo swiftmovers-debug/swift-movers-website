@@ -135,7 +135,7 @@ export function SiteHeader({ quoteHref = "/contact" }) {
               <span>Coverage</span>
               <ChevronDown className="h-3.5 w-3.5 text-slate-600" />
             </button>
-            <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-150 absolute right-0 top-full w-[38rem] max-w-[92vw] rounded-xl border border-slate-200 bg-white p-4 shadow-xl z-40">
+            <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-150 absolute left-1/2 -translate-x-1/2 top-full w-[38rem] max-w-[92vw] rounded-xl border border-slate-200 bg-white p-4 shadow-xl z-40">
               <div className="mb-2.5">
                 <p className="px-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-[#b45309]">
                   Naivasha Estates
