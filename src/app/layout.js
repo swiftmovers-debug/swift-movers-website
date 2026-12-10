@@ -1,6 +1,7 @@
 import { MobileBottomBar } from "@/components/SiteChrome";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/routesData";
+import Script from "next/script";
 
 const SITE_URL = SITE_CONFIG.domain;
 const OG_IMAGE = "/Images/Swift Movers Hero Image.webp";
@@ -105,8 +106,23 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(movingCompanyJsonLd).replace(/</g, "\\u003c") }}
         />
+        <Script id="google-tag-manager" strategy="afterInteractive">{`
+          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+          })(window,document,'script','dataLayer','GTM-5KPPZ6R6');
+        `}</Script>
       </head>
-      <body className="bg-slate-50 text-slate-900 antialiased">{children}
+      <body className="bg-slate-50 text-slate-900 antialiased">
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-5KPPZ6R6"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>{children}
         <MobileBottomBar /></body>
     </html>
   );
