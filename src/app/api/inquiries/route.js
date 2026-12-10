@@ -85,13 +85,30 @@ function generateReferenceCode() {
   return `SWF-${randomNum}`;
 }
 
-function formatWhatsAppPhone(raw) {
-  const digits = String(raw || DEFAULT_WHATSAPP_TO).replace(/\D/g, "");
-  if (!digits) return String(DEFAULT_WHATSAPP_TO).replace(/\D/g, "");
-  if (digits.startsWith("0") && digits.length === 10) {
+function normalizeKenyanMobilePhone(rawPhone) {
+  if (typeof rawPhone !== "string") return null;
+  if (/[\u0000-\u001F\u007F]/.test(rawPhone)) return null;
+
+  const trimmed = rawPhone.trim();
+  if (!trimmed || trimmed.length > 25) return null;
+  if (!/^\+?[\d\s()-]+$/.test(trimmed)) return null;
+  if (trimmed.indexOf("+") > 0) return null;
+
+  const digits = trimmed.replace(/\D/g, "");
+  if (/^0([71]\d{8})$/.test(digits)) {
     return `254${digits.slice(1)}`;
   }
-  return digits;
+  if (/^254([71]\d{8})$/.test(digits)) {
+    return digits;
+  }
+  return null;
+}
+
+function formatWhatsAppPhone(raw) {
+  const normalized = normalizeKenyanMobilePhone(String(raw || ""));
+  if (normalized) return normalized;
+  const fallbackNormalized = normalizeKenyanMobilePhone(String(DEFAULT_WHATSAPP_TO || ""));
+  return fallbackNormalized || String(DEFAULT_WHATSAPP_TO).replace(/\D/g, "");
 }
 
 function formatPreferredDateLabel(rawDate) {
@@ -531,7 +548,7 @@ export async function POST(request) {
   }
 
   const fullName = cleanText(body?.fullName, 120);
-  const phone = cleanText(body?.phone, 40);
+  const phone = normalizeKenyanMobilePhone(body?.phone);
   const email = cleanText(body?.email, 160).toLowerCase();
   const rawServiceType = cleanText(body?.serviceType, 50).toLowerCase();
   const rawMoveCategory = cleanText(body?.moveCategory, 50).toLowerCase();
@@ -559,10 +576,9 @@ export async function POST(request) {
     );
   }
 
-  const digitsOnlyPhone = phone.replace(/\D/g, "");
-  if (!phone || digitsOnlyPhone.length < 7) {
+  if (!phone) {
     return NextResponse.json(
-      { ok: false, error: "Please enter a valid phone or WhatsApp number." },
+      { ok: false, error: "Please enter a valid Kenyan phone or WhatsApp number (e.g. 0115013660 or +254115013660)." },
       { status: 400 }
     );
   }

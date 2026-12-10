@@ -18,7 +18,11 @@ const inquirySchema = new mongoose.Schema(
       type: String,
       required: [true, "Phone or WhatsApp number is required"],
       trim: true,
-      maxlength: 40
+      maxlength: 15,
+      validate: {
+        validator: (v) => typeof v === "string" && /^254[71]\d{8}$/.test(v),
+        message: "Please enter a valid Kenyan mobile number (e.g. 0115013660 or +254115013660)."
+      }
     },
     email: {
       type: String,
