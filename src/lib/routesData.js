@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   domain: "https://swiftmovers.co.ke",
   phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913",
   phoneInternational: "+254113769913",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "swift.movers.nvs@gmail.com",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@swiftmovers.co.ke",
   gbpLocation: "Naivasha, Nakuru County, Kenya",
   foundingYear: "2023",
   yearsExperience: 3,
