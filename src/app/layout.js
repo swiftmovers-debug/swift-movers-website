@@ -51,7 +51,9 @@ const movingCompanyJsonLd = {
   telephone: SITE_CONFIG.phoneInternational,
   email: SITE_CONFIG.email,
   foundingDate: SITE_CONFIG.foundingYear,
-  priceRange: "$$",
+  priceRange: "$",
+  currenciesAccepted: "KES",
+  paymentAccepted: SITE_CONFIG.paymentMethods.join(", "),
   sameAs: [
     "https://share.google/QugVQnZVMZXYPfFPY",
     "https://www.facebook.com/swiftmoverslogistics/",
@@ -85,13 +87,23 @@ const movingCompanyJsonLd = {
   ]
 };
 
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${SITE_URL}/#website`,
+  url: SITE_URL,
+  name: SITE_CONFIG.businessName,
+  inLanguage: "en-KE",
+  publisher: { "@id": `${SITE_URL}/#organization` }
+};
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(movingCompanyJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(movingCompanyJsonLd).replace(/</g, "\\u003c") }}
         />
       </head>
       <body className="bg-slate-50 text-slate-900 antialiased">{children}

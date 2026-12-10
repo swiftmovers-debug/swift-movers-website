@@ -172,11 +172,11 @@ export default function ServicesPage() {
     <div className="min-h-screen flex flex-col">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd).replace(/</g, "\\u003c") }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesFaqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesFaqJsonLd).replace(/</g, "\\u003c") }}
       />
       <SiteHeader quoteHref="#services-quote-form" />
 

@@ -60,9 +60,9 @@ export default function AboutPage() {
               <p className="text-xs font-bold uppercase tracking-wider text-[#B45309]">
                 The People &amp; Fleet Behind Every Move
               </p>
-              <h2 className="mt-1 text-xl sm:text-2xl font-extrabold text-[#1E4976]">
+              <h1 className="mt-1 text-2xl sm:text-3xl font-extrabold text-[#1E4976]">
                 Local Naivasha Expertise, Nationwide Reach
-              </h2>
+              </h1>
             </div>
             <p className="text-xs sm:text-sm text-slate-600 max-w-md">
               Whether you are relocating into Naivasha from another county or moving out to a new city, our team manages every stage cleanly.

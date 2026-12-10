@@ -156,9 +156,15 @@ const FAQS = [
   },
   {
     q: "What payment methods do you accept?",
-    a: `We accept M-Pesa. Confirm payment details with our team when booking via ${SITE_CONFIG.phoneDisplay} or WhatsApp before move day.`
+    a: `We accept ${SITE_CONFIG.paymentMethods.join(", ")}. Confirm payment details with our team when booking via ${SITE_CONFIG.phoneDisplay} or WhatsApp before move day.`
   }
 ];
+
+export const metadata = {
+  alternates: {
+    canonical: "/"
+  }
+};
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -178,7 +184,7 @@ export default function HomePage() {
     <div className="min-h-screen flex flex-col">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
       />
 
       <SiteHeader quoteHref="#quick-quote" />

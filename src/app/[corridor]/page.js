@@ -109,7 +109,7 @@ export default async function CorridorLandingPage({ params }) {
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema).replace(/</g, "\\u003c") }}
       />
 
       <SiteHeader quoteHref="#corridor-quote" />
@@ -206,9 +206,10 @@ export default async function CorridorLandingPage({ params }) {
               </div>
               <div className="rounded-xl bg-slate-50 p-4 border border-slate-100 space-y-1">
                 <p className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-                  <MapPin className="h-3.5 w-3.5 text-[#1E4976]" /> Standard Apartment Rates
+                  <MapPin className="h-3.5 w-3.5 text-[#1E4976]" /> Starting Corridor Rates
                 </p>
                 <p className="text-xs font-semibold text-slate-800">{corridor.facts.startingPrices}</p>
+                      <p className="mt-1 text-[11px] text-slate-500">Rates reviewed {SITE_CONFIG.pricesReviewedDate}</p>
               </div>
             </div>
           </section>
@@ -255,19 +256,19 @@ export default async function CorridorLandingPage({ params }) {
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
               <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
-                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">1-Bedroom Pack &amp; Load</p>
-                <p className="mt-1 text-base font-extrabold text-[#1E4976]">{MOVE_TIME_BENCHMARKS.packAndLoadHours.oneBedroom}</p>
-                <p className="mt-1 text-xs text-slate-600">Packing, boxing, wrapping &amp; loading benchmark</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">Prep &amp; Wrapping</p>
+                <p className="mt-1 text-base font-extrabold text-[#1E4976]">Tailored to Load</p>
+                <p className="mt-1 text-xs text-slate-600">Protective wrapping, disassembly &amp; truck loading scaled to your items</p>
               </div>
               <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
-                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">2-Bedroom Pack &amp; Load</p>
-                <p className="mt-1 text-base font-extrabold text-[#1E4976]">{MOVE_TIME_BENCHMARKS.packAndLoadHours.twoBedroom}</p>
-                <p className="mt-1 text-xs text-slate-600">Packing, boxing, wrapping &amp; loading benchmark</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">Corridor Schedule</p>
+                <p className="mt-1 text-base font-extrabold text-[#1E4976]">{corridor.facts.scheduleType}</p>
+                <p className="mt-1 text-xs text-slate-600">{corridor.facts.driveTime} across {corridor.facts.distance}</p>
               </div>
               <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
-                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">3-Bedroom Pack &amp; Load</p>
-                <p className="mt-1 text-base font-extrabold text-[#1E4976]">{MOVE_TIME_BENCHMARKS.packAndLoadHours.threeBedroom}</p>
-                <p className="mt-1 text-xs text-slate-600">Packing, boxing, wrapping &amp; loading benchmark</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">Room Arrangement</p>
+                <p className="mt-1 text-base font-extrabold text-[#1E4976]">Ready to Live In</p>
+                <p className="mt-1 text-xs text-slate-600">Beds spread, curtains fitted &amp; kitchen, sitting and bedroom spaces set up</p>
               </div>
             </div>
 
@@ -355,7 +356,7 @@ export default async function CorridorLandingPage({ params }) {
           <section className="rounded-2xl bg-[#1E4976] text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div className="space-y-1">
               <h2 className="text-lg sm:text-xl font-extrabold">
-                Book Your {corridor.label} Move via M-Pesa
+                Book Your {corridor.label} Move via {SITE_CONFIG.paymentMethods.join(", ")}
               </h2>
               <p className="text-xs sm:text-sm text-slate-100">
                 {SITE_CONFIG.hoursLabel} · Call or WhatsApp {SITE_CONFIG.phoneDisplay}
