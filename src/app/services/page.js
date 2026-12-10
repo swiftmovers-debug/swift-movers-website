@@ -13,6 +13,7 @@ import {
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
+import { SERVICE_LANDING_PAGES } from "@/lib/routesData";
 
 export const metadata = {
   title: "Moving Services | To & From Naivasha | Anywhere in Kenya | Swift Relocation Movers",
@@ -298,27 +299,54 @@ export default function ServicesPage() {
                 href="/naivasha-to-nairobi-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ''' Nairobi <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha to Nairobi <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-nakuru-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ''' Nakuru <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha to Nakuru <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-ruiru-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ''' Ruiru <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha to Ruiru <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/naivasha-to-kiambu-movers"
                 className="inline-flex items-center gap-1 text-[#1E4976] hover:text-[#F7941D]"
               >
-                Naivasha ''' Kiambu <ArrowRight className="h-3.5 w-3.5" />
+                Naivasha to Kiambu <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
+          </div>
+        </section>
+
+        <section className="py-10 sm:py-12 mx-auto max-w-6xl px-4 sm:px-6 border-b border-slate-200/80">
+          <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
+            Dedicated Moving &amp; Transport Service Pages
+          </h2>
+          <p className="mt-1.5 text-sm text-slate-600 max-w-3xl">
+            Explore focused pages for full house moving, same-building shifts, furniture &amp; shop furniture transport, packing &amp; wrapping, office relocation, and container &amp; hydraulic flatbed transport.
+          </p>
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {SERVICE_LANDING_PAGES.map((item) => (
+              <Link
+                key={item.slug}
+                href={`/services/${item.slug}`}
+                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs hover:border-[#1E4976] transition-colors flex flex-col justify-between gap-3"
+              >
+                <div>
+                  <h3 className="text-base font-extrabold text-[#1E4976]">{item.title}</h3>
+                  <p className="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">{item.shortDescription}</p>
+                </div>
+                <span className="inline-flex items-center gap-1 text-xs font-bold text-[#B45309]">
+                  <span>View service</span>
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </span>
+              </Link>
+            ))}
           </div>
         </section>
 
@@ -331,12 +359,12 @@ export default function ServicesPage() {
               Moving To or From Naivasha? Tell Us Your Details
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Enter your pickup town or estate, drop-off location, and notes on wrapping, packing, unloading, curtain fitting, kitchen arrangement, bed spreading, or closet setup''...'then send straight to WhatsApp with photos or video if helpful.
+              Enter your pickup town or estate, drop-off location, and notes on wrapping, packing, unloading, curtain fitting, kitchen arrangement, bed spreading, or closet setup—then send straight to WhatsApp with photos or video if helpful.
             </p>
           </div>
           <div className="lg:col-span-7">
             <div className="mt-auto w-full">
-              <InquiryForm id="services-quote-form=" initialMoveCategory="cross_country" />
+              <InquiryForm id="services-quote-form" initialMoveCategory="cross_country" />
             </div>
           </div>
         </section>

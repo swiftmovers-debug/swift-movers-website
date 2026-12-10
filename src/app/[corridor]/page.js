@@ -346,7 +346,7 @@ export default async function CorridorLandingPage({ params }) {
                     {rel.label}
                   </Link>
                 ))}
-                {[SERVICE_LANDING_PAGES[0], SERVICE_LANDING_PAGES[2]].filter(Boolean).map((srv) => (
+                {[SERVICE_LANDING_PAGES[0], SERVICE_LANDING_PAGES[3]].filter(Boolean).map((srv) => (
                   <Link
                     key={srv.slug}
                     href={`/services/${srv.slug}`}

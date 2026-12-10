@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ChevronDown, Menu, X, PhoneCall, Mail, MapPin, MessageCircle, FileText } from "lucide-react";
-import { CORRIDORS, FEATURED_ESTATE_PAGES, SITE_CONFIG } from "@/lib/routesData";
+import { CORRIDORS, FEATURED_ESTATE_PAGES, SERVICE_LANDING_PAGES, SITE_CONFIG } from "@/lib/routesData";
 
 const PHONE_DISPLAY = SITE_CONFIG.phoneDisplay;
 const PHONE_TEL = `tel:${SITE_CONFIG.phoneInternational}`;
@@ -55,6 +55,7 @@ function triggerQuoteAction(event, targetHref, afterAction) {
 export function SiteHeader({ quoteHref = "/contact" }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileCoverageOpen, setMobileCoverageOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
 
   useEffect(() => {
     if (!mobileOpen) return;
@@ -69,7 +70,7 @@ export function SiteHeader({ quoteHref = "/contact" }) {
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, [mobileOpen]);
 
-  const closeMenu = () => { setMobileOpen(false); setMobileCoverageOpen(false); };
+  const closeMenu = () => { setMobileOpen(false); setMobileCoverageOpen(false); setMobileServicesOpen(false); };
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
@@ -97,9 +98,34 @@ export function SiteHeader({ quoteHref = "/contact" }) {
           <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
             Home
           </Link>
-          <Link href="/services" className="inline-flex min-h-[44px] items-center hover:text-[#1E4976] transition-colors whitespace-nowrap">
-            Services
-          </Link>
+          <div className="relative group">
+            <Link
+              href="/services"
+              className="inline-flex min-h-[44px] items-center gap-1 hover:text-[#1E4976] transition-colors whitespace-nowrap py-2"
+            >
+              <span>Services</span>
+              <ChevronDown className="h-3.5 w-3.5 text-slate-600" />
+            </Link>
+            <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-150 absolute left-0 top-full w-[24rem] max-w-[90vw] rounded-xl border border-slate-200 bg-white p-3 shadow-xl z-40">
+              <Link
+                href="/services"
+                className="block rounded-lg bg-[#1E4976]/5 px-2.5 py-2 text-xs font-extrabold text-[#1E4976] hover:bg-[#1E4976]/10 mb-1.5"
+              >
+                All Moving &amp; Transport Services
+              </Link>
+              <div className="space-y-1">
+                {SERVICE_LANDING_PAGES.map((srv) => (
+                  <Link
+                    key={srv.slug}
+                    href={`/services/${srv.slug}`}
+                    className="block rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#1E4976]"
+                  >
+                    {srv.title}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
 
           <div className="relative group">
             <button
@@ -216,6 +242,44 @@ export function SiteHeader({ quoteHref = "/contact" }) {
               Detailed Quote
             </Link>
           </nav>
+
+          <div className="rounded-xl border border-slate-200 bg-slate-50/60 overflow-hidden">
+            <button
+              type="button"
+              aria-expanded={mobileServicesOpen}
+              onClick={() => setMobileServicesOpen((prev) => !prev)}
+              className="w-full flex min-h-[44px] items-center justify-between px-3.5 py-2.5 text-left text-xs font-extrabold text-[#1E4976] hover:bg-slate-100/70 transition-colors cursor-pointer"
+            >
+              <span>Specialized Services ({SERVICE_LANDING_PAGES.length})</span>
+              <ChevronDown
+                className={`h-4 w-4 text-[#F7941D] transition-transform duration-150 ${
+                  mobileServicesOpen ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+
+            {mobileServicesOpen && (
+              <div className="border-t border-slate-200 bg-white p-2.5 space-y-1">
+                <Link
+                  href="/services"
+                  onClick={closeMenu}
+                  className="block rounded-lg bg-[#1E4976]/5 px-2.5 py-2 text-xs font-extrabold text-[#1E4976]"
+                >
+                  All Moving &amp; Transport Services
+                </Link>
+                {SERVICE_LANDING_PAGES.map((srv) => (
+                  <Link
+                    key={srv.slug}
+                    href={`/services/${srv.slug}`}
+                    onClick={closeMenu}
+                    className="block rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#1E4976]"
+                  >
+                    {srv.title}
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
 
           <div className="rounded-xl border border-slate-200 bg-slate-50/60 overflow-hidden">
             <button
