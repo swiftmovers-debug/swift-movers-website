@@ -16,7 +16,7 @@ import InquiryForm from "@/components/InquiryForm";
 import { SERVICE_LANDING_PAGES } from "@/lib/routesData";
 
 export const metadata = {
-  title: "Moving Services | To & From Naivasha | Anywhere in Kenya | Swift Relocation Movers",
+  title: { absolute: "Moving, Packing & Transport Services | Swift Movers" },
   description:
     "Swift Relocation Movers services to and from Naivasha and across Kenya: wrapping, packing, loading, transport, unloading, unpacking, and room arranging including curtain fitting, kitchen setup, spreading beds, and closet arrangement."
 };

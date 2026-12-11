@@ -10,7 +10,7 @@ const siblingServices = SERVICE_LANDING_PAGES.filter((item) => item.slug !== ser
 const defaultCategory = SLUG === "office-relocation=" ? "commercial_office=" : "local_naivasha";
 
 export const metadata = {
-  title: `${service.title} | ${SITE_CONFIG.businessName}`,
+  title: service.title,
   description: service.shortDescription
 };
 

@@ -95,6 +95,7 @@ export default function HeroWithFloatingQuote({
       setSubmitting(false);
     }
   }
+  const Heading = headingTag === "h2" ? "h2" : "h1";
 
   return (
     <section className="relative pb-24 sm:pb-20">
@@ -114,10 +115,9 @@ export default function HeroWithFloatingQuote({
             <MapPin className="h-3.5 w-3.5" />
             {badgeText}
           </div>
-
-          <h1 className="mt-3 text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight max-w-3xl leading-tight drop-shadow-xs">
+          <Heading className="mt-3 text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight max-w-3xl leading-tight drop-shadow-xs">
             {title}
-          </h1>
+          </Heading>
 
           <p className="mt-3 text-sm sm:text-base text-slate-100 max-w-2xl leading-relaxed">
             {subtitle}

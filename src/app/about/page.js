@@ -5,7 +5,7 @@ import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
 export const metadata = {
-  title: "About Us | Swift Relocation Movers  To & From Naivasha & Across Kenya",
+  title: { absolute: "About Us ? Naivasha & Kenya Movers | Swift Movers" },
   description:
     'Learn about Swift Relocation Movers based in Naivasha, Nakuru County providing structured home, apartment, and office relocation within Naivasha, from Naivasha nationwide, and from anywhere in Kenya into Naivasha.'
 };
@@ -52,6 +52,7 @@ export default function AboutPage() {
           heroAlt="Swift Relocation Movers team in Naivasha"
           initialMoveCategory="cross_country"
           fullFormAnchor="#about-quote-form"
+          headingTag="h2"
         />
 
         <section className="py-10 sm:py-12 mx-auto max-w-6xl px-4 sm:px-6">
@@ -155,10 +156,10 @@ export default function AboutPage() {
               Share your house or office size, pickup town or estate, drop-off location, floor details, and preferred moving date to receive a reference number and fast follow-up.
             </p>
             <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold">
-              <Link href="/services=" className="text-[#1E4976] hover:text-[#F7941D]">
+              <Link href="/services" className="text-[#1E4976] hover:text-[#F7941D]">
                 Explore Services '
               </Link>
-              <Link href="/contact=" className="text-[#1E4976] hover:text-[#F7941D]">
+              <Link href="/contact" className="text-[#1E4976] hover:text-[#F7941D]">
                 Contact Us '
               </Link>
             </div>

@@ -48,7 +48,7 @@ const corridorLinks = [
 ];
 
 export const metadata = {
-  title: estate.metaTitle,
+  title: { absolute: estate.metaTitle },
   description: estate.metaDescription
 };
 

@@ -11,7 +11,7 @@ const WHATSAPP_LINK =
   encodeURIComponent("Hello Swift Relocation Movers, I would like to ask about a relocation quote.");
 
 export const metadata = {
-  title: "Contact Us | Swift Relocation Movers  To & From Naivasha & Across Kenya",
+  title: { absolute: "Contact Movers in Naivasha & Kenya | Swift Movers" },
   description:
     "Contact Swift Relocation Movers in Naivasha, Nakuru County. Call or WhatsApp 0113 769 913 for local Naivasha moves, outbound relocations nationwide, or moves from anywhere in Kenya into Naivasha."
 };
@@ -107,8 +107,8 @@ export default function ContactPage() {
               </div>
 
               <div className="pt-3 border-t border-slate-100 flex flex-wrap gap-3 text-xs font-bold">
-                <Link href="/services=" className="text-[#1E4976] hover:text-[#F7941D]">View Services "</Link>
-                <Link href="/about=" className="text-[#1E4976] hover:text-[#F7941D]">About Us "</Link>
+                <Link href="/services" className="text-[#1E4976] hover:text-[#F7941D]">View Services "</Link>
+                <Link href="/about" className="text-[#1E4976] hover:text-[#F7941D]">About Us "</Link>
               </div>
             </div>
           </div>
