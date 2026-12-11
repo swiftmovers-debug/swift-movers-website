@@ -16,7 +16,8 @@ export default function HeroWithFloatingQuote({
   initialDropoff = "",
   initialHouseType = "2 Bedroom Apartment",
   initialMoveCategory = "cross_country",
-  fullFormAnchor = "#quote-form"
+  fullFormAnchor = "#quote-form",
+  headingTag = "h1",
 }) {
   const [step, setStep] = useState(1);
   const [fullName, setFullName] = useState("");
