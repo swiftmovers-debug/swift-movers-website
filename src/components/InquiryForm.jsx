@@ -446,7 +446,7 @@ export default function InquiryForm({
                 placeholder="e.g. Jane Wanjiku"
                 value={form.fullName}
                 onChange={handleChange}
-                className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#1E4976] focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-500 focus:border-[#1E4976] focus:bg-white focus:outline-none"
               />
             </div>
 
@@ -462,7 +462,7 @@ export default function InquiryForm({
                 placeholder="e.g. 0115 013 660"
                 value={form.phone}
                 onChange={handleChange}
-                className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#1E4976] focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-500 focus:border-[#1E4976] focus:bg-white focus:outline-none"
                 maxLength={25}
                 />
             </div>
@@ -512,7 +512,7 @@ export default function InquiryForm({
                   placeholder="e.g. Mirera, Naivasha"
                   value={form.pickupLocation}
                   onChange={handleChange}
-                  className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#1E4976] focus:bg-white focus:outline-none"
+                  className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-500 focus:border-[#1E4976] focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -546,7 +546,7 @@ export default function InquiryForm({
                   placeholder="e.g. Lake View or Nairobi"
                   value={form.dropoffLocation}
                   onChange={handleChange}
-                  className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#1E4976] focus:bg-white focus:outline-none"
+                  className="w-full rounded-xl border border-slate-300 bg-white/95 px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-500 focus:border-[#1E4976] focus:bg-white focus:outline-none"
                 />
               </div>
 

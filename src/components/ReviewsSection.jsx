@@ -143,7 +143,7 @@ export default function ReviewsSection({
                       ))}
                     </div>
                     {item.routeTag && (
-                      <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">
+                      <span className="text-[11px] font-semibold text-slate-700 bg-slate-200/80 px-2 py-0.5 rounded-full">
                         {item.routeTag}
                       </span>
                     )}
@@ -170,7 +170,7 @@ export default function ReviewsSection({
 
                 <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
                   <span className="font-bold text-slate-900">{item.author}</span>
-                  <span className="text-slate-400">Verified Client</span>
+                  <span className="text-slate-600">Verified Client</span>
                 </div>
               </article>
             );
