@@ -134,12 +134,14 @@ export default function ReviewsSection({
                     <div
                       className="flex items-center gap-0.5 text-amber-500"
                       aria-label={`${item.rating ?? 5} out of 5 stars`}
-                    >
+                    
+                      role="img">
                       {Array.from({ length: item.rating ?? 5 }).map((_, starIdx) => (
                         <Star
                           key={starIdx}
                           className="w-3.5 h-3.5 fill-amber-500 text-amber-500"
-                        />
+                        
+                          aria-hidden="true"/>
                       ))}
                     </div>
                     {item.routeTag && (
