@@ -91,10 +91,14 @@ export default function MoveSlideshow() {
                   type="button"
                   onClick={() => setActiveIndex(idx)}
                   aria-label={`View slide ${idx + 1}: ${slide.title}`}
-                  className={`h-2 rounded-full transition-all cursor-pointer ${
-                    idx === activeIndex ? "w-6 bg-[#F7941D]" : "w-2 bg-white/70 hover:bg-white"
-                  }`}
-                />
+                                    className="h-6 min-w-6 px-1 inline-flex items-center justify-center cursor-pointer"
+                >
+                  <span
+                    className={`block h-2 rounded-full transition-all ${
+                      idx === activeIndex ? "w-6 bg-[#F7941D]" : "w-2 bg-white/70 hover:bg-white"
+                    }`}
+                  />
+                </button>
               ))}
             </div>
 
