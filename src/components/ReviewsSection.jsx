@@ -91,7 +91,7 @@ export default function ReviewsSection({
             <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1E4976]">
               <span>{contextLabel}</span>
               <span aria-hidden="true">·</span>
-              <span className="inline-flex items-center gap-1 text-amber-600">
+              <span className="inline-flex items-center gap-1 text-amber-800">
                 <Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" />
                 <span>5.0 Verified Google Rating</span>
               </span>
