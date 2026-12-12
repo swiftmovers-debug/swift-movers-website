@@ -5,7 +5,7 @@ import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
 
 export const metadata = {
-  title: { absolute: "About Us ? Naivasha & Kenya Movers | Swift Movers" },
+  title: { absolute: "About Us - Naivasha & Kenya Movers | Swift Movers" },
   description:
     'Learn about Swift Relocation Movers based in Naivasha, Nakuru County providing structured home, apartment, and office relocation within Naivasha, from Naivasha nationwide, and from anywhere in Kenya into Naivasha.'
 };
