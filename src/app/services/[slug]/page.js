@@ -1,7 +1,20 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { CheckCircle2, ArrowRight, Phone, MessageSquare } from "lucide-react";
+import {
+  CheckCircle2,
+  XCircle,
+  ShieldCheck,
+  Clock,
+  KeyRound,
+  ClipboardCheck,
+  AlertTriangle,
+  HelpCircle,
+  ArrowRight,
+  Phone,
+  MessageSquare,
+  Sparkles
+} from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import InquiryForm from "@/components/InquiryForm";
 import {
@@ -143,61 +156,96 @@ export default async function ServiceOverhaulPage({ params }) {
       />
 
       <main className="flex-1">
-        <section className="relative overflow-hidden bg-[#163759] text-white py-8 sm:py-10">
+        {/* 1 & 2. Visible Breadcrumb + Hero */}
+        <section className="relative overflow-hidden bg-[#122d49] text-white py-9 sm:py-12 border-b border-white/10">
           <Image
             src={page.image.src}
             alt={page.image.alt}
             fill
             priority
-            sizes="(max-width: 1024px) 100vw, 1200px"
-            className="object-cover object-center"
+            sizes="(max-width: 1024px) 100vw, 1280px"
+            className="object-cover object-center opacity-45"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-b from-[#122d49]/85 via-[#122d49]/78 to-[#122d49]/92"
+            className="absolute inset-0 bg-gradient-to-br from-[#0e243b]/92 via-[#153659]/85 to-[#122d49]/95"
             aria-hidden="true"
           />
 
           <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 space-y-6">
-            <nav aria-label="Breadcrumb" className="text-xs font-semibold text-slate-200">
+            <nav aria-label="Breadcrumb" className="text-xs font-medium text-slate-300">
               <ol className="flex flex-wrap items-center gap-1.5">
                 <li>
-                  <Link href="/" className="hover:underline">Home</Link>
+                  <Link href="/" className="hover:text-[#FDB913] transition-colors">Home</Link>
                 </li>
-                <li aria-hidden="true">/</li>
+                <li aria-hidden="true" className="text-slate-400">/</li>
                 <li>
-                  <Link href="/services" className="hover:underline">Services</Link>
+                  <Link href="/services" className="hover:text-[#FDB913] transition-colors">Services</Link>
                 </li>
-                <li aria-hidden="true">/</li>
-                <li className="text-[#FDB913]" aria-current="page">
+                <li aria-hidden="true" className="text-slate-400">/</li>
+                <li className="text-[#FDB913] font-semibold" aria-current="page">
                   {page.breadcrumbLabel}
                 </li>
               </ol>
             </nav>
 
-            <div className="max-w-4xl space-y-3">
-              <p className="inline-flex items-center rounded-full border border-[#FDB913]/50 bg-[#122d49]/85 px-3 py-1 text-xs font-semibold text-[#FDB913]">
-                {page.eyebrow}
-              </p>
-              <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
-                {page.h1}
-              </h1>
-              <p className="text-base font-semibold text-amber-200">
-                {page.subheading}
-              </p>
-              <p className="text-sm sm:text-base text-slate-100 leading-relaxed max-w-3xl">
-                {page.shortAnswer}
-              </p>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+              <div className="lg:col-span-8 space-y-3.5">
+                <p className="inline-flex items-center gap-1.5 rounded-full border border-[#FDB913]/45 bg-[#FDB913]/15 px-3.5 py-1 text-xs font-bold tracking-wide text-[#FDB913]">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  {page.eyebrow}
+                </p>
+                <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.12]">
+                  {page.h1}
+                </h1>
+                <p className="text-base sm:text-lg font-semibold text-amber-200">
+                  {page.subheading}
+                </p>
+                <p className="text-sm sm:text-base text-slate-100 leading-relaxed max-w-3xl">
+                  {page.shortAnswer}
+                </p>
 
-              {page.heroChips?.length > 0 && (
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-semibold text-white max-w-3xl">
-                  {page.heroChips.map((chip) => (
-                    <li key={chip} className="flex items-center gap-2">
-                      <CheckCircle2 className="h-4 w-4 text-[#FDB913] shrink-0" />
-                      <span>{chip}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
+                {page.heroChips?.length > 0 && (
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-xs sm:text-sm font-semibold text-white max-w-3xl">
+                    {page.heroChips.map((chip) => (
+                      <li
+                        key={chip}
+                        className="flex items-center gap-2 rounded-xl bg-white/10 border border-white/15 px-3 py-2 backdrop-blur-xs"
+                      >
+                        <CheckCircle2 className="h-4 w-4 text-[#FDB913] shrink-0" />
+                        <span>{chip}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+
+              <div className="lg:col-span-4 rounded-2xl border border-white/15 bg-white/10 backdrop-blur-md p-4 sm:p-5 space-y-3">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">
+                  Direct Naivasha Dispatch
+                </p>
+                <p className="text-sm text-slate-100 leading-snug">
+                  Speak directly with our team for availability, crew sizing, and same-day M-Pesa confirmation.
+                </p>
+                <div className="flex flex-col sm:flex-row lg:flex-col gap-2 pt-1">
+                  <a
+                    href={`tel:${SITE_CONFIG.phoneInternational}`}
+                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FDB913] px-4 py-2.5 text-xs sm:text-sm font-bold text-[#122d49] hover:bg-amber-300 transition-colors"
+                  >
+                    <Phone className="h-4 w-4" />
+                    Call {SITE_CONFIG.phoneDisplay}
+                  </a>
+                  <a
+                    href={`https://wa.me/${SITE_CONFIG.phoneInternational.replace(/[^0-9]/g, "")}`}
+                    className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/10 px-4 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-white/20 transition-colors"
+                  >
+                    <MessageSquare className="h-4 w-4" />
+                    Chat on WhatsApp
+                  </a>
+                </div>
+                <p className="text-[11px] text-slate-300">
+                  {SITE_CONFIG.hoursLabel} &bull; {SITE_CONFIG.paymentMethods.join(", ")}
+                </p>
+              </div>
             </div>
 
             <div className="w-full pt-1">
@@ -211,42 +259,60 @@ export default async function ServiceOverhaulPage({ params }) {
           </div>
         </section>
 
-        <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 py-10 sm:py-12 space-y-10">
+        <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 py-12 sm:py-14 space-y-12">
+          {/* 3. Emotional Opening */}
           {page.opening?.length > 0 && (
-            <section className="space-y-3 max-w-3xl">
-              {page.opening.map((para) => (
-                <p key={para} className="text-sm sm:text-base text-slate-800 leading-relaxed">
+            <section className="rounded-3xl border-l-4 border-[#FDB913] bg-white p-6 sm:p-8 shadow-xs space-y-3">
+              {page.opening.map((para, idx) => (
+                <p
+                  key={para}
+                  className={
+                    idx === 0
+                      ? "text-lg sm:text-2xl font-extrabold text-[#122d49] tracking-tight"
+                      : "text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl"
+                  }
+                >
                   {para}
                 </p>
               ))}
             </section>
           )}
 
+          {/* 4. Is This For You? */}
           {page.audience?.length > 0 && (
-            <section className="space-y-4 border-t border-slate-200 pt-8">
-              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
-                Is this the right service for you?
-              </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                {page.audience.map((item) => (
-                  <div key={item.title} className="rounded-2xl border border-slate-200 bg-white p-4 space-y-1">
-                    <h3 className="text-sm font-bold text-[#1E4976]">{item.title}</h3>
+            <section className="space-y-5">
+              <div className="space-y-1">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">Fit &amp; Scenarios</p>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#122d49]">
+                  Is this the right service for you?
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                {page.audience.map((item, index) => (
+                  <div
+                    key={item.title}
+                    className="rounded-2xl border border-slate-200/90 bg-white p-5 shadow-xs hover:border-[#1E4976]/40 transition-colors space-y-2"
+                  >
+                    <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#122d49]/10 text-xs font-extrabold text-[#122d49]">
+                      {index + 1}
+                    </span>
+                    <h3 className="text-base font-bold text-[#122d49]">{item.title}</h3>
                     <p className="text-sm text-slate-700 leading-relaxed">{item.text}</p>
                   </div>
                 ))}
               </div>
               {page.rearrangeNote && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-1 max-w-3xl">
-                  <h3 className="text-sm font-bold text-[#1E4976]">{page.rearrangeNote.heading}</h3>
+                <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-5 space-y-1.5">
+                  <h3 className="text-base font-bold text-[#122d49]">{page.rearrangeNote.heading}</h3>
                   <p className="text-sm text-slate-700 leading-relaxed">{page.rearrangeNote.text}</p>
                 </div>
               )}
               {page.itemsPacked && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2 max-w-3xl">
-                  <h3 className="text-sm font-bold text-[#1E4976]">{page.itemsPacked.heading}</h3>
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm text-slate-700">
+                <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                  <h3 className="text-base font-bold text-[#122d49]">{page.itemsPacked.heading}</h3>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-sm text-slate-700">
                     {page.itemsPacked.items.map((it) => (
-                      <li key={it} className="flex items-start gap-2">
+                      <li key={it} className="flex items-start gap-2 rounded-xl bg-slate-50 px-3 py-2">
                         <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
                         <span>{it}</span>
                       </li>
@@ -255,11 +321,11 @@ export default async function ServiceOverhaulPage({ params }) {
                 </div>
               )}
               {page.officeItems && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2 max-w-3xl">
-                  <h3 className="text-sm font-bold text-[#1E4976]">{page.officeItems.heading}</h3>
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm text-slate-700">
+                <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                  <h3 className="text-base font-bold text-[#122d49]">{page.officeItems.heading}</h3>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700">
                     {page.officeItems.items.map((it) => (
-                      <li key={it} className="flex items-start gap-2">
+                      <li key={it} className="flex items-start gap-2 rounded-xl bg-slate-50 px-3 py-2">
                         <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
                         <span>{it}</span>
                       </li>
@@ -270,53 +336,93 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
+          {/* 5. Step-by-Step Process */}
           {hasSteps && (
-            <section className="space-y-4 border-t border-slate-200 pt-8 max-w-4xl">
-              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
-                How it works, step by step
-              </h2>
-              {page.steps.before?.length > 0 && (
-                <div className="space-y-1.5">
-                  <h3 className="text-base font-bold text-slate-900">Before move day</h3>
-                  <ul className="list-disc pl-5 space-y-1 text-sm text-slate-700">
-                    {page.steps.before.map((s) => <li key={s}>{s}</li>)}
-                  </ul>
-                </div>
-              )}
-              {page.steps.during?.length > 0 && (
-                <div className="space-y-1.5">
-                  <h3 className="text-base font-bold text-slate-900">During the move</h3>
-                  <ol className="list-decimal pl-5 space-y-1 text-sm text-slate-700">
-                    {page.steps.during.map((s) => <li key={s}>{s}</li>)}
-                  </ol>
-                </div>
-              )}
-              {page.steps.after?.length > 0 && (
-                <div className="space-y-1.5">
-                  <h3 className="text-base font-bold text-slate-900">After arrival</h3>
-                  <ul className="list-disc pl-5 space-y-1 text-sm text-slate-700">
-                    {page.steps.after.map((s) => <li key={s}>{s}</li>)}
-                  </ul>
-                </div>
-              )}
+            <section className="space-y-5">
+              <div className="space-y-1">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">Execution Flow</p>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#122d49]">
+                  How it works, step by step
+                </h2>
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                {page.steps.before?.length > 0 && (
+                  <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                    <div className="inline-flex items-center gap-2 rounded-lg bg-[#122d49] px-2.5 py-1 text-xs font-bold text-white">
+                      Phase 1: Before move day
+                    </div>
+                    <ul className="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                      {page.steps.before.map((s) => (
+                        <li key={s} className="flex items-start gap-2">
+                          <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#b45309] shrink-0" />
+                          <span>{s}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {page.steps.during?.length > 0 && (
+                  <div className="rounded-2xl border border-[#1E4976]/30 bg-white p-5 shadow-xs space-y-3">
+                    <div className="inline-flex items-center gap-2 rounded-lg bg-[#1E4976] px-2.5 py-1 text-xs font-bold text-white">
+                      Phase 2: During the move
+                    </div>
+                    <ol className="space-y-2 text-sm text-slate-700 leading-relaxed">
+                      {page.steps.during.map((s, idx) => (
+                        <li key={s} className="flex items-start gap-2.5">
+                          <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-amber-100 text-[11px] font-extrabold text-[#92400e] shrink-0 mt-0.5">
+                            {idx + 1}
+                          </span>
+                          <span>{s}</span>
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
+                )}
+
+                {page.steps.after?.length > 0 && (
+                  <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                    <div className="inline-flex items-center gap-2 rounded-lg bg-emerald-800 px-2.5 py-1 text-xs font-bold text-white">
+                      Phase 3: After arrival
+                    </div>
+                    <ul className="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                      {page.steps.after.map((s) => (
+                        <li key={s} className="flex items-start gap-2">
+                          <CheckCircle2 className="h-4 w-4 text-emerald-700 shrink-0 mt-0.5" />
+                          <span>{s}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+
               {page.settledNote && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-1">
-                  <h3 className="text-sm font-bold text-[#1E4976]">{page.settledNote.heading}</h3>
-                  <p className="text-sm text-slate-700 leading-relaxed">{page.settledNote.text}</p>
+                <div className="rounded-2xl bg-[#122d49] text-white p-5 sm:p-6 space-y-1.5">
+                  <h3 className="text-base sm:text-lg font-extrabold text-[#FDB913]">{page.settledNote.heading}</h3>
+                  <p className="text-sm text-slate-100 leading-relaxed">{page.settledNote.text}</p>
                 </div>
               )}
+
               {page.downtimeTips && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2">
-                  <h3 className="text-sm font-bold text-[#1E4976]">{page.downtimeTips.heading}</h3>
-                  <ul className="list-disc pl-5 space-y-1 text-sm text-slate-700">
-                    {page.downtimeTips.items.map((tip) => <li key={tip}>{tip}</li>)}
+                <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-2.5">
+                  <h3 className="text-base font-bold text-[#122d49]">{page.downtimeTips.heading}</h3>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-slate-700">
+                    {page.downtimeTips.items.map((tip) => (
+                      <li key={tip} className="flex items-start gap-2">
+                        <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
+                        <span>{tip}</span>
+                      </li>
+                    ))}
                   </ul>
                 </div>
               )}
+
               {page.tvGuide && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2">
-                  <h3 className="text-sm font-bold text-[#1E4976]">{page.tvGuide.heading}</h3>
-                  <ol className="list-decimal pl-5 space-y-1 text-sm text-slate-700">
+                <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-2.5">
+                  <h3 className="text-base font-bold text-[#122d49]">{page.tvGuide.heading}</h3>
+                  <ol className="list-decimal pl-5 space-y-1.5 text-sm text-slate-700">
                     {page.tvGuide.steps.map((st) => <li key={st}>{st}</li>)}
                   </ol>
                 </div>
@@ -324,19 +430,30 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
+          {/* 6. Time Benchmarks */}
           {(page.timeBenchmarks?.length > 0 || page.timeNotes) && (
-            <section className="space-y-3 border-t border-slate-200 pt-8 max-w-4xl">
-              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
+            <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xs space-y-4">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b45309]">
+                <Clock className="h-4 w-4" />
+                <span>Crew Timing Benchmarks</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#122d49]">
                 How long it takes
               </h2>
               {page.timeBenchmarks?.length > 0 && (
-                <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+                <div className="overflow-x-auto rounded-2xl border border-slate-200">
                   <table className="w-full text-left text-sm">
-                    <tbody>
+                    <thead className="bg-slate-100 text-xs uppercase tracking-wider text-slate-600">
+                      <tr>
+                        <th scope="col" className="py-3 px-4 font-bold">Stage / Home Size</th>
+                        <th scope="col" className="py-3 px-4 font-bold">Benchmark</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-200">
                       {page.timeBenchmarks.map((row) => (
-                        <tr key={row.label} className="border-b last:border-b-0 border-slate-200">
-                          <th scope="row" className="py-2.5 px-4 font-semibold text-slate-800">{row.label}</th>
-                          <td className="py-2.5 px-4 text-slate-700 font-bold">{row.value}</td>
+                        <tr key={row.label} className="hover:bg-slate-50/70">
+                          <th scope="row" className="py-3 px-4 font-semibold text-slate-800">{row.label}</th>
+                          <td className="py-3 px-4 font-extrabold text-[#1E4976] whitespace-nowrap">{row.value}</td>
                         </tr>
                       ))}
                     </tbody>
@@ -344,20 +461,23 @@ export default async function ServiceOverhaulPage({ params }) {
                 </div>
               )}
               {page.timeNotes && (
-                <p className="text-sm text-slate-700 leading-relaxed">{page.timeNotes}</p>
+                <p className="text-sm text-slate-700 leading-relaxed bg-slate-50 rounded-2xl p-4 border border-slate-200/80">
+                  {page.timeNotes}
+                </p>
               )}
             </section>
           )}
 
+          {/* 7. Included vs Not Included */}
           {(page.included?.length > 0 || page.notIncluded?.length > 0) && (
-            <section className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-slate-200 pt-8">
+            <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {page.included?.length > 0 && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-5 space-y-2.5">
-                  <h2 className="text-lg font-extrabold text-[#1E4976]">What is included</h2>
-                  <ul className="space-y-2 text-sm text-slate-700">
+                <div className="rounded-2xl border border-emerald-200/80 bg-white p-6 shadow-xs space-y-3">
+                  <h2 className="text-lg font-extrabold text-[#122d49]">What is included</h2>
+                  <ul className="space-y-2.5 text-sm text-slate-700">
                     {page.included.map((item) => (
-                      <li key={item} className="flex items-start gap-2">
-                        <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
+                      <li key={item} className="flex items-start gap-2.5">
+                        <CheckCircle2 className="h-4 w-4 text-emerald-700 shrink-0 mt-0.5" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -365,112 +485,169 @@ export default async function ServiceOverhaulPage({ params }) {
                 </div>
               )}
               {page.notIncluded?.length > 0 && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-5 space-y-2.5">
-                  <h2 className="text-lg font-extrabold text-[#1E4976]">What is not included</h2>
-                  <ul className="list-disc pl-5 space-y-2 text-sm text-slate-700">
-                    {page.notIncluded.map((item) => <li key={item}>{item}</li>)}
+                <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-3">
+                  <h2 className="text-lg font-extrabold text-[#122d49]">What is not included</h2>
+                  <ul className="space-y-2.5 text-sm text-slate-700">
+                    {page.notIncluded.map((item) => (
+                      <li key={item} className="flex items-start gap-2.5">
+                        <XCircle className="h-4 w-4 text-amber-700 shrink-0 mt-0.5" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
                   </ul>
                 </div>
               )}
             </section>
           )}
 
-          {page.protection?.length > 0 && (
-            <section className="space-y-3 border-t border-slate-200 pt-8 max-w-3xl">
-              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
-                How we protect your belongings
-              </h2>
-              <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-700">
-                {page.protection.map((item) => <li key={item}>{item}</li>)}
-              </ul>
-            </section>
-          )}
-
-          {(page.priceFactors?.length > 0 || page.priceTable?.length > 0) && (
-            <section className="space-y-3 border-t border-slate-200 pt-8 max-w-3xl">
-              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
-                What affects the price
-              </h2>
-              {page.priceFactors?.length > 0 && (
-                <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-700">
-                  {page.priceFactors.map((item) => <li key={item}>{item}</li>)}
-                </ul>
-              )}
-              {page.priceTable?.length > 0 && (
-                <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
-                  <table className="w-full text-left text-sm">
-                    <tbody>
-                      {page.priceTable.map((row) => (
-                        <tr key={row.label} className="border-b last:border-b-0 border-slate-200">
-                          <th scope="row" className="py-2.5 px-4 font-semibold text-slate-800">{row.label}</th>
-                          <td className="py-2.5 px-4 font-bold text-[#1E4976]">{row.price}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
+          {/* 8 & 9. Protection + Pricing Factors */}
+          <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {page.protection?.length > 0 && (
+              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-3">
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1E4976]">
+                  <ShieldCheck className="h-4 w-4 text-[#b45309]" />
+                  <span>Care Standards</span>
                 </div>
-              )}
-            </section>
-          )}
+                <h2 className="text-xl font-extrabold text-[#122d49]">
+                  How we protect your belongings
+                </h2>
+                <ul className="space-y-2 text-sm text-slate-700">
+                  {page.protection.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
+            {(page.priceFactors?.length > 0 || page.priceTable?.length > 0) && (
+              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-3">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">Transparent Quoting</p>
+                <h2 className="text-xl font-extrabold text-[#122d49]">
+                  What affects the price
+                </h2>
+                {page.priceFactors?.length > 0 && (
+                  <ul className="space-y-2 text-sm text-slate-700">
+                    {page.priceFactors.map((item) => (
+                      <li key={item} className="flex items-start gap-2.5">
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#1E4976] shrink-0" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {page.priceTable?.length > 0 && (
+                  <div className="overflow-x-auto rounded-xl border border-slate-200 bg-slate-50">
+                    <table className="w-full text-left text-sm">
+                      <tbody>
+                        {page.priceTable.map((row) => (
+                          <tr key={row.label} className="border-b last:border-b-0 border-slate-200">
+                            <th scope="row" className="py-2.5 px-3.5 font-semibold text-slate-800">{row.label}</th>
+                            <td className="py-2.5 px-3.5 font-bold text-[#1E4976]">{row.price}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </div>
+            )}
+          </section>
+
+          {/* 10. Access & Gate Passes */}
           {page.access?.length > 0 && (
-            <section className="space-y-2.5 border-t border-slate-200 pt-8 max-w-3xl">
-              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
+            <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-2.5">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1E4976]">
+                <KeyRound className="h-4 w-4 text-[#b45309]" />
+                <span>Estates &amp; Security</span>
+              </div>
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#122d49]">
                 Access, gate passes and building rules
               </h2>
               {page.access.map((para) => (
-                <p key={para} className="text-sm text-slate-700 leading-relaxed">{para}</p>
+                <p key={para} className="text-sm text-slate-700 leading-relaxed max-w-4xl">{para}</p>
               ))}
             </section>
           )}
 
+          {/* 11. Checklist & Mistakes */}
           {(page.checklist?.length > 0 || page.mistakes?.length > 0) && (
-            <section className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-slate-200 pt-8">
+            <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {page.checklist?.length > 0 && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-5 space-y-2.5">
-                  <h2 className="text-lg font-extrabold text-[#1E4976]">Before we arrive: your checklist</h2>
-                  <ol className="list-decimal pl-5 space-y-1.5 text-sm text-slate-700">
-                    {page.checklist.map((item) => <li key={item}>{item}</li>)}
+                <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-3">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1E4976]">
+                    <ClipboardCheck className="h-4 w-4 text-emerald-700" />
+                    <span>Move-Day Readiness</span>
+                  </div>
+                  <h2 className="text-lg font-extrabold text-[#122d49]">Before we arrive: your checklist</h2>
+                  <ol className="space-y-2 text-sm text-slate-700">
+                    {page.checklist.map((item, idx) => (
+                      <li key={item} className="flex items-start gap-2.5">
+                        <span className="inline-flex h-5 w-5 items-center justify-center rounded-md bg-slate-100 text-xs font-bold text-[#122d49] shrink-0 mt-0.5">
+                          {idx + 1}
+                        </span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
                   </ol>
                 </div>
               )}
               {page.mistakes?.length > 0 && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-5 space-y-2.5">
-                  <h2 className="text-lg font-extrabold text-[#1E4976]">Mistakes that make a move harder</h2>
-                  <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-700">
-                    {page.mistakes.map((item) => <li key={item}>{item}</li>)}
+                <div className="rounded-2xl border border-amber-200/80 bg-white p-6 shadow-xs space-y-3">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#b45309]">
+                    <AlertTriangle className="h-4 w-4 text-[#b45309]" />
+                    <span>Avoid Delays</span>
+                  </div>
+                  <h2 className="text-lg font-extrabold text-[#122d49]">Mistakes that make a move harder</h2>
+                  <ul className="space-y-2 text-sm text-slate-700">
+                    {page.mistakes.map((item) => (
+                      <li key={item} className="flex items-start gap-2.5">
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#b45309] shrink-0" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
                   </ul>
                 </div>
               )}
             </section>
           )}
 
+          {/* 12. Proof */}
           {(page.proof?.movesLabel || page.proof?.note || page.proof?.review) && (
-            <section className="space-y-2.5 border-t border-slate-200 pt-8 max-w-3xl">
-              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">Proof from real moves</h2>
+            <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-2">
+              <h2 className="text-xl font-extrabold text-[#122d49]">Proof from real moves</h2>
               {page.proof.movesLabel && (
-                <p className="text-sm font-bold text-slate-900">{page.proof.movesLabel}</p>
+                <p className="text-sm font-bold text-[#1E4976]">{page.proof.movesLabel}</p>
               )}
               {page.proof.note && (
                 <p className="text-sm text-slate-700 leading-relaxed">{page.proof.note}</p>
               )}
               {page.proof.review && (
-                <blockquote className="rounded-2xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
+                <blockquote className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700">
                   {page.proof.review}
                 </blockquote>
               )}
             </section>
           )}
 
+          {/* 13. FAQs */}
           {page.faqs?.length > 0 && (
-            <section className="space-y-4 border-t border-slate-200 pt-8 max-w-3xl">
-              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E4976]">
-                Frequently asked questions
-              </h2>
-              <div className="space-y-3">
+            <section className="space-y-4">
+              <div className="space-y-1">
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#b45309]">
+                  <HelpCircle className="h-4 w-4" />
+                  <span>Quick Answers</span>
+                </div>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#122d49]">
+                  Frequently asked questions
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {page.faqs.map((faq) => (
-                  <div key={faq.q} className="rounded-2xl border border-slate-200 bg-white p-4 space-y-1">
-                    <h3 className="text-sm font-bold text-[#1E4976]">{faq.q}</h3>
+                  <div key={faq.q} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-1.5">
+                    <h3 className="text-sm sm:text-base font-bold text-[#122d49]">{faq.q}</h3>
                     <p className="text-sm text-slate-700 leading-relaxed">{faq.a}</p>
                   </div>
                 ))}
@@ -478,16 +655,20 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
-          <section className="grid grid-cols-1 lg:grid-cols-3 gap-6 border-t border-slate-200 pt-8">
+          {/* 14. Curated Related Links & Call to Action */}
+          <section className="grid grid-cols-1 lg:grid-cols-3 gap-5 pt-2">
             {relatedServices.length > 0 && (
-              <div className="space-y-2.5">
-                <h2 className="text-base font-extrabold text-[#1E4976]">Related services</h2>
-                <ul className="space-y-1.5 text-sm font-semibold">
+              <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                <h2 className="text-base font-extrabold text-[#122d49]">Related services</h2>
+                <ul className="space-y-2 text-sm font-semibold">
                   {relatedServices.map((item) => (
                     <li key={item.slug}>
-                      <Link href={`/services/${item.slug}`} className="inline-flex items-center gap-1.5 text-[#1E4976] hover:text-[#b45309]">
+                      <Link
+                        href={`/services/${item.slug}`}
+                        className="inline-flex items-center gap-1.5 text-[#1E4976] hover:text-[#b45309] transition-colors"
+                      >
                         <span>{item.linkLabel}</span>
-                        <ArrowRight className="h-3.5 w-3.5" />
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0" />
                       </Link>
                     </li>
                   ))}
@@ -496,14 +677,17 @@ export default async function ServiceOverhaulPage({ params }) {
             )}
 
             {relatedRoutes.length > 0 && (
-              <div className="space-y-2.5">
-                <h2 className="text-base font-extrabold text-[#1E4976]">Related routes</h2>
-                <ul className="space-y-1.5 text-sm font-semibold">
+              <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                <h2 className="text-base font-extrabold text-[#122d49]">Related routes</h2>
+                <ul className="space-y-2 text-sm font-semibold">
                   {relatedRoutes.map((route) => (
                     <li key={route.slug}>
-                      <Link href={`/${route.slug}`} className="inline-flex items-center gap-1.5 text-[#1E4976] hover:text-[#b45309]">
+                      <Link
+                        href={`/${route.slug}`}
+                        className="inline-flex items-center gap-1.5 text-[#1E4976] hover:text-[#b45309] transition-colors"
+                      >
                         <span>{route.label}</span>
-                        <ArrowRight className="h-3.5 w-3.5" />
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0" />
                       </Link>
                     </li>
                   ))}
@@ -512,14 +696,14 @@ export default async function ServiceOverhaulPage({ params }) {
             )}
 
             {relatedEstates.length > 0 && (
-              <div className="space-y-2.5">
-                <h2 className="text-base font-extrabold text-[#1E4976]">Naivasha estates</h2>
+              <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                <h2 className="text-base font-extrabold text-[#122d49]">Naivasha estates</h2>
                 <div className="flex flex-wrap gap-2">
                   {relatedEstates.map((estate) => (
                     <Link
                       key={estate.slug}
                       href={`/areas/${estate.slug}`}
-                      className="rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-[#1E4976] hover:bg-slate-100"
+                      className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-bold text-[#1E4976] hover:bg-[#122d49] hover:text-white transition-colors"
                     >
                       {estate.name}
                     </Link>
@@ -529,23 +713,23 @@ export default async function ServiceOverhaulPage({ params }) {
             )}
           </section>
 
-          <section className="rounded-2xl bg-[#163759] text-white p-6 space-y-3">
-            <h2 className="text-lg sm:text-xl font-extrabold">{page.cta}</h2>
-            <p className="text-xs text-slate-200">
+          <section className="rounded-3xl bg-[#122d49] text-white p-6 sm:p-8 shadow-md space-y-4">
+            <h2 className="text-xl sm:text-2xl font-extrabold text-white">{page.cta}</h2>
+            <p className="text-xs sm:text-sm text-slate-200">
               {SITE_CONFIG.hoursLabel} &bull; Payment: {SITE_CONFIG.paymentMethods.join(", ")} &bull; Last updated:{" "}
               <time dateTime={page.lastUpdated}>{page.lastUpdated}</time>
             </p>
             <div className="flex flex-wrap gap-3 pt-1">
               <a
                 href={`tel:${SITE_CONFIG.phoneInternational}`}
-                className="inline-flex items-center gap-2 rounded-xl bg-[#FDB913] px-4 py-2 text-xs font-bold text-[#122d49]"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#FDB913] px-5 py-2.5 text-xs sm:text-sm font-bold text-[#122d49] hover:bg-amber-300 transition-colors"
               >
                 <Phone className="h-4 w-4" />
                 Call {SITE_CONFIG.phoneDisplay}
               </a>
               <a
                 href={`https://wa.me/${SITE_CONFIG.phoneInternational.replace(/[^0-9]/g, "")}`}
-                className="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-white/10 px-4 py-2 text-xs font-bold text-white"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/10 px-5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-white/20 transition-colors"
               >
                 <MessageSquare className="h-4 w-4" />
                 WhatsApp
