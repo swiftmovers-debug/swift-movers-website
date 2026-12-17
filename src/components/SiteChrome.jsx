@@ -221,13 +221,6 @@ export function SiteHeader({ quoteHref = "/contact" }) {
               Home
             </Link>
             <Link
-              href="/services"
-              onClick={closeMenu}
-              className="flex min-h-[42px] items-center justify-center rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 hover:border-[#F7941D] hover:bg-orange-50/50 transition-colors"
-            >
-              Services
-            </Link>
-            <Link
               href="/about"
               onClick={closeMenu}
               className="flex min-h-[42px] items-center justify-center rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 hover:border-[#F7941D] hover:bg-orange-50/50 transition-colors"
@@ -250,7 +243,7 @@ export function SiteHeader({ quoteHref = "/contact" }) {
               onClick={() => setMobileServicesOpen((prev) => !prev)}
               className="w-full flex min-h-[44px] items-center justify-between px-3.5 py-2.5 text-left text-xs font-extrabold text-[#1E4976] hover:bg-slate-100/70 transition-colors cursor-pointer"
             >
-              <span>Specialized Services ({SERVICE_LANDING_PAGES.length})</span>
+              <span>Services ({SERVICE_LANDING_PAGES.length})</span>
               <ChevronDown
                 className={`h-4 w-4 text-[#F7941D] transition-transform duration-150 ${
                   mobileServicesOpen ? "rotate-180" : ""
