@@ -174,41 +174,39 @@ export default async function ServiceOverhaulPage({ params }) {
               </ol>
             </nav>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-              <div className="lg:col-span-7 space-y-3">
-                <p className="inline-flex items-center rounded-full border border-[#FDB913]/50 bg-[#122d49]/85 px-3 py-1 text-xs font-semibold text-[#FDB913]">
-                  {page.eyebrow}
-                </p>
-                <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
-                  {page.h1}
-                </h1>
-                <p className="text-base font-semibold text-amber-200">
-                  {page.subheading}
-                </p>
-                <p className="text-sm sm:text-base text-slate-100 leading-relaxed">
-                  {page.shortAnswer}
-                </p>
+            <div className="max-w-4xl space-y-3">
+              <p className="inline-flex items-center rounded-full border border-[#FDB913]/50 bg-[#122d49]/85 px-3 py-1 text-xs font-semibold text-[#FDB913]">
+                {page.eyebrow}
+              </p>
+              <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+                {page.h1}
+              </h1>
+              <p className="text-base font-semibold text-amber-200">
+                {page.subheading}
+              </p>
+              <p className="text-sm sm:text-base text-slate-100 leading-relaxed max-w-3xl">
+                {page.shortAnswer}
+              </p>
 
-                {page.heroChips?.length > 0 && (
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-semibold text-white">
-                    {page.heroChips.map((chip) => (
-                      <li key={chip} className="flex items-center gap-2">
-                        <CheckCircle2 className="h-4 w-4 text-[#FDB913] shrink-0" />
-                        <span>{chip}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
+              {page.heroChips?.length > 0 && (
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-semibold text-white max-w-3xl">
+                  {page.heroChips.map((chip) => (
+                    <li key={chip} className="flex items-center gap-2">
+                      <CheckCircle2 className="h-4 w-4 text-[#FDB913] shrink-0" />
+                      <span>{chip}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
 
-              <div className="lg:col-span-5 w-full">
-                <InquiryForm
-                  compact
-                  id="service-quick-quote"
-                  initialPickup="Naivasha"
-                  initialMoveCategory={page.formCategory}
-                />
-              </div>
+            <div className="w-full pt-1">
+              <InquiryForm
+                compact
+                id="service-quick-quote"
+                initialPickup="Naivasha"
+                initialMoveCategory={page.formCategory}
+              />
             </div>
           </div>
         </section>
