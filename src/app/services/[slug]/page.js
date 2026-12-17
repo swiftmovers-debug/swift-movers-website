@@ -69,6 +69,16 @@ const SERVICE_ACCENT_PHOTOS = {
       src: "/Images/Swift Movers Truck.webp",
       alt: "Enclosed moving truck used for scheduled business and commercial transfers"
     }
+  },
+  "container-and-flatbed-transport": {
+    opening: {
+      src: "/Images/Container in a Yard.webp",
+      alt: "Container staged in a yard prepared for loading and road transport"
+    },
+    mid: {
+      src: "/Images/Flatbed with Hydraulic Lift for Containers.webp",
+      alt: "Flatbed truck equipped for container loading and corridor haulage"
+    }
   }
 };
 

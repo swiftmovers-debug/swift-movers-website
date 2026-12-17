@@ -2135,8 +2135,8 @@ export const OVERHAUL_SERVICE_PAGES = {
       estates: []
     },
     image: {
-      src: "/Images/Swift Movers Truck.webp",
-      alt: "Swift Relocation Movers truck prepared for container and cargo transport in Naivasha"
+      src: "/Images/Flatbed with Hydraulic Lift for Containers.webp",
+      alt: "Flatbed truck with lift capability positioned for container transport"
     },
     cta: "Need container or flatbed transport? Call or WhatsApp 0113 769 913 for a quote.",
     formCategory: "local_naivasha",
