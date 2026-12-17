@@ -1,4 +1,6 @@
 import { MobileBottomBar } from "@/components/SiteChrome";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/routesData";
 import Script from "next/script";
@@ -123,7 +125,10 @@ export default function RootLayout({ children }) {
             style={{ display: "none", visibility: "hidden" }}
           />
         </noscript>{children}
-        <MobileBottomBar /></body>
+                <MobileBottomBar />
+        <Analytics />
+        <SpeedInsights />
+      </body>
     </html>
   );
 }
