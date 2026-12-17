@@ -29,65 +29,6 @@ export const dynamicParams = false;
 
 const SLUGS = Object.keys(OVERHAUL_SERVICE_PAGES);
 
-const GALLERY_IMAGES = {
-  "full-house-moving": [
-    {
-      src: "/Images/Swift Movers Team Packing Items.webp",
-      alt: "Swift Relocation Movers crew packing household items carefully"
-    },
-    {
-      src: "/Images/Swift Movers Team Naivasha.webp",
-      alt: "Uniformed Swift Relocation Movers team in Naivasha"
-    },
-    {
-      src: "/Images/Swift Movers Truck.webp",
-      alt: "Enclosed Swift Relocation Movers truck ready for dispatch"
-    }
-  ],
-  "same-building-moves": [
-    {
-      src: "/Images/Swift Movers Team Uniform 1.webp",
-      alt: "Uniformed Swift Relocation Movers crew ready for apartment shifts"
-    },
-    {
-      src: "/Images/Swift Movers Team Packing Items.webp",
-      alt: "Crew wrapping and preparing furniture for indoor carrying"
-    },
-    {
-      src: "/Images/Swift Movers Team Naivasha.webp",
-      alt: "Swift Relocation Movers crew serving Naivasha estates and courts"
-    }
-  ],
-  "packing-and-wrapping": [
-    {
-      src: "/Images/Swift Movers Team Packing Items.webp",
-      alt: "Crew packing and wrapping fragile items for transport"
-    },
-    {
-      src: "/Images/Swift Movers Packaging.webp",
-      alt: "Protective wrapping materials applied by Swift Relocation Movers"
-    },
-    {
-      src: "/Images/Swift Movers Team Uniform 1.webp",
-      alt: "Swift Relocation Movers packing team in Naivasha"
-    }
-  ],
-  "office-relocation": [
-    {
-      src: "/Images/Swift Movers Team Loading Lorry.webp",
-      alt: "Swift Relocation Movers crew loading office and commercial equipment"
-    },
-    {
-      src: "/Images/Swift Movers Truck.webp",
-      alt: "Enclosed commercial moving truck ready for business relocation"
-    },
-    {
-      src: "/Images/Swift Movers Team Naivasha.webp",
-      alt: "Swift Relocation Movers relocation team in Naivasha"
-    }
-  ]
-};
-
 function assertNoPlaceholders(value, pathLabel = "overhaulService") {
   if (typeof value === "string") {
     if (value.includes("[OWNER") || /(^|[^a-zA-Z0-9])_+([^a-zA-Z0-9]|$)/.test(value)) {
@@ -146,7 +87,6 @@ export default async function ServiceOverhaulPage({ params }) {
   if (!page) notFound();
   assertNoPlaceholders(page, slug);
 
-  const gallery = GALLERY_IMAGES[slug] || GALLERY_IMAGES["full-house-moving"];
   const pageUrl = `${SITE_CONFIG.domain}/services/${page.slug}`;
   const serviceMap = Object.fromEntries(SERVICE_LANDING_PAGES.map((s) => [s.slug, s]));
   const estateMap = Object.fromEntries(FEATURED_ESTATE_PAGES.map((e) => [e.slug, e]));
@@ -325,32 +265,17 @@ export default async function ServiceOverhaulPage({ params }) {
         </section>
 
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 py-12 sm:py-14 space-y-12">
-          {/* 3. Emotional Opening + Side Photo */}
+          {/* 3. Emotional Opening */}
           {page.opening?.length > 0 && (
-            <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-              <div className="lg:col-span-7 rounded-3xl border-l-4 border-[#FDB913] bg-white p-6 sm:p-8 shadow-xs flex flex-col justify-center space-y-3">
-                {page.opening.map((para, idx) => (
-                  <p
-                    key={para}
-                    className={
-                      idx === 0
-                        ? "text-xl sm:text-2xl font-extrabold text-[#122d49] tracking-tight"
-                        : "text-sm sm:text-base text-slate-700 leading-relaxed"
-                    }
-                  >
-                    {para}
-                  </p>
-                ))}
-              </div>
-              <div className="lg:col-span-5 relative min-h-[240px] sm:min-h-[280px] rounded-3xl overflow-hidden shadow-xs border border-slate-200">
-                <Image
-                  src={gallery[0].src}
-                  alt={gallery[0].alt}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 480px"
-                  className="object-cover object-center"
-                />
-              </div>
+            <section className="rounded-3xl border-l-4 border-[#FDB913] bg-white p-6 sm:p-8 shadow-xs space-y-3">
+              {page.opening.map((para) => (
+                <p
+                  key={para}
+                  className="text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl"
+                >
+                  {para}
+                </p>
+              ))}
             </section>
           )}
 
@@ -513,28 +438,6 @@ export default async function ServiceOverhaulPage({ params }) {
               )}
             </section>
           )}
-
-          {/* Balanced 2-Photo Visual Break */}
-          <section className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div className="relative h-56 sm:h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-xs">
-              <Image
-                src={gallery[1].src}
-                alt={gallery[1].alt}
-                fill
-                sizes="(max-width: 640px) 100vw, 560px"
-                className="object-cover object-center"
-              />
-            </div>
-            <div className="relative h-56 sm:h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-xs">
-              <Image
-                src={gallery[2].src}
-                alt={gallery[2].alt}
-                fill
-                sizes="(max-width: 640px) 100vw, 560px"
-                className="object-cover object-center"
-              />
-            </div>
-          </section>
 
           {/* 6. Time Benchmarks */}
           {(page.timeBenchmarks?.length > 0 || page.timeNotes) && (
