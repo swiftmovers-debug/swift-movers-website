@@ -1183,3 +1183,689 @@ export const SERVICE_LANDING_PAGES = [
     ]
   }
 ];
+export const OVERHAUL_SERVICE_PAGES = {
+  "full-house-moving": {
+    slug: "full-house-moving",
+    breadcrumbLabel: "Full House Moving",
+    metaTitle: "Full House Moving in Naivasha: Pack, Move & Settle In",
+    metaDescription:
+      "Full house moving in Naivasha: we pack, wrap, load, move and set up your rooms, so you sleep in a made bed on day one. Call 0113 769 913.",
+    eyebrow: "Full-service home relocation",
+    h1: "Full House Moving in Naivasha",
+    subheading:
+      "We pack it, wrap it, move it and set it up, so you walk into a home that already feels like yours.",
+    shortAnswer:
+      "Swift Relocation Movers handles the whole house move in Naivasha: packing, disassembling furniture, wrapping, loading, transport, unloading, reassembly and room setup. A uniformed crew arrives with enclosed trucks and materials, and leaves your beds made, curtains hung and kitchenware in the cabinets. Pay by M-Pesa. Call or WhatsApp 0113 769 913.",
+    heroChips: [
+      "Packing to room setup in one service",
+      "Enclosed trucks and wrapped furniture",
+      "Monday to Saturday, 24 hours",
+      "63 Naivasha moves completed"
+    ],
+    opening: [
+      "Moving is not about the boxes. It is about the first night.",
+      "The hard part of moving house is rarely the lifting. It is the landlord's deadline, the children asking where their beds are, and the kettle you cannot find on the first evening. A full house move should take that weight off you. Our job is to get you to the moment you open the wardrobe and your clothes are already hanging there, the beds are made, the curtains are up, and the kitchen is ready to use."
+    ],
+    audience: [
+      {
+        title: "Leaving a rental on a deadline",
+        text: "The notice ends on the 30th and the new house is waiting. We plan the day so that everything is out and in on schedule."
+      },
+      {
+        title: "Moving with children",
+        text: "You want their beds made and the kitchen working before bedtime, not boxes in every room."
+      },
+      {
+        title: "Moving into a bungalow, guest house or mansionette",
+        text: "You want it arranged properly, not dropped in the middle of each room."
+      },
+      {
+        title: "Working long hours",
+        text: "You cannot spend your weekends packing, wrapping and carrying."
+      },
+      {
+        title: "Moving for a new job or transfer",
+        text: "You need the move done in one go, in Naivasha or to another town."
+      },
+      {
+        title: "Helping a parent or relative move",
+        text: "You want calm, careful handling of things that matter."
+      }
+    ],
+    steps: {
+      before: [
+        "You tell us the number of rooms, floors and stairs, large items (sofa sets, wardrobes, fridge, beds), the access to both homes and your preferred date.",
+        "We confirm the price, the vehicle and the crew size before move day.",
+        "If your estate or building uses gate passes, you approve the pass and confirm our arrival with the security officer. We handle the rest on arrival."
+      ],
+      during: [
+        "The crew arrives, walks through each room with you and agrees what goes where.",
+        "Floors, walls and doorways are protected.",
+        "Beds, wardrobes and modular furniture are disassembled.",
+        "Belongings are packed and boxed. Sofas, mattresses, TVs, glass and appliances are wrapped.",
+        "Items are loaded in the right order and secured in the enclosed truck.",
+        "The truck is driven to your new home.",
+        "Everything is unloaded and carried to the correct room.",
+        "Furniture is reassembled and placed.",
+        "Rooms are set up: beds spread, curtains fitted, clothes arranged in the wardrobe, shoes on the rack, kitchenware in the kitchen cabinets.",
+        "A final walk-through with you before we leave."
+      ],
+      after: [
+        "You walk through each room and tell us what to move.",
+        "Anything that is not right is corrected on the spot.",
+        "You keep our number for any question about the move."
+      ]
+    },
+    settledNote: {
+      heading: 'What "settled" means to us',
+      text: "A move is not finished when the truck is empty. It is finished when you do not have to adjust a single thing: clothes in the closet, shoes on the shoe rack, kitchenware in the kitchen cabinets, beds spread and curtains fitted."
+    },
+    timeBenchmarks: [
+      { label: "1 bedroom: packing, boxing, wrapping and loading", value: "About 1.5 hours" },
+      { label: "2 bedrooms: packing, boxing, wrapping and loading", value: "About 2.5 hours" },
+      { label: "3 bedrooms: packing, boxing, wrapping and loading", value: "About 3 hours" }
+    ],
+    timeNotes:
+      "These are working benchmarks for our crews. To that you add the drive (short between Naivasha estates, longer to another town) and the time to unpack and arrange. A real example: a 2 bedroom move from Villa View to Nakuru took 2 hours to pack, box, wrap and load, about 3 hours in heavy traffic, and 2 hours to unpack and arrange. That is 7 hours from the first box to a settled, move in ready home. What changes the time: floor level and stairway layout, how close the truck can park, and traffic.",
+    included: [
+      "Packing, boxing and labelling",
+      "Protective wrapping for sofas, mattresses, TVs, glass, appliances and kitchenware",
+      "Disassembly and reassembly of beds, wardrobes and standard furniture",
+      "Loading, securing and transport in enclosed trucks",
+      "Careful offloading and carrying to the right room",
+      "Room setup: beds spread, curtains fitted, kitchen, wardrobe and shoe rack organised"
+    ],
+    notIncluded: [
+      "TV mounting, internet, DSTV, solar panel and flood light installation. We can help you organise these within Naivasha.",
+      "Plumbing, electrical rewiring and fixed wall installations beyond basic room setup",
+      "Hazardous, illegal, perishable or unsealed items",
+      "Anything outside the agreed scope, unless confirmed before loading"
+    ],
+    protection: [
+      "Protective blankets and stretch wrap on furniture and mattresses",
+      "Corner guards and straps to prevent rubbing and movement in transit",
+      "Floor, wall and doorway protection while carrying",
+      "Multi-layer wrapping for TVs, glass and mirrors",
+      "Enclosed (boxed) trucks, so your things are not exposed to dust or rain"
+    ],
+    priceFactors: [
+      "Home size and the amount of furniture and belongings",
+      "Floors, stairs, and whether there is a lift",
+      "Distance between the two homes and how close the truck can get",
+      "Whether you want us to pack, or only move what you have packed",
+      "Vehicle size and crew size",
+      "For moves out of Naivasha, see our route pages for confirmed starting prices."
+    ],
+    priceTable: [],
+    access: [
+      "Many gated estates and apartments require a gate pass or advance notice to security. You, as the client, approve the gate pass and confirm our arrival with the security officer. The pass, permit and security check takes about 5 minutes, and our entry and exit times are recorded.",
+      "We move households in bungalows, guest houses and mansionettes, and we have worked in estates such as Green Park, Villa View and Panda."
+    ],
+    checklist: [
+      "Confirm the date, arrival window and gate pass.",
+      "Tell us about stairs, narrow doors and large items.",
+      "Pack a first night bag: toiletries, phone chargers, medicine, a change of clothes, bedding.",
+      "Keep documents, jewellery, cash and valuables with you.",
+      "Defrost the fridge and drain the washing machine the day before.",
+      "Clear the pathways and the parking space for the truck.",
+      "Arrange care for young children and pets on the day.",
+      "Decide where each room's furniture should go in the new home.",
+      "Have your payment ready (M-Pesa).",
+      "Keep our number saved: 0113 769 913."
+    ],
+    mistakes: [
+      "Booking at the last minute in the last week of the month, when many people move",
+      "Not telling the crew about stairs, narrow doors or a large fridge",
+      "Leaving the gate pass until move day",
+      "Assuming installations such as TV mounting, DSTV or solar are included",
+      "Packing medicine, documents and chargers in the boxes"
+    ],
+    proof: {
+      movesCount: 63,
+      movesLabel: "63 local moves completed in Naivasha",
+      note: "",
+      photo: null,
+      review: null
+    },
+    faqs: [
+      {
+        q: "How much does a full house move cost in Naivasha?",
+        a: "The price depends on home size, floors and stairs, distance, packing needs, vehicle and crew size. We confirm the price before move day."
+      },
+      {
+        q: "How long does a full house move take?",
+        a: "Packing and loading take about 1.5 hours for a 1 bedroom, 2.5 hours for a 2 bedroom and 3 hours for a 3 bedroom. Add the drive and about 2 hours to unpack and arrange a 2 bedroom."
+      },
+      {
+        q: "Do you pack for me, or do I pack?",
+        a: "Both. We can pack everything, or move only what you have packed. We recommend that we pack kitchenware, TVs and glass."
+      },
+      {
+        q: "Do you take furniture apart and put it back together?",
+        a: "Yes. We disassemble and reassemble beds, wardrobes and standard furniture, and place them in their rooms."
+      },
+      {
+        q: "Do I need a gate pass for the truck?",
+        a: "Yes, in most gated estates. You approve it and tell the security officer in advance. The check takes about 5 minutes."
+      },
+      {
+        q: "What is not included?",
+        a: "TV mounting, internet, DSTV, solar and flood light installation, plumbing and electrical work, and hazardous or perishable items. We can help you organise some of these."
+      },
+      {
+        q: "How far ahead should I book?",
+        a: "A few days ahead is ideal. We are open Monday to Saturday, 24 hours, and take short notice and same day moves when trucks and crew are free."
+      },
+      {
+        q: "Can you move me out of Naivasha?",
+        a: "Yes. We run two way routes to Nairobi, Nakuru, Gilgil and other towns. See our route pages for prices and times."
+      },
+      {
+        q: "How do I pay?",
+        a: "By M-Pesa."
+      }
+    ],
+    related: {
+      services: ["packing-and-wrapping", "same-building-moves", "furniture-transport"],
+      routes: ["naivasha-to-nairobi-movers", "naivasha-to-nakuru-movers", "naivasha-to-gilgil-movers"],
+      estates: ["green-park", "villa-view", "panda"]
+    },
+    image: {
+      src: "/Images/Swift Movers Team Unloading a Truck.webp",
+      alt: "Swift Relocation Movers crew unloading household items from a moving truck in Naivasha"
+    },
+    cta: "Tell us about your move and get a quote today. Call or WhatsApp 0113 769 913, Monday to Saturday, 24 hours.",
+    formCategory: "local_naivasha",
+    lastUpdated: "2026-12-12"
+  },
+  "same-building-moves": {
+    slug: "same-building-moves",
+    breadcrumbLabel: "Same-Building Moves",
+    metaTitle: "Same-Building Moves in Naivasha: Apartment & Compound Shifts",
+    metaDescription:
+      "Moving to another unit in your block, court or compound in Naivasha? We wrap, carry and arrange it all, stairs included. Call 0113 769 913.",
+    eyebrow: "Same block, same compound, same home",
+    h1: "Same-Building and Apartment Moves in Naivasha",
+    subheading:
+      "A short move can be the hardest kind. We take the stairs, the doors and the stress out of it.",
+    shortAnswer:
+      "Swift Relocation Movers moves you to another unit in the same apartment block, court or compound in Naivasha, or rearranges your current home. We wrap furniture, carry it safely on stairs, disassemble beds and wardrobes that will not fit through narrow doors, and set your rooms up again. Call or WhatsApp 0113 769 913.",
+    heroChips: [
+      "Stairs and narrow doors handled",
+      "Floors, walls and doorways protected",
+      "Same-day when crew slots are open",
+      "Monday to Saturday, 24 hours"
+    ],
+    opening: [
+      "Moving to the flat upstairs or the house across the compound sounds easy. It is not. The distance is short, but everything still has to be packed, wrapped and carried through corridors, stairwells and doors that were not made for a wardrobe or a fridge. Your neighbours are watching, the caretaker needs notice, and you still want to sleep in a made bed that evening. We do the carrying, the protecting and the setting up, so it is done properly in a day."
+    ],
+    audience: [
+      {
+        title: "Moving to another unit in your block or court",
+        text: "Bigger, smaller, or a different floor."
+      },
+      {
+        title: "Landlord moving you to another unit",
+        text: "You want it done quickly, without damage that could cost your deposit."
+      },
+      {
+        title: "Moving to another house in the same compound",
+        text: "Shifting within the same compound with full room setup."
+      },
+      {
+        title: "Changing the layout where you live",
+        text: "New bedroom set, a different arrangement, or after repainting or repairs."
+      },
+      {
+        title: "Moving heavy items between rooms",
+        text: "A wardrobe, a sofa set, a fridge, a washing machine, or a cooker."
+      },
+      {
+        title: "Making the home easier to live in",
+        text: "For example, moving a parent's bed to the ground floor."
+      }
+    ],
+    rearrangeNote: {
+      heading: "Rearranging inside your own home",
+      text: "If you are not changing address at all, we still do the whole job: we carry heavy furniture between rooms, take apart and reassemble beds and wardrobes, place new furniture where you want it, and arrange the bedroom, sitting area and kitchen so the room works the way you planned."
+    },
+    steps: {
+      before: [
+        "You tell us the details: where from and to, floors, stairs or lift, the biggest items, and your preferred date and time.",
+        "We confirm a price and a crew before the day."
+      ],
+      during: [
+        "We protect the route: floors, walls, doorways and stair corners are covered.",
+        "We wrap and carry: furniture is wrapped and carried safely. Fridges, washing machines, cookers and sofa sets are moved on stairs with care. Beds and wardrobes that cannot pass narrow stairwells are disassembled.",
+        "We reassemble and set up: furniture is put back together and placed in each room. Beds are spread, curtains fitted, kitchen and wardrobe arranged.",
+        "We walk through with you and correct anything that is not right."
+      ],
+      after: []
+    },
+    timeBenchmarks: [],
+    timeNotes:
+      "The time and price depend on the number of rooms, how many floors and stairs there are, whether there is a lift, and how much needs disassembling.",
+    included: [
+      "Packing and wrapping of furniture, appliances and fragile items",
+      "Disassembly and reassembly of furniture",
+      "Carrying between units, floors or rooms",
+      "Placement and room setup: beds spread, curtains fitted, kitchen and wardrobe arranged"
+    ],
+    notIncluded: [
+      "TV mounting, internet, DSTV, solar and flood light installation",
+      "Plumbing and electrical work",
+      "Hazardous, illegal or perishable items",
+      "Anything outside the agreed scope, unless confirmed before we start"
+    ],
+    protection: [
+      "Protective blankets and stretch wrap for furniture, corners and doorways",
+      "Safe stair carry for fridges, washing machines, cookers and sofa sets",
+      "Disassembly for beds and wardrobes that cannot clear a narrow stairwell",
+      "Floor and wall protection along the whole route"
+    ],
+    priceFactors: [
+      "Number of rooms and how many floors and stairs there are",
+      "Whether there is a lift and how much needs disassembling",
+      "Vehicle size and crew size"
+    ],
+    priceTable: [],
+    access: [
+      "Many blocks and courts ask you to tell the caretaker or management in advance, book the lift, or move within set hours. Check your building's rules and share them when you book so we can plan around them."
+    ],
+    checklist: [
+      "Tell the caretaker or management about the date and time.",
+      "Book the lift if there is one.",
+      "Clear the corridor and stairs of shoes, pot plants and bins.",
+      "Measure the doors and stairwell if you have a large item.",
+      "Keep valuables, documents and medicine with you.",
+      "Decide where each large item will go in the new unit."
+    ],
+    mistakes: [],
+    proof: {
+      movesCount: null,
+      movesLabel: "",
+      note: "",
+      photo: null,
+      review: null
+    },
+    faqs: [
+      {
+        q: "How much does a same-building move cost in Naivasha?",
+        a: "The price depends on the number of rooms, floors, stairs or lift, and how much we must disassemble. We confirm the price before the move."
+      },
+      {
+        q: "Can you move just a few heavy items?",
+        a: "Yes. We can move a single wardrobe, fridge or sofa set, or the whole home."
+      },
+      {
+        q: "Do you disassemble beds and wardrobes?",
+        a: "Yes, when they cannot pass narrow doors or stairwells. We reassemble them in the new place."
+      },
+      {
+        q: "Can you do it the same day?",
+        a: "Yes, when crew slots are open. Call us on 0113 769 913."
+      },
+      {
+        q: "Will you damage the walls and floors?",
+        a: "We protect floors, walls and doorways with blankets and wrap, and carry on stairs with care."
+      },
+      {
+        q: "Can you rearrange my home without moving me?",
+        a: "Yes. We move, assemble and place furniture to match your new layout."
+      },
+      {
+        q: "Are TV mounting and internet installation included?",
+        a: "No. We can help you organise them within Naivasha."
+      }
+    ],
+    related: {
+      services: ["full-house-moving", "packing-and-wrapping", "furniture-transport"],
+      routes: [],
+      estates: ["green-park", "villa-view", "panda"]
+    },
+    image: {
+      src: "/Images/Swift Movers Team.webp",
+      alt: "Swift Relocation Movers crew ready for apartment and compound shifts in Naivasha"
+    },
+    cta: "Moving across the compound or rearranging your home? Call or WhatsApp 0113 769 913 for a quote.",
+    formCategory: "local_naivasha",
+    lastUpdated: "2026-12-12"
+  },
+  "packing-and-wrapping": {
+    slug: "packing-and-wrapping",
+    breadcrumbLabel: "Packing & Wrapping",
+    metaTitle: "Packing & Wrapping in Naivasha: TVs, Glass & Furniture",
+    metaDescription:
+      "Professional packing and wrapping in Naivasha for TVs, glass, furniture and household goods, ready for courier, storage or transport. Call 0113 769 913.",
+    eyebrow: "Packing and wrapping only",
+    h1: "Packing and Wrapping Services in Naivasha",
+    subheading:
+      "Protect what matters before it travels, ships or sits in storage.",
+    shortAnswer:
+      "Swift Relocation Movers packs and wraps TVs, glass, mirrors, furniture, kitchenware and household goods in Naivasha, whether you are sending them by courier, putting them in storage or moving them yourself. We bring the wrapping materials, wrap each item in layers, label everything and hand it over ready to travel. Call or WhatsApp 0113 769 913.",
+    heroChips: [
+      "Wrapping materials supplied",
+      "Multi-layer protection for TVs and glass",
+      "Labelled and sealed",
+      "Anywhere in Naivasha"
+    ],
+    opening: [
+      "Things break in the small moments. A TV carried without a cover. A glass tabletop in one loose blanket. A sofa left uncovered in a dusty store room. Most of us only think about packing when something is already cracked. Good packing costs far less than replacing what breaks, and it gives you peace of mind while your things travel, ship or wait in storage."
+    ],
+    audience: [
+      {
+        title: "Sending items by courier, bus or lorry",
+        text: "You want fragile and boxed goods to arrive in one piece."
+      },
+      {
+        title: "Putting furniture or belongings into storage",
+        text: "You want items protected from dust and moisture."
+      },
+      {
+        title: "Moving with your own vehicle or a hired pickup",
+        text: "You only need the packing done properly."
+      },
+      {
+        title: "Protecting high-risk items",
+        text: "You own a TV, mirror, glass table, artwork or electronics that you do not want to risk."
+      },
+      {
+        title: "Newly bought furniture",
+        text: "You bought new furniture and need it wrapped before it is moved."
+      },
+      {
+        title: "Partial house packing",
+        text: "You are moving house and want the fragile items packed by professionals while you handle the rest."
+      },
+      {
+        title: "Selling or sending an item to another town",
+        text: "You need secure wrapping for a buyer in another town."
+      }
+    ],
+    itemsPacked: {
+      heading: "What we pack and wrap",
+      items: [
+        "LED and OLED TVs",
+        "Mirrors, glass tabletops and glass dining sets",
+        "Artwork and framed pictures",
+        "Kitchenware and glassware",
+        "Electronics and small appliances",
+        "Sofas, armchairs and mattresses",
+        "Beds, wardrobes, tables and modular furniture",
+        "Books, clothes and household essentials, boxed and labelled"
+      ]
+    },
+    steps: {
+      before: [],
+      during: [
+        "You tell us what needs packing and where it is going (courier, storage, road transport).",
+        "We choose the right materials for each item.",
+        "We wrap in layers, pad the corners, box and seal.",
+        "We label each package with its contents and handling instructions.",
+        "We hand it over ready to travel. If you also want it moved, we can do that through our other services."
+      ],
+      after: []
+    },
+    tvGuide: {
+      heading: "How to pack a TV safely (or let us do it)",
+      steps: [
+        "Use the original box and foam if you still have them.",
+        "Unplug the TV and remove the cables and the stand.",
+        "Cover the screen with soft material and never press on it.",
+        "Wrap the whole set in layers and protect the corners.",
+        "Put it in a box that fits snugly, with no loose space.",
+        "Carry and transport it upright, never flat, and never put anything on top."
+      ]
+    },
+    timeBenchmarks: [],
+    timeNotes: "",
+    included: [
+      "Wrapping and packing materials",
+      "Packing at your home or premises in Naivasha",
+      "Labelling and sealing"
+    ],
+    notIncluded: [
+      "Transport, unless you book it. We offer it through our moving and furniture transport services.",
+      "Hazardous, illegal or perishable items"
+    ],
+    protection: [
+      "Multi-layer wrapping for LED and OLED TVs, mirrors, glass dining tops and artwork",
+      "Labelled packing for kitchenware, books, clothes and household essentials",
+      "Furniture stretch-wrapping for dust and moisture protection during storage",
+      "Protective blankets and corner guards for furniture"
+    ],
+    priceFactors: [
+      "The number and size of the items",
+      "How fragile they are and the materials they need",
+      "The time needed at your home or premises"
+    ],
+    priceTable: [],
+    access: [],
+    checklist: [],
+    mistakes: [],
+    proof: {
+      movesCount: null,
+      movesLabel: "",
+      note: "",
+      photo: null,
+      review: null
+    },
+    faqs: [
+      {
+        q: "How much does packing and wrapping cost in Naivasha?",
+        a: "The price depends on the number and size of items and the materials needed. We confirm the price before starting."
+      },
+      {
+        q: "Can you pack just one TV or one piece of furniture?",
+        a: "Yes. We pack single items as well as whole rooms."
+      },
+      {
+        q: "Do you bring the materials?",
+        a: "Yes. We bring protective wrapping materials for furniture, appliances and delicate items."
+      },
+      {
+        q: "Can you pack items for courier?",
+        a: "Yes. We wrap and box them securely. Courier companies set their own packaging rules, so check yours and tell us."
+      },
+      {
+        q: "Can you pack for storage?",
+        a: "Yes. We stretch-wrap furniture to protect it from dust and moisture."
+      },
+      {
+        q: "Do you pack at my house?",
+        a: "Yes, across all Naivasha neighbourhoods."
+      },
+      {
+        q: "Can you also move the items?",
+        a: "Yes, through our full house moving, same-building and furniture transport services."
+      },
+      {
+        q: "How soon can you come?",
+        a: "A few days ahead is ideal. We are open Monday to Saturday, 24 hours, and take short notice jobs when crew is free."
+      }
+    ],
+    related: {
+      services: ["full-house-moving", "furniture-transport", "office-relocation"],
+      routes: ["naivasha-to-nairobi-movers", "naivasha-to-nakuru-movers"],
+      estates: []
+    },
+    image: {
+      src: "/Images/Swift Movers Packaging.webp",
+      alt: "Swift Relocation Movers team wrapping household items for safe transport in Naivasha"
+    },
+    cta: "Need something packed properly? Call or WhatsApp 0113 769 913 for a quote.",
+    formCategory: "local_naivasha",
+    lastUpdated: "2026-12-12"
+  },
+  "office-relocation": {
+    slug: "office-relocation",
+    breadcrumbLabel: "Office Relocation",
+    metaTitle: "Office Relocation in Naivasha: Minimal-Downtime Business Moves",
+    metaDescription:
+      "Office, shop and clinic relocation in Naivasha: labelled packing, protected equipment, planned for minimal downtime. Call 0113 769 913 for a quote.",
+    eyebrow: "Office and commercial relocation",
+    h1: "Office Relocation in Naivasha",
+    subheading:
+      "Move your business without losing your week.",
+    shortAnswer:
+      "Swift Relocation Movers relocates offices, shops, clinics and business premises in Naivasha and to other Kenyan towns. We label and pack desks, files and equipment, wrap monitors, printers and POS terminals, and plan the move to reduce downtime, including after-hours and Saturday windows. Call or WhatsApp 0113 769 913 for a quote.",
+    heroChips: [
+      "Workstations labelled",
+      "Equipment wrapped and protected",
+      "After-hours and Saturday planning",
+      "Naivasha and Kenya-wide"
+    ],
+    opening: [
+      "The move should be the shortest part of your week. When a business moves, every hour of downtime is an hour of missed sales and unanswered customers. Staff want to know where their desks are on Monday morning. You want your files, screens and equipment to arrive intact and in the right place. We plan the move around your business, label everything by workstation, and set the space up so people can get back to work."
+    ],
+    audience: [
+      {
+        title: "Small office moving to a new building or floor",
+        text: "Structured workstation packing and placement with minimal disruption."
+      },
+      {
+        title: "Shop moving to a better location",
+        text: "Coordinated moving for commercial premises and fixtures."
+      },
+      {
+        title: "Clinic or professional practice",
+        text: "Careful handling for business premises, equipment and records."
+      },
+      {
+        title: "Lease ended with a firm deadline",
+        text: "Scheduled relocation so you hand over on time."
+      },
+      {
+        title: "Growing team needing a bigger space",
+        text: "Organized layout placement across workstations and rooms."
+      },
+      {
+        title: "Closing a branch and consolidating",
+        text: "Planned transfer into one location in Naivasha or another town."
+      }
+    ],
+    steps: {
+      before: [
+        "Plan: we walk through the premises, list the furniture and equipment, agree on a floor plan and labelling scheme, and set a schedule.",
+        "Your part: ask staff to pack personal items, back up your data, and make sure power and internet are ready at the new premises."
+      ],
+      during: [
+        "Pack: we label each workstation, box files and archives, and wrap monitors, printers, POS terminals and servers.",
+        "Move: we load in the right order, secure the load and transport it, in Naivasha or to another town.",
+        "Set up: we place desks, chairs, cabinets and boxes where the plan says, so your team can start work."
+      ],
+      after: []
+    },
+    officeItems: {
+      heading: "What we move",
+      items: [
+        "Desks, ergonomic chairs and shelving",
+        "Filing cabinets and archives",
+        "Monitors, printers, POS terminals and servers (wrapped and protected)",
+        "Shop fixtures and display items"
+      ]
+    },
+    downtimeTips: {
+      heading: "Planning to keep downtime low",
+      items: [
+        "Move after hours or on a Saturday where possible.",
+        "Label every workstation and give each staff member a matching label.",
+        "Choose one person in your team to coordinate with us.",
+        "Share the floor plan of the new space in advance.",
+        "Back up all data the day before.",
+        "Tell customers and suppliers about the move date."
+      ]
+    },
+    timeBenchmarks: [],
+    timeNotes:
+      "Closure time depends on size and layout. A well planned move after hours or on a Saturday can keep closure to a minimum.",
+    included: [
+      "Labelled packing for desks, chairs, cabinets and archives",
+      "Protective wrapping for monitors, printers, POS terminals and servers",
+      "Loading, securing, transport and offloading",
+      "Placement of furniture and boxes according to your plan",
+      "Two way commercial transport between Naivasha, Nairobi, Nakuru and other towns"
+    ],
+    notIncluded: [
+      "Internet, network and DSTV installation",
+      "Electrical rewiring and fixed wall installations",
+      "Computer reconnection at the new office",
+      "Data backup. This is the client's responsibility.",
+      "Hazardous, illegal or perishable items"
+    ],
+    protection: [
+      "Protective wrapping for monitors, printers, POS terminals and servers",
+      "Workstation labelling and floor plan placement",
+      "Secured commercial loading and transport"
+    ],
+    priceFactors: [
+      "Size of the premises and the number of workstations",
+      "Floors, stairs and lift access",
+      "Distance between the old and new premises",
+      "Heavy or specialised items",
+      "After hours or Saturday scheduling",
+      "Vehicle and crew size"
+    ],
+    priceTable: [],
+    access: [],
+    checklist: [
+      "Appoint one coordinator.",
+      "Give us the floor plan of the new premises.",
+      "Label workstations and ask staff to clear desks.",
+      "Back up all data and keep the backup off site.",
+      "Tell the landlord or building management and arrange access and parking.",
+      "Notify customers and suppliers.",
+      "Confirm the date, arrival time and any gate pass requirements."
+    ],
+    mistakes: [],
+    proof: {
+      movesCount: null,
+      movesLabel: "",
+      note: "",
+      photo: null,
+      review: null
+    },
+    faqs: [
+      {
+        q: "How long will my office be closed?",
+        a: "It depends on size and layout. A well planned move after hours or on a Saturday can keep closure to a minimum."
+      },
+      {
+        q: "Can you move on a Saturday or after hours?",
+        a: "Yes. We schedule office moves Monday to Saturday and plan after hours or Saturday windows to reduce downtime."
+      },
+      {
+        q: "Do you move computers, servers and POS terminals?",
+        a: "Yes. We wrap and protect them. Data backup and network setup are your responsibility."
+      },
+      {
+        q: "Do you reconnect the computers at the new office?",
+        a: "No. Computer reconnection and network setup are not included."
+      },
+      {
+        q: "How much does an office move cost in Naivasha?",
+        a: "The price depends on size, workstations, floors, distance and schedule. We confirm the price after a walk through."
+      },
+      {
+        q: "Can you move my shop?",
+        a: "Yes. We move shops, including fixtures and display items."
+      },
+      {
+        q: "Can you move my office to Nairobi or Nakuru?",
+        a: "Yes. We run two way commercial transport between Naivasha, Nairobi, Nakuru and beyond."
+      }
+    ],
+    related: {
+      services: ["packing-and-wrapping", "full-house-moving", "container-and-flatbed-transport"],
+      routes: ["naivasha-to-nairobi-movers", "naivasha-to-nakuru-movers"],
+      estates: []
+    },
+    image: {
+      src: "/Images/Swift Movers Team Loading Lorry.webp",
+      alt: "Swift Relocation Movers crew loading commercial and office equipment in Naivasha"
+    },
+    cta: "Planning an office move? Call or WhatsApp 0113 769 913 for a walk-through and quote.",
+    formCategory: "commercial_office",
+    lastUpdated: "2026-12-12"
+  }
+};
