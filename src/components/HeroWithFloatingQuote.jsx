@@ -248,10 +248,13 @@ export default function HeroWithFloatingQuote({
               </div>
 
               <div className="sm:col-span-3">
-                <label className="block text-[11px] font-bold uppercase tracking-wide text-slate-600 mb-1">
+                <label htmlFor="hero-house-type" className="block text-[11px] font-bold uppercase tracking-wide text-slate-600 mb-1">
                   House / Space Type
                 </label>
                 <select
+                  id="hero-house-type"
+                  name="houseType"
+                  aria-label="House / Space Type"
                   value={houseType}
                   onChange={(e) => setHouseType(e.target.value)}
                   className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-[#1E4976] focus:outline-none"
