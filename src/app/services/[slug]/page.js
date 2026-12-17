@@ -29,6 +29,49 @@ export const dynamicParams = false;
 
 const SLUGS = Object.keys(OVERHAUL_SERVICE_PAGES);
 
+const SERVICE_ACCENT_PHOTOS = {
+  "full-house-moving": {
+    opening: {
+      src: "/Images/Swift Movers Team Packing Items.webp",
+      alt: "Swift Relocation Movers crew carefully boxing and packing household items in Naivasha"
+    },
+    mid: {
+      src: "/Images/Swift Movers Truck.webp",
+      alt: "Enclosed Swift Relocation Movers truck prepared for household transport"
+    }
+  },
+  "same-building-moves": {
+    opening: {
+      src: "/Images/Swift Movers Team Naivasha.webp",
+      alt: "Swift Relocation Movers crew serving residential courts and estates in Naivasha"
+    },
+    mid: {
+      src: "/Images/Swift Movers Team Packing Items.webp",
+      alt: "Crew wrapping items for careful carrying between units and floors"
+    }
+  },
+  "packing-and-wrapping": {
+    opening: {
+      src: "/Images/Swift Movers Team Packing Items.webp",
+      alt: "Swift Relocation Movers team wrapping delicate household goods and boxes"
+    },
+    mid: {
+      src: "/Images/Swift Movers Team Naivasha.webp",
+      alt: "Swift Relocation Movers packing team ready across Naivasha"
+    }
+  },
+  "office-relocation": {
+    opening: {
+      src: "/Images/Swift Movers Team Loading Lorry.webp",
+      alt: "Swift Relocation Movers team loading commercial office items onto a truck"
+    },
+    mid: {
+      src: "/Images/Swift Movers Truck.webp",
+      alt: "Enclosed moving truck used for scheduled business and commercial transfers"
+    }
+  }
+};
+
 function assertNoPlaceholders(value, pathLabel = "overhaulService") {
   if (typeof value === "string") {
     if (value.includes("[OWNER") || /(^|[^a-zA-Z0-9])_+([^a-zA-Z0-9]|$)/.test(value)) {
@@ -87,6 +130,7 @@ export default async function ServiceOverhaulPage({ params }) {
   if (!page) notFound();
   assertNoPlaceholders(page, slug);
 
+  const accents = SERVICE_ACCENT_PHOTOS[slug] || SERVICE_ACCENT_PHOTOS["full-house-moving"];
   const pageUrl = `${SITE_CONFIG.domain}/services/${page.slug}`;
   const serviceMap = Object.fromEntries(SERVICE_LANDING_PAGES.map((s) => [s.slug, s]));
   const estateMap = Object.fromEntries(FEATURED_ESTATE_PAGES.map((e) => [e.slug, e]));
@@ -205,7 +249,7 @@ export default async function ServiceOverhaulPage({ params }) {
                 <p className="text-base sm:text-lg font-semibold text-amber-200">
                   {page.subheading}
                 </p>
-                <p className="text-sm sm:text-base text-slate-100 leading-relaxed max-w-3xl">
+                <p className="text-sm sm:text-base font-normal text-slate-100 leading-relaxed max-w-3xl">
                   {page.shortAnswer}
                 </p>
 
@@ -228,7 +272,7 @@ export default async function ServiceOverhaulPage({ params }) {
                 <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">
                   Direct Naivasha Dispatch
                 </p>
-                <p className="text-sm text-slate-100 leading-snug">
+                <p className="text-sm font-normal text-slate-100 leading-snug">
                   Speak directly with our team for availability, crew sizing, and same-day M-Pesa confirmation.
                 </p>
                 <div className="flex flex-col sm:flex-row lg:flex-col gap-2 pt-1">
@@ -247,7 +291,7 @@ export default async function ServiceOverhaulPage({ params }) {
                     Chat on WhatsApp
                   </a>
                 </div>
-                <p className="text-[11px] text-slate-300">
+                <p className="text-[11px] font-normal text-slate-300">
                   {SITE_CONFIG.hoursLabel} &bull; {SITE_CONFIG.paymentMethods.join(", ")}
                 </p>
               </div>
@@ -265,17 +309,28 @@ export default async function ServiceOverhaulPage({ params }) {
         </section>
 
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 py-12 sm:py-14 space-y-12">
-          {/* 3. Emotional Opening */}
+          {/* 3. Opening Story + Service Photo */}
           {page.opening?.length > 0 && (
-            <section className="rounded-3xl border-l-4 border-[#FDB913] bg-white p-6 sm:p-8 shadow-xs space-y-3">
-              {page.opening.map((para) => (
-                <p
-                  key={para}
-                  className="text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl"
-                >
-                  {para}
-                </p>
-              ))}
+            <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+              <div className="lg:col-span-7 rounded-3xl border-l-4 border-[#FDB913] bg-white p-6 sm:p-8 shadow-xs flex flex-col justify-center space-y-3">
+                {page.opening.map((para) => (
+                  <p
+                    key={para}
+                    className="text-sm sm:text-base font-normal text-slate-700 leading-relaxed"
+                  >
+                    {para}
+                  </p>
+                ))}
+              </div>
+              <div className="lg:col-span-5 relative min-h-[240px] sm:min-h-[280px] rounded-3xl overflow-hidden shadow-xs border border-slate-200 bg-white">
+                <Image
+                  src={accents.opening.src}
+                  alt={accents.opening.alt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 480px"
+                  className="object-cover object-center"
+                />
+              </div>
             </section>
           )}
 
@@ -298,20 +353,20 @@ export default async function ServiceOverhaulPage({ params }) {
                       {index + 1}
                     </span>
                     <h3 className="text-base font-bold text-[#122d49]">{item.title}</h3>
-                    <p className="text-sm text-slate-700 leading-relaxed">{item.text}</p>
+                    <p className="text-sm font-normal text-slate-700 leading-relaxed">{item.text}</p>
                   </div>
                 ))}
               </div>
               {page.rearrangeNote && (
                 <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-5 space-y-1.5">
                   <h3 className="text-base font-bold text-[#122d49]">{page.rearrangeNote.heading}</h3>
-                  <p className="text-sm text-slate-700 leading-relaxed">{page.rearrangeNote.text}</p>
+                  <p className="text-sm font-normal text-slate-700 leading-relaxed">{page.rearrangeNote.text}</p>
                 </div>
               )}
               {page.itemsPacked && (
                 <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
                   <h3 className="text-base font-bold text-[#122d49]">{page.itemsPacked.heading}</h3>
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-sm text-slate-700">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-sm font-normal text-slate-700">
                     {page.itemsPacked.items.map((it) => (
                       <li key={it} className="flex items-start gap-2 rounded-xl bg-slate-50 px-3 py-2">
                         <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
@@ -324,7 +379,7 @@ export default async function ServiceOverhaulPage({ params }) {
               {page.officeItems && (
                 <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
                   <h3 className="text-base font-bold text-[#122d49]">{page.officeItems.heading}</h3>
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm font-normal text-slate-700">
                     {page.officeItems.items.map((it) => (
                       <li key={it} className="flex items-start gap-2 rounded-xl bg-slate-50 px-3 py-2">
                         <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
@@ -337,9 +392,9 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
-          {/* 5. Step-by-Step Process (Balanced Stacked Layout) */}
+          {/* 5. Step-by-Step Process */}
           {hasSteps && (
-            <section className="space-y-5">
+            <section className="rounded-3xl bg-slate-100/80 border border-slate-200/80 p-6 sm:p-8 space-y-5">
               <div className="space-y-1">
                 <p className="text-xs font-bold uppercase tracking-wider text-[#b45309]">Execution Flow</p>
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-[#122d49]">
@@ -360,7 +415,7 @@ export default async function ServiceOverhaulPage({ params }) {
                       <div className="inline-flex items-center gap-2 rounded-lg bg-[#122d49] px-2.5 py-1 text-xs font-bold text-white">
                         Phase 1: Before move day
                       </div>
-                      <ul className="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                      <ul className="space-y-2.5 text-sm font-normal text-slate-700 leading-relaxed">
                         {page.steps.before.map((s) => (
                           <li key={s} className="flex items-start gap-2">
                             <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#b45309] shrink-0" />
@@ -376,7 +431,7 @@ export default async function ServiceOverhaulPage({ params }) {
                       <div className="inline-flex items-center gap-2 rounded-lg bg-emerald-800 px-2.5 py-1 text-xs font-bold text-white">
                         Phase 3: After arrival
                       </div>
-                      <ul className="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                      <ul className="space-y-2.5 text-sm font-normal text-slate-700 leading-relaxed">
                         {page.steps.after.map((s) => (
                           <li key={s} className="flex items-start gap-2">
                             <CheckCircle2 className="h-4 w-4 text-emerald-700 shrink-0 mt-0.5" />
@@ -394,7 +449,7 @@ export default async function ServiceOverhaulPage({ params }) {
                   <div className="inline-flex items-center gap-2 rounded-lg bg-[#1E4976] px-2.5 py-1 text-xs font-bold text-white">
                     Phase 2: During the move
                   </div>
-                  <ol className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-sm text-slate-700 leading-relaxed">
+                  <ol className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-sm font-normal text-slate-700 leading-relaxed">
                     {page.steps.during.map((s, idx) => (
                       <li key={s} className="flex items-start gap-2.5">
                         <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-amber-100 text-xs font-extrabold text-[#92400e] shrink-0 mt-0.5">
@@ -410,14 +465,14 @@ export default async function ServiceOverhaulPage({ params }) {
               {page.settledNote && (
                 <div className="rounded-2xl bg-[#122d49] text-white p-5 sm:p-6 space-y-1.5">
                   <h3 className="text-base sm:text-lg font-extrabold text-[#FDB913]">{page.settledNote.heading}</h3>
-                  <p className="text-sm text-slate-100 leading-relaxed">{page.settledNote.text}</p>
+                  <p className="text-sm font-normal text-slate-100 leading-relaxed">{page.settledNote.text}</p>
                 </div>
               )}
 
               {page.downtimeTips && (
                 <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-2.5">
                   <h3 className="text-base font-bold text-[#122d49]">{page.downtimeTips.heading}</h3>
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-slate-700">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm font-normal text-slate-700">
                     {page.downtimeTips.items.map((tip) => (
                       <li key={tip} className="flex items-start gap-2">
                         <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
@@ -431,7 +486,7 @@ export default async function ServiceOverhaulPage({ params }) {
               {page.tvGuide && (
                 <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-2.5">
                   <h3 className="text-base font-bold text-[#122d49]">{page.tvGuide.heading}</h3>
-                  <ol className="grid grid-cols-1 sm:grid-cols-2 gap-2 list-decimal pl-5 text-sm text-slate-700">
+                  <ol className="grid grid-cols-1 sm:grid-cols-2 gap-2 list-decimal pl-5 text-sm font-normal text-slate-700">
                     {page.tvGuide.steps.map((st) => <li key={st}>{st}</li>)}
                   </ol>
                 </div>
@@ -439,41 +494,53 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
-          {/* 6. Time Benchmarks */}
+          {/* 6. Time Benchmarks + Companion Photo */}
           {(page.timeBenchmarks?.length > 0 || page.timeNotes) && (
-            <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xs space-y-4">
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b45309]">
-                <Clock className="h-4 w-4" />
-                <span>Crew Timing Benchmarks</span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#122d49]">
-                How long it takes
-              </h2>
-              {page.timeBenchmarks?.length > 0 && (
-                <div className="overflow-x-auto rounded-2xl border border-slate-200">
-                  <table className="w-full text-left text-sm">
-                    <thead className="bg-slate-100 text-xs uppercase tracking-wider text-slate-600">
-                      <tr>
-                        <th scope="col" className="py-3 px-4 font-bold">Stage / Home Size</th>
-                        <th scope="col" className="py-3 px-4 font-bold">Benchmark</th>
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-slate-200">
-                      {page.timeBenchmarks.map((row) => (
-                        <tr key={row.label} className="hover:bg-slate-50/70">
-                          <th scope="row" className="py-3 px-4 font-semibold text-slate-800">{row.label}</th>
-                          <td className="py-3 px-4 font-extrabold text-[#1E4976] whitespace-nowrap">{row.value}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
+            <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+              <div className="lg:col-span-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xs space-y-4">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b45309]">
+                  <Clock className="h-4 w-4" />
+                  <span>Crew Timing Benchmarks</span>
                 </div>
-              )}
-              {page.timeNotes && (
-                <p className="text-sm text-slate-700 leading-relaxed bg-slate-50 rounded-2xl p-4 border border-slate-200/80">
-                  {page.timeNotes}
-                </p>
-              )}
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#122d49]">
+                  How long it takes
+                </h2>
+                {page.timeBenchmarks?.length > 0 && (
+                  <div className="overflow-x-auto rounded-2xl border border-slate-200">
+                    <table className="w-full text-left text-sm">
+                      <thead className="bg-slate-100 text-xs uppercase tracking-wider text-slate-600">
+                        <tr>
+                          <th scope="col" className="py-3 px-4 font-bold">Stage / Home Size</th>
+                          <th scope="col" className="py-3 px-4 font-bold">Benchmark</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-slate-200">
+                        {page.timeBenchmarks.map((row) => (
+                          <tr key={row.label} className="hover:bg-slate-50/70">
+                            <th scope="row" className="py-3 px-4 font-semibold text-slate-800">{row.label}</th>
+                            <td className="py-3 px-4 font-extrabold text-[#1E4976] whitespace-nowrap">{row.value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+                {page.timeNotes && (
+                  <p className="text-sm font-normal text-slate-700 leading-relaxed bg-slate-50 rounded-2xl p-4 border border-slate-200/80">
+                    {page.timeNotes}
+                  </p>
+                )}
+              </div>
+
+              <div className="lg:col-span-4 relative min-h-[240px] rounded-3xl overflow-hidden border border-slate-200 shadow-xs bg-white">
+                <Image
+                  src={accents.mid.src}
+                  alt={accents.mid.alt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 400px"
+                  className="object-cover object-center"
+                />
+              </div>
             </section>
           )}
 
@@ -481,9 +548,9 @@ export default async function ServiceOverhaulPage({ params }) {
           {(page.included?.length > 0 || page.notIncluded?.length > 0) && (
             <section className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
               {page.included?.length > 0 && (
-                <div className="h-full rounded-2xl border border-emerald-200/80 bg-white p-6 shadow-xs space-y-3">
+                <div className="h-full rounded-2xl border border-emerald-200/90 bg-white p-6 shadow-xs space-y-3">
                   <h2 className="text-lg font-extrabold text-[#122d49]">What is included</h2>
-                  <ul className="space-y-2.5 text-sm text-slate-700">
+                  <ul className="space-y-2.5 text-sm font-normal text-slate-700">
                     {page.included.map((item) => (
                       <li key={item} className="flex items-start gap-2.5">
                         <CheckCircle2 className="h-4 w-4 text-emerald-700 shrink-0 mt-0.5" />
@@ -496,7 +563,7 @@ export default async function ServiceOverhaulPage({ params }) {
               {page.notIncluded?.length > 0 && (
                 <div className="h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-3">
                   <h2 className="text-lg font-extrabold text-[#122d49]">What is not included</h2>
-                  <ul className="space-y-2.5 text-sm text-slate-700">
+                  <ul className="space-y-2.5 text-sm font-normal text-slate-700">
                     {page.notIncluded.map((item) => (
                       <li key={item} className="flex items-start gap-2.5">
                         <XCircle className="h-4 w-4 text-amber-700 shrink-0 mt-0.5" />
@@ -520,7 +587,7 @@ export default async function ServiceOverhaulPage({ params }) {
                 <h2 className="text-xl font-extrabold text-[#122d49]">
                   How we protect your belongings
                 </h2>
-                <ul className="space-y-2 text-sm text-slate-700">
+                <ul className="space-y-2 text-sm font-normal text-slate-700">
                   {page.protection.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <CheckCircle2 className="h-4 w-4 text-[#b45309] shrink-0 mt-0.5" />
@@ -538,7 +605,7 @@ export default async function ServiceOverhaulPage({ params }) {
                   What affects the price
                 </h2>
                 {page.priceFactors?.length > 0 && (
-                  <ul className="space-y-2 text-sm text-slate-700">
+                  <ul className="space-y-2 text-sm font-normal text-slate-700">
                     {page.priceFactors.map((item) => (
                       <li key={item} className="flex items-start gap-2.5">
                         <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#1E4976] shrink-0" />
@@ -567,7 +634,7 @@ export default async function ServiceOverhaulPage({ params }) {
 
           {/* 10. Access & Gate Passes */}
           {page.access?.length > 0 && (
-            <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-2.5">
+            <section className="rounded-2xl border-l-4 border-[#1E4976] bg-white p-6 shadow-xs space-y-2.5">
               <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1E4976]">
                 <KeyRound className="h-4 w-4 text-[#b45309]" />
                 <span>Estates &amp; Security</span>
@@ -576,7 +643,7 @@ export default async function ServiceOverhaulPage({ params }) {
                 Access, gate passes and building rules
               </h2>
               {page.access.map((para) => (
-                <p key={para} className="text-sm text-slate-700 leading-relaxed max-w-4xl">{para}</p>
+                <p key={para} className="text-sm font-normal text-slate-700 leading-relaxed max-w-4xl">{para}</p>
               ))}
             </section>
           )}
@@ -596,7 +663,7 @@ export default async function ServiceOverhaulPage({ params }) {
                   </div>
                   <h2 className="text-lg font-extrabold text-[#122d49]">Before we arrive: your checklist</h2>
                   <ol
-                    className={`text-sm text-slate-700 gap-x-5 gap-y-2 ${
+                    className={`text-sm font-normal text-slate-700 gap-x-5 gap-y-2 ${
                       page.checklist.length > 7 && page.mistakes?.length === 0
                         ? "grid grid-cols-1 sm:grid-cols-2"
                         : "space-y-2"
@@ -614,13 +681,13 @@ export default async function ServiceOverhaulPage({ params }) {
                 </div>
               )}
               {page.mistakes?.length > 0 && (
-                <div className="h-full rounded-2xl border border-amber-200/80 bg-white p-6 shadow-xs space-y-3">
+                <div className="h-full rounded-2xl border border-amber-200/90 bg-white p-6 shadow-xs space-y-3">
                   <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#b45309]">
                     <AlertTriangle className="h-4 w-4 text-[#b45309]" />
                     <span>Avoid Delays</span>
                   </div>
                   <h2 className="text-lg font-extrabold text-[#122d49]">Mistakes that make a move harder</h2>
-                  <ul className="space-y-2.5 text-sm text-slate-700">
+                  <ul className="space-y-2.5 text-sm font-normal text-slate-700">
                     {page.mistakes.map((item) => (
                       <li key={item} className="flex items-start gap-2.5">
                         <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#b45309] shrink-0" />
@@ -641,10 +708,10 @@ export default async function ServiceOverhaulPage({ params }) {
                 <p className="text-sm font-bold text-[#1E4976]">{page.proof.movesLabel}</p>
               )}
               {page.proof.note && (
-                <p className="text-sm text-slate-700 leading-relaxed">{page.proof.note}</p>
+                <p className="text-sm font-normal text-slate-700 leading-relaxed">{page.proof.note}</p>
               )}
               {page.proof.review && (
-                <blockquote className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700">
+                <blockquote className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm font-normal text-slate-700">
                   {page.proof.review}
                 </blockquote>
               )}
@@ -667,7 +734,7 @@ export default async function ServiceOverhaulPage({ params }) {
                 {page.faqs.map((faq) => (
                   <div key={faq.q} className="h-full rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-1.5">
                     <h3 className="text-sm sm:text-base font-bold text-[#122d49]">{faq.q}</h3>
-                    <p className="text-sm text-slate-700 leading-relaxed">{faq.a}</p>
+                    <p className="text-sm font-normal text-slate-700 leading-relaxed">{faq.a}</p>
                   </div>
                 ))}
               </div>
@@ -734,7 +801,7 @@ export default async function ServiceOverhaulPage({ params }) {
 
           <section className="rounded-3xl bg-[#122d49] text-white p-6 sm:p-8 shadow-md space-y-4">
             <h2 className="text-xl sm:text-2xl font-extrabold text-white">{page.cta}</h2>
-            <p className="text-xs sm:text-sm text-slate-200">
+            <p className="text-xs sm:text-sm font-normal text-slate-200">
               {SITE_CONFIG.hoursLabel} &bull; Payment: {SITE_CONFIG.paymentMethods.join(", ")} &bull; Last updated:{" "}
               <time dateTime={page.lastUpdated}>{page.lastUpdated}</time>
             </p>
