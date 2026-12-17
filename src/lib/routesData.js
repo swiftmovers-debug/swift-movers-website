@@ -1867,5 +1867,279 @@ export const OVERHAUL_SERVICE_PAGES = {
     cta: "Planning an office move? Call or WhatsApp 0113 769 913 for a walk-through and quote.",
     formCategory: "commercial_office",
     lastUpdated: "2026-12-12"
+  },
+  "furniture-transport": {
+    slug: "furniture-transport",
+    breadcrumbLabel: "Furniture Transport",
+    metaTitle: "Furniture & Shop Furniture Transport in Naivasha | Swift Movers",
+    metaDescription:
+      "Safe furniture and shop furniture transport in Naivasha: sofas, dining sets, beds, appliances and showroom pickups delivered and placed. Call 0113 769 913.",
+    eyebrow: "Home & showroom furniture delivery",
+    h1: "Furniture and Shop Furniture Transport in Naivasha",
+    subheading:
+      "Move single pieces, full room sets or new shop buys safely without scratching walls or doors.",
+    shortAnswer:
+      "Swift Relocation Movers transports household furniture and newly bought shop furniture in Naivasha and along Kenyan routes. We wrap sofas, beds, tables, glass and appliances, load them securely, carry them into your room, and place them where you want. Pay by M-Pesa. Call or WhatsApp 0113 769 913.",
+    heroChips: [
+      "Existing and newly bought furniture",
+      "Wrapped and carried into your room",
+      "Right-sized vehicle matched to load",
+      "Monday to Saturday, 24 hours"
+    ],
+    opening: [
+      "A single sofa, bed or wardrobe can be harder to move than a whole room. It is bulky in the doorway, heavy on the stairs, and easy to scuff against a frame or wall when hurried. Whether you are moving furniture between rooms or picking up a new set from a shop, we handle the wrapping, lifting and placement cleanly."
+    ],
+    audience: [
+      {
+        title: "Bought new furniture from a shop or showroom",
+        text: "You want it collected, wrapped, carried inside and placed in the room without waiting days or risking damage."
+      },
+      {
+        title: "Moving single or bulky household pieces",
+        text: "Sofa sets, beds, wardrobes, dining tables, coffee tables, fridges, cookers or washing machines."
+      },
+      {
+        title: "Selling or sending furniture to another town",
+        text: "You need secure wrapping and transport to a buyer or family member in Naivasha or another corridor."
+      },
+      {
+        title: "Replacing or upgrading one room",
+        text: "Bringing in new furniture and shifting old pieces to another room or address."
+      },
+      {
+        title: "Shop or workshop deliveries",
+        text: "Moving display pieces, tables, chairs or stock between premises and customers."
+      },
+      {
+        title: "Tight doors, corridors or stairs",
+        text: "You need careful manoeuvring and disassembly where a large piece will not clear a tight turn."
+      }
+    ],
+    steps: {
+      before: [
+        "Tell us what items you are moving, their approximate sizes, pickup and drop-off points, floor or stair details, and your preferred time.",
+        "We confirm the vehicle match, crew size and price before dispatch."
+      ],
+      during: [
+        "We protect corners, edges, glass and finished surfaces with blankets, wrap and guards.",
+        "Where needed, we disassemble bulky pieces so they pass doors and stairs safely.",
+        "We load and secure the items in a vehicle matched to the load.",
+        "We carry the pieces into the destination room, reassemble if needed, and place them where you direct."
+      ],
+      after: [
+        "Check placement and assembly in the room before our crew wraps up."
+      ]
+    },
+    timeBenchmarks: [],
+    timeNotes:
+      "Timing depends on item count and size, stair or doorway clearance, distance between pickup and drop-off, and shop or estate access.",
+    included: [
+      "Protective wrapping and corner protection for furniture and appliances",
+      "Loading, securing and transport between agreed locations",
+      "Carrying inside and room placement, plus basic reassembly where taken apart"
+    ],
+    notIncluded: [
+      "Custom carpentry, structural repairs or wall mounting",
+      "Unscheduled extra stops or items added after dispatch without prior confirmation",
+      "Hazardous, illegal or perishable items"
+    ],
+    protection: [
+      "Protective blankets, stretch wrap and corner guards on furniture and edges",
+      "Careful handling for glass tops, mirrors, sofas, beds and appliances",
+      "Load securing straps so pieces do not shift in transit"
+    ],
+    priceFactors: [
+      "Number and size of the furniture pieces or appliances",
+      "Whether items are existing household pieces or new shop pickups",
+      "Stairs, narrow doorways, tight turns or long carry distances",
+      "Pickup and drop-off distance in Naivasha or on intercity routes"
+    ],
+    priceTable: [],
+    access: [
+      "Share gate pass details, shop release instructions, compound entry rules and stair or lift details ahead of time so the crew and truck are cleared on arrival."
+    ],
+    checklist: [
+      "Confirm the item list, dimensions or set size, and pickup/drop-off addresses.",
+      "Share shop or estate gate pass and security details in advance.",
+      "Clear pathways, doorways and parking space for loading and unloading.",
+      "Decide which room and spot each piece should go into.",
+      "Have M-Pesa ready for payment."
+    ],
+    mistakes: [
+      "Not mentioning tight stairwells, narrow doors or upper floors before dispatch",
+      "Leaving shop release or gate pass approval until the truck arrives",
+      "Booking a vehicle too small for long sofas, wardrobes or dining sets"
+    ],
+    proof: {
+      movesCount: null,
+      movesLabel: "",
+      note: "",
+      photo: null,
+      review: null
+    },
+    faqs: [
+      {
+        q: "Can you collect newly bought furniture from a shop?",
+        a: "Yes. Share the shop location, item details and your delivery address so we can match the right vehicle and schedule."
+      },
+      {
+        q: "Do you carry furniture inside and place it in the right room?",
+        a: "Yes. We bring the items inside to your chosen room rather than leaving them at the gate or doorway."
+      },
+      {
+        q: "Do you wrap furniture before moving it?",
+        a: "Yes. We use protective blankets, wrap and corner protection suited to the furniture type."
+      },
+      {
+        q: "Can you move furniture between Naivasha and other towns?",
+        a: "Yes. We operate in Naivasha as well as two-way corridors such as Nairobi and Nakuru."
+      },
+      {
+        q: "How do I pay for furniture transport?",
+        a: "By M-Pesa."
+      }
+    ],
+    related: {
+      services: ["full-house-moving", "packing-and-wrapping", "same-building-moves"],
+      routes: ["naivasha-to-nairobi-movers", "naivasha-to-nakuru-movers", "naivasha-to-gilgil-movers"],
+      estates: ["green-park", "villa-view", "panda"]
+    },
+    image: {
+      src: "/Images/Swift Movers Team Loading Lorry.webp",
+      alt: "Swift Relocation Movers crew loading furniture and cargo onto a moving truck in Naivasha"
+    },
+    cta: "Need furniture moved or picked up from a shop? Call or WhatsApp 0113 769 913 for a quote.",
+    formCategory: "local_naivasha",
+    lastUpdated: "2026-12-17"
+  },
+  "container-and-flatbed-transport": {
+    slug: "container-and-flatbed-transport",
+    breadcrumbLabel: "Container & Flatbed Transport",
+    metaTitle: "Container & Flatbed Transport in Naivasha | Swift Movers",
+    metaDescription:
+      "Container and flatbed transport in Naivasha: hydraulic lift flatbed loading for containers plus truck and cargo haulage. Call 0113 769 913.",
+    eyebrow: "Container & heavy cargo transport",
+    h1: "Container and Flatbed Transport in Naivasha",
+    subheading:
+      "Structured container and cargo transport with clear load, route and access planning.",
+    shortAnswer:
+      "Swift Relocation Movers coordinates container transport using flatbeds equipped with a hydraulic lift to load containers onto the flatbed, alongside cargo transport in Naivasha and across Kenyan routes. Share your container or cargo size, route and site access for a quote. Call or WhatsApp 0113 769 913.",
+    heroChips: [
+      "Flatbed with hydraulic lift for containers",
+      "Naivasha and intercity corridor coverage",
+      "Clear site and access coordination",
+      "Monday to Saturday, 24 hours"
+    ],
+    opening: [
+      "Container and heavy cargo movements depend on preparation before the truck rolls. Clear load specs, safe ground and turning space, and advance site coordination keep loading and transit orderly from start to finish."
+    ],
+    audience: [
+      {
+        title: "Container movements requiring hydraulic flatbed loading",
+        text: "Moving containers using a flatbed truck fitted with a hydraulic lift to load the container onto the flatbed."
+      },
+      {
+        title: "Commercial, industrial or project cargo",
+        text: "Transporting bulky or non-standard goods between sites, yards or towns."
+      },
+      {
+        title: "Scheduled corridor hauls",
+        text: "Moving goods between Naivasha and key towns such as Nairobi, Nakuru or other routes."
+      },
+      {
+        title: "Businesses needing planned dispatch",
+        text: "Coordinating pickup and drop-off windows with site contacts and security."
+      }
+    ],
+    steps: {
+      before: [
+        "Share the container or cargo details, dimensions/weight estimate, pickup and drop-off locations, site access conditions and target date.",
+        "We confirm equipment suitability, schedule and quote ahead of dispatch."
+      ],
+      during: [
+        "Arrive at the pickup site, check clearance and load the container or cargo using the hydraulic lift flatbed setup.",
+        "Secure the load for road transit and transport along the agreed route.",
+        "Offload and position at the destination site according to agreed instructions."
+      ],
+      after: [
+        "Confirm load placement and site completion before departure."
+      ]
+    },
+    timeBenchmarks: [],
+    timeNotes:
+      "Total time depends on loading and offloading conditions at both sites, container or cargo handling, road distance and traffic along the route.",
+    included: [
+      "Flatbed transport with hydraulic lift capability for loading containers onto the flatbed",
+      "Route transport between confirmed pickup and drop-off points",
+      "Standard load securing for road movement"
+    ],
+    notIncluded: [
+      "Custom rigging or specialized crane work beyond the agreed hydraulic flatbed setup",
+      "Unapproved hazardous, restricted or overweight loads outside vehicle limits",
+      "Site permits or third-party yard fees unless explicitly agreed"
+    ],
+    protection: [
+      "Controlled hydraulic lifting and flatbed positioning",
+      "Load strapping and securing before highway or local transit",
+      "Pre-dispatch check of ground clearance and site access"
+    ],
+    priceFactors: [
+      "Container or cargo size, weight and handling requirements",
+      "Distance between pickup and drop-off locations",
+      "Ground conditions, turning space and loading/offloading time at each site",
+      "Scheduling window and route conditions"
+    ],
+    priceTable: [],
+    access: [
+      "Confirm truck entry width, ground firmness, overhead clearance, gate passes and on-site contact details at both ends before dispatch."
+    ],
+    checklist: [
+      "Confirm container or cargo specifications, pickup address and drop-off address.",
+      "Verify truck turning space, ground stability and overhead clearance at both sites.",
+      "Arrange gate passes, yard release and on-site supervisors in advance.",
+      "Have payment details (M-Pesa) ready per agreed terms."
+    ],
+    mistakes: [
+      "Assuming tight yards or soft ground can take a heavy truck without checking access first",
+      "Leaving site gate passes or release paperwork until arrival",
+      "Underestimating loading or offloading time on site"
+    ],
+    proof: {
+      movesCount: null,
+      movesLabel: "",
+      note: "",
+      photo: null,
+      review: null
+    },
+    faqs: [
+      {
+        q: "How do you load containers onto the flatbed?",
+        a: "We use a flatbed equipped with a hydraulic lift to load containers onto the flatbed safely when site access and load specs match."
+      },
+      {
+        q: "What details do I need to share for a quote?",
+        a: "Share the container or cargo details, pickup and drop-off locations, site access notes and preferred date."
+      },
+      {
+        q: "Do you operate outside Naivasha?",
+        a: "Yes. We coordinate transport in Naivasha as well as along major Kenyan routes."
+      },
+      {
+        q: "How do I pay?",
+        a: "By M-Pesa."
+      }
+    ],
+    related: {
+      services: ["office-relocation", "furniture-transport", "full-house-moving"],
+      routes: ["naivasha-to-nairobi-movers", "naivasha-to-nakuru-movers", "naivasha-to-mombasa-movers"],
+      estates: []
+    },
+    image: {
+      src: "/Images/Swift Movers Truck.webp",
+      alt: "Swift Relocation Movers truck prepared for container and cargo transport in Naivasha"
+    },
+    cta: "Need container or flatbed transport? Call or WhatsApp 0113 769 913 for a quote.",
+    formCategory: "local_naivasha",
+    lastUpdated: "2026-12-17"
   }
 };
