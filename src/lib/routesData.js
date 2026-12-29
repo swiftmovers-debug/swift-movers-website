@@ -1590,6 +1590,7 @@ export const OVERHAUL_SERVICE_PAGES = {
         "Artwork and framed pictures",
         "Kitchenware and glassware",
         "Electronics and small appliances",
+      "Office workstations, monitors, printers, POS terminals and archived files",
         "Sofas, armchairs and mattresses",
         "Beds, wardrobes, tables and modular furniture",
         "Books, clothes and household essentials, boxed and labelled"
@@ -1622,10 +1623,10 @@ export const OVERHAUL_SERVICE_PAGES = {
     included: [
       "Wrapping and packing materials",
       "Packing at your home or premises in Naivasha",
-      "Labelling and sealing"
+      "Labelling and sealing",
+      "Standalone packing or bundled with home and office relocation"
     ],
     notIncluded: [
-      "Transport, unless you book it. We offer it through our moving and furniture transport services.",
       "Hazardous, illegal or perishable items"
     ],
     protection: [
@@ -1651,6 +1652,10 @@ export const OVERHAUL_SERVICE_PAGES = {
       review: null
     },
     faqs: [
+      {
+        q: "Do you pack offices as well as homes?",
+        a: "Yes. We pack home and office items?either standalone for packing-only jobs or bundled into full residential and commercial relocations across Naivasha and Kenya."
+      },
       {
         q: "How much does packing and wrapping cost in Naivasha?",
         a: "The price depends on the number and size of items and the materials needed. We confirm the price before starting."
