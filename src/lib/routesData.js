@@ -1722,7 +1722,7 @@ export const OVERHAUL_SERVICE_PAGES = {
     },
     cta: "Need something packed properly? Call or WhatsApp 0113 769 913 for a quote.",
     formCategory: "local_naivasha",
-    lastUpdated: "2026-12-12"
+    lastUpdated: "2026-12-29"
   },
   "office-relocation": {
     slug: "office-relocation",
