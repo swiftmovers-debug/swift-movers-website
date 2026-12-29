@@ -450,6 +450,8 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
+          {renderPackingPhoto(0, true)}
+
           {/* 5. Step-by-Step Process */}
           {hasSteps && (
             <section className="rounded-3xl bg-slate-100/80 border border-slate-200/80 p-6 sm:p-8 space-y-5">
@@ -552,6 +554,8 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
+          {renderPackingPhoto(1, true)}
+
           {/* 6. Time Benchmarks + Companion Photo */}
           {(page.timeBenchmarks?.length > 0 || page.timeNotes) && (
             <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
@@ -602,6 +606,8 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
+          {renderPackingPhoto(2, true)}
+
           {/* 7. Included vs Not Included */}
           {(page.included?.length > 0 || page.notIncluded?.length > 0) && (
             <section className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
@@ -633,6 +639,8 @@ export default async function ServiceOverhaulPage({ params }) {
               )}
             </section>
           )}
+
+          {renderPackingPhoto(3, true)}
 
           {/* 8 & 9. Protection + Pricing Factors */}
           <section className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
@@ -799,6 +807,8 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
+          {renderPackingPhoto(4, true)}
+
           {/* 14. Curated Related Links & Call to Action */}
           <section className={`grid grid-cols-1 gap-5 pt-2 items-stretch ${relatedColsClass}`}>
             {relatedServices.length > 0 && (
@@ -856,14 +866,6 @@ export default async function ServiceOverhaulPage({ params }) {
               </div>
             )}
           </section>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {renderPackingPhoto(0, true)}
-            {renderPackingPhoto(1, true)}
-            {renderPackingPhoto(2, true)}
-            {renderPackingPhoto(3, true)}
-            {renderPackingPhoto(4, true)}
-          </div>
 
           <section className="rounded-3xl bg-[#122d49] text-white p-6 sm:p-8 shadow-md space-y-4">
             <h2 className="text-xl sm:text-2xl font-extrabold text-white">{page.cta}</h2>
