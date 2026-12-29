@@ -1138,7 +1138,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "packing-and-wrapping",
     title: "Packing & Wrapping Only in Naivasha",
     linkLabel: "Packing & wrapping only in Naivasha",
-    image: "/Images/Swift Movers Packaging.webp",
+    image: "/Images/packing-boxes.webp",
     shortDescription:
       "Dedicated protective wrapping and packing for fragile items, TVs, glass, and household goods ahead of courier, storage, or personal transport.",
     fullDescription:
@@ -1154,7 +1154,7 @@ export const SERVICE_LANDING_PAGES = [
     slug: "office-relocation",
     title: "Office & Commercial Relocation",
     linkLabel: "Office & commercial relocation",
-    image: "/Images/Swift Movers Packaging.webp",
+    image: "/Images/Packaging Boxes.webp",
     shortDescription:
       "Structured moves for offices, shops, and business premises across Naivasha and Kenya-wide corridors with minimal downtime.",
     fullDescription:
