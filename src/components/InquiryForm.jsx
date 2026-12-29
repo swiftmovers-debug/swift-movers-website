@@ -123,7 +123,6 @@ export default function InquiryForm({
   initialDropoff = "",
   initialMoveCategory = "local_naivasha"
 }) {
-  const isPackingOnly = initialMoveCategory === "packing_only" || form.moveCategory === "packing_only";
   const [form, setForm] = useState(() => ({
     ...INITIAL_FORM,
     pickupLocation: initialPickup || INITIAL_FORM.pickupLocation,
@@ -1150,4 +1149,5 @@ export default function InquiryForm({
       )}
     </form>
   );
+  const isPackingOnly = initialMoveCategory === "packing_only" || form.moveCategory === "packing_only";
 }
