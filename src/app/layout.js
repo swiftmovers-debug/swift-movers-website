@@ -4,6 +4,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/routesData";
 import Script from "next/script";
+import NewYearCountdownBanner from "@/components/NewYearCountdownBanner";
 
 const SITE_URL = SITE_CONFIG.domain;
 const OG_IMAGE = "/Images/Swift Movers Hero Image.webp";
@@ -117,6 +118,7 @@ export default function RootLayout({ children }) {
         `}</Script>
       </head>
       <body className="bg-slate-50 text-slate-900 antialiased">
+        <NewYearCountdownBanner />
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-5KPPZ6R6"
