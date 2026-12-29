@@ -77,11 +77,28 @@ export function SiteHeader({ quoteHref = "/contact" }) {
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto max-w-6xl px-3.5 sm:px-6 h-18 flex items-center justify-between gap-2 sm:gap-3">
         <Link href="/" onClick={closeMenu} className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
-          <img
-            src={encodeURI(getBrandLogoSrc("light"))}
-            alt="Swift Relocation Movers Logo"
-            className="h-9 w-9 sm:h-10 sm:w-10 rounded-full object-cover border border-slate-200 shadow-2xs shrink-0"
-          />
+          {(() => {
+            const headerLogoSrc = getBrandLogoSrc("light");
+            const isFestiveLogo = headerLogoSrc !== "/Images/Swift Movers Logo.webp";
+            return (
+              <span className="relative inline-flex shrink-0">
+                <img
+                  src={encodeURI(headerLogoSrc)}
+                  alt={isFestiveLogo ? "Swift Relocation Movers 2027 Festive Logo" : "Swift Relocation Movers Logo"}
+                  className={`h-9 w-9 sm:h-10 sm:w-10 rounded-full object-cover shrink-0 transition-shadow ${
+                    isFestiveLogo
+                      ? "ring-2 ring-[#FDB913] border border-[#1E4976]/30 shadow-sm"
+                      : "border border-slate-200 shadow-2xs"
+                  }`}
+                />
+                {isFestiveLogo && (
+                  <span className="absolute -bottom-1 -right-1.5 rounded-full bg-[#1E4976] px-1 py-[1px] text-[9px] font-bold leading-none text-[#FDB913] ring-1 ring-[#FDB913]/80">
+                    27
+                  </span>
+                )}
+              </span>
+            );
+          })()}
           <div className="leading-tight min-w-0">
             <span className="block text-xs sm:text-base font-extrabold tracking-tight text-[#1E4976] truncate">
               {SITE_CONFIG.businessName}

@@ -30,13 +30,32 @@ function getCountdownParts(now) {
 export default function NewYearCountdownBanner() {
   const [dismissed, setDismissed] = useState(false);
   const [state, setState] = useState(null);
+  const [badgeVisible, setBadgeVisible] = useState(true);
 
   useEffect(() => {
     setState(getCountdownParts(Date.now()));
     const timer = setInterval(() => {
       setState(getCountdownParts(Date.now()));
     }, 1000);
-    return () => clearInterval(timer);
+
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (prefersReduced) {
+      setBadgeVisible(false);
+      return () => clearInterval(timer);
+    }
+
+    // Roll in (~1.05s), reveal countdown, then hand off to the navbar logo and retire the banner badge
+    const hideTimer = setTimeout(() => {
+      setBadgeVisible(false);
+    }, 1550);
+
+    return () => {
+      clearInterval(timer);
+      clearTimeout(hideTimer);
+    };
   }, []);
 
   if (dismissed || (state && state.mode === "hidden")) return null;
@@ -63,11 +82,11 @@ export default function NewYearCountdownBanner() {
         @keyframes swfSlideSettle {
           0% {
             opacity: 0;
-            transform: translate3d(-24px, 0, 0);
+            transform: translate3d(-18px, 0, 0);
           }
           35% {
             opacity: 0;
-            transform: translate3d(-24px, 0, 0);
+            transform: translate3d(-18px, 0, 0);
           }
           100% {
             opacity: 1;
@@ -96,12 +115,21 @@ export default function NewYearCountdownBanner() {
       `}</style>
 
       <div className="mx-auto max-w-6xl min-h-[44px] px-4 sm:px-6 py-2 pr-10 flex items-center justify-center gap-2.5 sm:gap-3.5 text-center text-xs sm:text-sm">
-        <span className="swf-roll-badge inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0c1d30] ring-1 ring-[#FDB913]/70 shadow-sm overflow-hidden">
-          <img
-            src={logoSrc}
-            alt="Swift Relocation Movers 2027 emblem"
-            className="h-full w-full object-cover scale-110"
-          />
+        <span
+          aria-hidden="true"
+          className={`inline-flex shrink-0 items-center justify-center overflow-hidden transition-all duration-500 ease-out ${
+            badgeVisible
+              ? "swf-roll-badge w-7 opacity-100 scale-100 mr-0.5"
+              : "w-0 opacity-0 scale-50 -translate-x-3 pointer-events-none"
+          }`}
+        >
+          <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#0c1d30] ring-1 ring-[#FDB913]/70 shadow-sm overflow-hidden">
+            <img
+              src={logoSrc}
+              alt=""
+              className="h-full w-full object-cover scale-110"
+            />
+          </span>
         </span>
 
         <div className="swf-countdown-settle flex flex-wrap items-center justify-center gap-2 sm:gap-3">
