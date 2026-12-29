@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { getBrandLogoSrc } from "@/lib/brandLogo";
 import Link from "next/link";
 import { Sparkles, X } from "lucide-react";
 
@@ -46,7 +47,7 @@ export default function NewYearCountdownBanner() {
         {state.mode === "countdown" ? (
           <>
             <span className="inline-flex items-center gap-1.5 font-semibold text-[#FDB913]">
-              <Sparkles className="h-4 w-4 shrink-0" />
+              <img src={encodeURI(getBrandLogoSrc("dark"))} alt="Swift Movers 2027" className="h-5 w-5 rounded-sm object-contain shrink-0" />
               Countdown to 2027
             </span>
             <div
