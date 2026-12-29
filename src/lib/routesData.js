@@ -1136,8 +1136,8 @@ export const SERVICE_LANDING_PAGES = [
   },
   {
     slug: "packing-and-wrapping",
-    title: "Packing & Wrapping Only in Naivasha",
-    linkLabel: "Packing & wrapping only in Naivasha",
+    title: "Packing & Wrapping",
+    linkLabel: "Packing & wrapping",
     image: "/Images/Shrink Wrap.webp",
     shortDescription:
       "Dedicated protective wrapping and packing for fragile items, TVs, glass, and household goods ahead of courier, storage, or personal transport.",
