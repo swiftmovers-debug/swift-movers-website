@@ -52,12 +52,12 @@ const SERVICE_ACCENT_PHOTOS = {
   },
   "packing-and-wrapping": {
     opening: {
-      src: "/Images/Swift Movers Team Packing Items.webp",
-      alt: "Swift Relocation Movers team wrapping delicate household goods and boxes"
+      src: "/Images/3ply and 5ply packaging boxes.webp",
+      alt: "Swift Movers packing and wrapping materials in Naivasha: 3-ply and 5-ply boxes, cushion roll, corrugated cover and tape"
     },
     mid: {
-      src: "/Images/Swift Movers Team Naivasha.webp",
-      alt: "Swift Relocation Movers packing team ready across Naivasha"
+      src: "/Images/Stackable Plastic Storage.webp",
+      alt: "Stackable plastic packing containers used for bulky and light household goods in Naivasha"
     }
   },
   "office-relocation": {
