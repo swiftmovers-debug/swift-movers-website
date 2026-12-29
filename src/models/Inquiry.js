@@ -38,7 +38,7 @@ const inquirySchema = new mongoose.Schema(
     },
     moveCategory: {
       type: String,
-      enum: ["local_naivasha", "cross_country", "commercial_office", "other"],
+      enum: ["local_naivasha", "cross_country", "commercial_office", "packing_only", "other"],
       default: "local_naivasha"
     },
     propertySize: {

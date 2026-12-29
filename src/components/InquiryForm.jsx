@@ -123,6 +123,7 @@ export default function InquiryForm({
   initialDropoff = "",
   initialMoveCategory = "local_naivasha"
 }) {
+  const isPackingOnly = initialMoveCategory === "packing_only" || form.moveCategory === "packing_only";
   const [form, setForm] = useState(() => ({
     ...INITIAL_FORM,
     pickupLocation: initialPickup || INITIAL_FORM.pickupLocation,
@@ -815,6 +816,7 @@ export default function InquiryForm({
                 <option value="local_naivasha">Within Naivasha &amp; Environs</option>
                 <option value="cross_country">Cross-Country (Nairobi, Nakuru, etc.)</option>
                 <option value="commercial_office">Office / Commercial Route</option>
+                  <option value="packing_only">Packing &amp; Wrapping Only</option>
                 <option value="other">Other Route</option>
               </select>
             </div>

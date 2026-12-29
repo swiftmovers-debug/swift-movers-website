@@ -21,6 +21,7 @@ const ALLOWED_CATEGORIES = new Set([
   "local_naivasha",
   "cross_country",
   "commercial_office",
+  "packing_only",
   "other"
 ]);
 
@@ -167,6 +168,7 @@ const CATEGORY_LABELS = {
   local_naivasha: "Local (Naivasha)",
   cross_country: "Cross-Country (Kenya)",
   commercial_office: "Commercial / Office Move",
+  packing_only: "Packing & Wrapping Only",
   other: "Other"
 };
 
