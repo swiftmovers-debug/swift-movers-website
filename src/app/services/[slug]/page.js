@@ -204,8 +204,8 @@ export default async function ServiceOverhaulPage({ params }) {
     (page.steps?.during?.length || 0) > 0 ||
     (page.steps?.after?.length || 0) > 0;
 
-  const renderPackingPhoto = (index, compact = false) => {
-    if (page.slug !== "packing-and-wrapping" || !Array.isArray(page.gallery)) return null;
+  const renderPackingPhoto = (index, compact = false, reverse = false) => {
+    if (page.slug !== "packing-and-wrapping") return null;
     const pool = Array.isArray(page.gallery) && page.gallery.length ? page.gallery : [
       {
         src: "/Images/3ply and 5ply packaging boxes.webp",
@@ -213,14 +213,14 @@ export default async function ServiceOverhaulPage({ params }) {
         caption: "3-ply & 5-ply boxes with wrapping essentials"
       },
       {
-        src: "/Images/packing-boxes.webp",
-        alt: "Flat-packed corrugated cartons alongside an assembled box for household packing",
-        caption: "Flat-pack & assembled cartons"
-      },
-      {
         src: "/Images/Packaging Boxes.webp",
         alt: "Stacked and sealed 3-ply and 5-ply moving boxes ready for labelling and dispatch",
         caption: "Sealed moving cartons"
+      },
+      {
+        src: "/Images/packing-boxes.webp",
+        alt: "Flat-packed corrugated cartons alongside an assembled box for household packing",
+        caption: "Flat-pack & assembled cartons"
       },
       {
         src: "/Images/Packing Containers.webp",
@@ -235,23 +235,50 @@ export default async function ServiceOverhaulPage({ params }) {
     ];
     const item = pool[index];
     if (!item) return null;
+    const notes = [{"kicker":"CARTON SPECS","heading":"3-ply & 5-ply protection with cushion rolls","body":"Double-wall 5-ply cartons take heavy kitchenware, books and small appliances; 3-ply suits lighter household goods alongside foam/bubble wraps.","bullets":["Corner guards for frames & glass","Sealed seams before loading"]},{"kicker":"SEALED HANDOFF","heading":"Labelled cartons ready for courier or storage","body":"Every box is taped, room-tagged and marked for orientation so couriers, loaders or storekeepers know what stays upright.","bullets":["Fragile & THIS SIDE UP tags","Inventory grouping by room"]},{"kicker":"FLAT-PACK & ASSEMBLED","heading":"Right-sized boxes without wasted void space","body":"Matching carton dimensions to item weight prevents crushing during stacking and keeps lifting balanced on stairs.","bullets":["Snug internal padding","No over-packed bulging flaps"]},{"kicker":"RIGID CONTAINERS","heading":"Moisture-resistant crates for delicate & loose gear","body":"Structured totes protect small hardware, pantry items and high-risk goods from damp floors and shifting during transit.","bullets":["Lid-locked dust barrier","Easy stackable footprint"]},{"kicker":"STORAGE READY","heading":"Stackable totes for medium-term holding","body":"Uniform latching bins keep seasonal clothes, decor and documents organized while waiting on a move date or handover.","bullets":["Clean off-the-floor stacking","Clearer handover counts"]}];
+    const note = notes[index] || {
+      kicker: "PACKING STANDARD",
+      heading: item.caption || "Structured protection",
+      body: item.alt,
+      bullets: []
+    };
     return (
-      <figure className="my-4 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50">
-        <img
-          src={encodeURI(item.src)}
-          alt={item.alt}
-          loading="lazy"
-          className={compact ? "h-44 w-full object-cover" : "h-56 w-full object-cover"}
-        />
-        {item.caption && (
-          <figcaption className="px-3.5 py-2 text-xs font-semibold text-slate-700">
-            {item.caption}
-          </figcaption>
-        )}
-      </figure>
+      <section className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7 shadow-xs">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+          <figure className={`md:col-span-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 ${reverse ? "md:order-2" : ""}`}>
+            <div className="aspect-[4/3] w-full overflow-hidden">
+              <img
+                src={encodeURI(item.src)}
+                alt={item.alt}
+                loading="lazy"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
+            {item.caption && (
+              <figcaption className="border-t border-slate-200/80 px-3.5 py-2 text-xs font-semibold text-slate-600">
+                {item.caption}
+              </figcaption>
+            )}
+          </figure>
+          <div className={`md:col-span-6 space-y-3 ${reverse ? "md:order-1" : ""}`}>
+            <p className="text-[11px] font-extrabold tracking-wider uppercase text-[#b45309]">{note.kicker}</p>
+            <h3 className="text-lg sm:text-xl font-extrabold text-[#122d49] leading-snug">{note.heading}</h3>
+            <p className="text-sm text-slate-700 leading-relaxed">{note.body}</p>
+            {note.bullets?.length > 0 && (
+              <ul className="space-y-1.5 pt-1 text-xs sm:text-sm font-medium text-slate-700">
+                {note.bullets.map((b) => (
+                  <li key={b} className="flex items-center gap-2">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#FDB913] shrink-0" />
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </div>
+      </section>
     );
   };
-
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
       <SiteHeader quoteHref="#service-quick-quote" />
@@ -450,7 +477,7 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
-          {renderPackingPhoto(0, true)}
+          {renderPackingPhoto(0, true, false)}
 
           {/* 5. Step-by-Step Process */}
           {hasSteps && (
@@ -554,7 +581,7 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
-          {renderPackingPhoto(1, true)}
+          {renderPackingPhoto(1, true, true)}
 
           {/* 6. Time Benchmarks + Companion Photo */}
           {(page.timeBenchmarks?.length > 0 || page.timeNotes) && (
@@ -606,7 +633,7 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
-          {renderPackingPhoto(2, true)}
+          {renderPackingPhoto(2, true, false)}
 
           {/* 7. Included vs Not Included */}
           {(page.included?.length > 0 || page.notIncluded?.length > 0) && (
@@ -640,7 +667,7 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
-          {renderPackingPhoto(3, true)}
+          {renderPackingPhoto(3, true, true)}
 
           {/* 8 & 9. Protection + Pricing Factors */}
           <section className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
@@ -807,7 +834,7 @@ export default async function ServiceOverhaulPage({ params }) {
             </section>
           )}
 
-          {renderPackingPhoto(4, true)}
+          {renderPackingPhoto(4, true, false)}
 
           {/* 14. Curated Related Links & Call to Action */}
           <section className={`grid grid-cols-1 gap-5 pt-2 items-stretch ${relatedColsClass}`}>
