@@ -30,65 +30,69 @@ function getCountdownParts(now) {
 export default function NewYearCountdownBanner() {
   const [dismissed, setDismissed] = useState(false);
   const [state, setState] = useState(null);
-  const [revealed, setRevealed] = useState(false);
 
   useEffect(() => {
     setState(getCountdownParts(Date.now()));
     const timer = setInterval(() => {
       setState(getCountdownParts(Date.now()));
     }, 1000);
-
-    const prefersReduced =
-      typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    if (prefersReduced) {
-      setRevealed(true);
-      return () => clearInterval(timer);
-    }
-
-    const revealTimer = setTimeout(() => {
-      setRevealed(true);
-    }, 650);
-
-    return () => {
-      clearInterval(timer);
-      clearTimeout(revealTimer);
-    };
+    return () => clearInterval(timer);
   }, []);
 
-  if (dismissed || !state || state.mode === "hidden") return null;
+  if (dismissed || (state && state.mode === "hidden")) return null;
 
   const logoSrc = encodeURI(getBrandLogoSrc("dark"));
 
   return (
     <div className="relative overflow-hidden bg-[#1E4976] text-white border-b border-[#FDB913]/40">
       <style jsx>{`
-        @keyframes swfLogoRollIn {
+        @keyframes swfBadgeGlide {
           0% {
             opacity: 0;
-            transform: translateX(-180px) rotate(-540deg);
-          }
-          65% {
-            opacity: 1;
+            transform: translate3d(-48px, 0, 0) rotate(-360deg);
           }
           100% {
             opacity: 1;
-            transform: translateX(0) rotate(0deg);
+            transform: translate3d(0, 0, 0) rotate(0deg);
           }
         }
-        .swf-logo-roll {
-          animation: swfLogoRollIn 850ms cubic-bezier(0.22, 1, 0.36, 1) both;
+
+        @keyframes swfCopyReveal {
+          0% {
+            opacity: 0;
+            clip-path: inset(0 100% 0 0);
+            transform: translate3d(-12px, 0, 0);
+          }
+          100% {
+            opacity: 1;
+            clip-path: inset(0 0% 0 0);
+            transform: translate3d(0, 0, 0);
+          }
         }
+
+        .swf-badge-glide {
+          will-change: transform, opacity;
+          animation: swfBadgeGlide 820ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        .swf-copy-reveal {
+          will-change: transform, opacity, clip-path;
+          animation: swfCopyReveal 680ms cubic-bezier(0.16, 1, 0.3, 1) 180ms both;
+        }
+
         @media (prefers-reduced-motion: reduce) {
-          .swf-logo-roll {
+          .swf-badge-glide,
+          .swf-copy-reveal {
             animation: none;
+            clip-path: none;
+            transform: none;
+            opacity: 1;
           }
         }
       `}</style>
 
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 py-2 pr-10 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 text-center text-xs sm:text-sm">
-        <span className="swf-logo-roll inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0c1d30] ring-1 ring-[#FDB913]/70 shadow-sm overflow-hidden">
+      <div className="mx-auto max-w-6xl min-h-[44px] px-4 sm:px-6 py-2 pr-10 flex items-center justify-center gap-2.5 sm:gap-3.5 text-center text-xs sm:text-sm">
+        <span className="swf-badge-glide inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0c1d30] ring-1 ring-[#FDB913]/70 shadow-sm overflow-hidden">
           <img
             src={logoSrc}
             alt="Swift Relocation Movers 2027 emblem"
@@ -96,20 +100,18 @@ export default function NewYearCountdownBanner() {
           />
         </span>
 
-        <div
-          className={`flex flex-wrap items-center justify-center gap-2 sm:gap-3 transition-all duration-500 ease-out ${
-            revealed
-              ? "max-w-[900px] opacity-100 translate-x-0"
-              : "max-w-0 opacity-0 -translate-x-4 overflow-hidden pointer-events-none"
-          }`}
-        >
-          {state.mode === "countdown" ? (
+        <div className="swf-copy-reveal flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+          {!state ? (
+            <span className="whitespace-nowrap font-semibold text-[#FDB913]">
+              Countdown to 2027
+            </span>
+          ) : state.mode === "countdown" ? (
             <>
               <span className="whitespace-nowrap font-semibold text-[#FDB913]">
                 Countdown to 2027
               </span>
               <div
-                className="flex items-center gap-1 font-mono font-bold tracking-wider whitespace-nowrap"
+                className="flex items-center gap-1 font-mono font-bold tracking-wider whitespace-nowrap tabular-nums"
                 aria-label="Time remaining until New Year 2027"
               >
                 <span className="rounded bg-white/15 px-1.5 py-0.5">{state.days}d</span>
@@ -147,7 +149,7 @@ export default function NewYearCountdownBanner() {
         type="button"
         onClick={() => setDismissed(true)}
         aria-label="Dismiss New Year banner"
-        className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-1 text-white/80 hover:bg-white/10 hover:text-white"
+        className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-1 text-white/80 hover:bg-white/10 hover:text-white transition-colors"
       >
         <X className="h-4 w-4" />
       </button>
