@@ -206,7 +206,34 @@ export default async function ServiceOverhaulPage({ params }) {
 
   const renderPackingPhoto = (index, compact = false) => {
     if (page.slug !== "packing-and-wrapping" || !Array.isArray(page.gallery)) return null;
-    const item = page.gallery[index];
+    const pool = Array.isArray(page.gallery) && page.gallery.length ? page.gallery : [
+      {
+        src: "/Images/3ply and 5ply packaging boxes.webp",
+        alt: "Swift Movers packing and wrapping materials in Naivasha: 3-ply and 5-ply boxes, soft cushion roll, corrugated cover and tape",
+        caption: "3-ply & 5-ply boxes with wrapping essentials"
+      },
+      {
+        src: "/Images/packing-boxes.webp",
+        alt: "Flat-packed corrugated cartons alongside an assembled box for household packing",
+        caption: "Flat-pack & assembled cartons"
+      },
+      {
+        src: "/Images/Packaging Boxes.webp",
+        alt: "Stacked and sealed 3-ply and 5-ply moving boxes ready for labelling and dispatch",
+        caption: "Sealed moving cartons"
+      },
+      {
+        src: "/Images/Packing Containers.webp",
+        alt: "Stackable plastic packing containers for household goods and room organization",
+        caption: "Plastic packing containers"
+      },
+      {
+        src: "/Images/Stackable Plastic Storage.webp",
+        alt: "Assorted stackable plastic storage containers for bulky and light household items",
+        caption: "Stackable storage containers"
+      }
+    ];
+    const item = pool[index];
     if (!item) return null;
     return (
       <figure className="my-4 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50">
@@ -478,7 +505,7 @@ export default async function ServiceOverhaulPage({ params }) {
               {page.steps.during?.length > 0 && (
                 <div className="rounded-2xl border border-[#1E4976]/25 bg-white p-5 sm:p-6 shadow-xs space-y-4">
                   <div className="inline-flex items-center gap-2 rounded-lg bg-[#1E4976] px-2.5 py-1 text-xs font-bold text-white">
-                    Phase 2: During the move
+                    {page.slug !== "packing-and-wrapping" && <>Phase 2: During the move</>}
                   </div>
                   <ol className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-sm font-normal text-slate-700 leading-relaxed">
                     {page.steps.during.map((s, idx) => (
@@ -829,6 +856,14 @@ export default async function ServiceOverhaulPage({ params }) {
               </div>
             )}
           </section>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {renderPackingPhoto(0, true)}
+            {renderPackingPhoto(1, true)}
+            {renderPackingPhoto(2, true)}
+            {renderPackingPhoto(3, true)}
+            {renderPackingPhoto(4, true)}
+          </div>
 
           <section className="rounded-3xl bg-[#122d49] text-white p-6 sm:p-8 shadow-md space-y-4">
             <h2 className="text-xl sm:text-2xl font-extrabold text-white">{page.cta}</h2>
