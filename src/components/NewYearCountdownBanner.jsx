@@ -157,7 +157,7 @@ export default function NewYearCountdownBanner() {
                 </span>
               </div>
               <Link
-                href="/quote"
+                href="/contact"
                 className="whitespace-nowrap font-semibold underline decoration-[#FDB913] underline-offset-4 hover:text-[#FDB913] transition-colors"
               >
                 Lock in your early January move
@@ -167,7 +167,7 @@ export default function NewYearCountdownBanner() {
             <div className="flex flex-wrap items-center justify-center gap-2 font-semibold whitespace-nowrap">
               <span>Happy New Year 2027 from Swift Relocation Movers!</span>
               <Link
-                href="/quote"
+                href="/contact"
                 className="text-[#FDB913] underline underline-offset-4 hover:text-white transition-colors"
               >
                 Book your 2027 move
