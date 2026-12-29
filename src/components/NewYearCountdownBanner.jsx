@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { getBrandLogoSrc } from "@/lib/brandLogo";
 import Link from "next/link";
-import { Sparkles, X } from "lucide-react";
+import { X } from "lucide-react";
+import { getBrandLogoSrc } from "@/lib/brandLogo";
 
 const TARGET_MS = new Date("2027-01-01T00:00:00+03:00").getTime();
 const HIDE_AFTER_MS = new Date("2027-01-04T00:00:00+03:00").getTime();
@@ -30,57 +30,117 @@ function getCountdownParts(now) {
 export default function NewYearCountdownBanner() {
   const [dismissed, setDismissed] = useState(false);
   const [state, setState] = useState(null);
+  const [revealed, setRevealed] = useState(false);
 
   useEffect(() => {
     setState(getCountdownParts(Date.now()));
     const timer = setInterval(() => {
       setState(getCountdownParts(Date.now()));
     }, 1000);
-    return () => clearInterval(timer);
+
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (prefersReduced) {
+      setRevealed(true);
+      return () => clearInterval(timer);
+    }
+
+    const revealTimer = setTimeout(() => {
+      setRevealed(true);
+    }, 650);
+
+    return () => {
+      clearInterval(timer);
+      clearTimeout(revealTimer);
+    };
   }, []);
 
   if (dismissed || !state || state.mode === "hidden") return null;
 
+  const logoSrc = encodeURI(getBrandLogoSrc("dark"));
+
   return (
-    <div className="relative bg-[#1E4976] text-white border-b border-[#FDB913]/40">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 py-2.5 pr-10 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center text-xs sm:text-sm">
-        {state.mode === "countdown" ? (
-          <>
-            <span className="inline-flex items-center gap-1.5 font-semibold text-[#FDB913]">
-              <img src={encodeURI(getBrandLogoSrc("dark"))} alt="Swift Movers 2027" className="h-5 w-5 rounded-sm object-contain shrink-0" />
-              Countdown to 2027
-            </span>
-            <div
-              className="flex items-center gap-1.5 font-mono font-bold tracking-wider"
-              aria-label="Time remaining until New Year 2027"
-            >
-              <span className="rounded bg-white/15 px-1.5 py-0.5">{state.days}d</span>
-              <span>:</span>
-              <span className="rounded bg-white/15 px-1.5 py-0.5">{state.hours}h</span>
-              <span>:</span>
-              <span className="rounded bg-white/15 px-1.5 py-0.5">{state.minutes}m</span>
-              <span>:</span>
-              <span className="rounded bg-white/15 px-1.5 py-0.5 text-[#FDB913]">{state.seconds}s</span>
+    <div className="relative overflow-hidden bg-[#1E4976] text-white border-b border-[#FDB913]/40">
+      <style jsx>{`
+        @keyframes swfLogoRollIn {
+          0% {
+            opacity: 0;
+            transform: translateX(-180px) rotate(-540deg);
+          }
+          65% {
+            opacity: 1;
+          }
+          100% {
+            opacity: 1;
+            transform: translateX(0) rotate(0deg);
+          }
+        }
+        .swf-logo-roll {
+          animation: swfLogoRollIn 850ms cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .swf-logo-roll {
+            animation: none;
+          }
+        }
+      `}</style>
+
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 py-2 pr-10 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 text-center text-xs sm:text-sm">
+        <span className="swf-logo-roll inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0c1d30] ring-1 ring-[#FDB913]/70 shadow-sm overflow-hidden">
+          <img
+            src={logoSrc}
+            alt="Swift Relocation Movers 2027 emblem"
+            className="h-full w-full object-cover scale-110"
+          />
+        </span>
+
+        <div
+          className={`flex flex-wrap items-center justify-center gap-2 sm:gap-3 transition-all duration-500 ease-out ${
+            revealed
+              ? "max-w-[900px] opacity-100 translate-x-0"
+              : "max-w-0 opacity-0 -translate-x-4 overflow-hidden pointer-events-none"
+          }`}
+        >
+          {state.mode === "countdown" ? (
+            <>
+              <span className="whitespace-nowrap font-semibold text-[#FDB913]">
+                Countdown to 2027
+              </span>
+              <div
+                className="flex items-center gap-1 font-mono font-bold tracking-wider whitespace-nowrap"
+                aria-label="Time remaining until New Year 2027"
+              >
+                <span className="rounded bg-white/15 px-1.5 py-0.5">{state.days}d</span>
+                <span>:</span>
+                <span className="rounded bg-white/15 px-1.5 py-0.5">{state.hours}h</span>
+                <span>:</span>
+                <span className="rounded bg-white/15 px-1.5 py-0.5">{state.minutes}m</span>
+                <span>:</span>
+                <span className="rounded bg-white/15 px-1.5 py-0.5 text-[#FDB913]">
+                  {state.seconds}s
+                </span>
+              </div>
+              <Link
+                href="/quote"
+                className="whitespace-nowrap font-semibold underline decoration-[#FDB913] underline-offset-4 hover:text-[#FDB913] transition-colors"
+              >
+                Lock in your early January move
+              </Link>
+            </>
+          ) : (
+            <div className="flex flex-wrap items-center justify-center gap-2 font-semibold whitespace-nowrap">
+              <span>Happy New Year 2027 from Swift Relocation Movers!</span>
+              <Link
+                href="/quote"
+                className="text-[#FDB913] underline underline-offset-4 hover:text-white transition-colors"
+              >
+                Book your 2027 move
+              </Link>
             </div>
-            <Link
-              href="/quote"
-              className="font-semibold underline decoration-[#FDB913] underline-offset-4 hover:text-[#FDB913] transition-colors"
-            >
-              Lock in your early January move
-            </Link>
-          </>
-        ) : (
-          <div className="flex flex-wrap items-center justify-center gap-2 font-semibold">
-            <Sparkles className="h-4 w-4 text-[#FDB913] shrink-0" />
-            <span>Happy New Year 2027 from Swift Relocation Movers!</span>
-            <Link
-              href="/quote"
-              className="text-[#FDB913] underline underline-offset-4 hover:text-white transition-colors"
-            >
-              Book your 2027 move
-            </Link>
-          </div>
-        )}
+          )}
+        </div>
       </div>
 
       <button
