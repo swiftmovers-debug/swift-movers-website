@@ -78,24 +78,25 @@ export function SiteHeader({ quoteHref = "/contact" }) {
       <div className="mx-auto max-w-6xl px-3.5 sm:px-6 h-18 flex items-center justify-between gap-2 sm:gap-3">
         <Link href="/" onClick={closeMenu} className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
           {(() => {
-            const headerLogoSrc = getBrandLogoSrc("light");
-            const isFestiveLogo = headerLogoSrc !== "/Images/Swift Movers Logo.webp";
+            const isFestiveLogo = getBrandLogoSrc("light") !== "/Images/Swift Movers Logo.webp";
+            const headerLogoSrc = isFestiveLogo
+              ? "/Images/new-year-logo-ring.webp"
+              : "/Images/Swift Movers Logo.webp";
             return (
-              <span className="relative inline-flex shrink-0">
+              <span
+                className={`inline-flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-full overflow-hidden transition-shadow ${
+                  isFestiveLogo
+                    ? "bg-[#0c1d30] ring-2 ring-[#FDB913] p-0.5 shadow-sm"
+                    : "border border-slate-200 bg-white shadow-2xs"
+                }`}
+              >
                 <img
                   src={encodeURI(headerLogoSrc)}
                   alt={isFestiveLogo ? "Swift Relocation Movers 2027 Festive Logo" : "Swift Relocation Movers Logo"}
-                  className={`h-9 w-9 sm:h-10 sm:w-10 rounded-full object-cover shrink-0 transition-shadow ${
-                    isFestiveLogo
-                      ? "ring-2 ring-[#FDB913] border border-[#1E4976]/30 shadow-sm"
-                      : "border border-slate-200 shadow-2xs"
+                  className={`h-full w-full rounded-full ${
+                    isFestiveLogo ? "object-contain" : "object-cover"
                   }`}
                 />
-                {isFestiveLogo && (
-                  <span className="absolute -bottom-1 -right-1.5 rounded-full bg-[#1E4976] px-1 py-[1px] text-[9px] font-bold leading-none text-[#FDB913] ring-1 ring-[#FDB913]/80">
-                    27
-                  </span>
-                )}
               </span>
             );
           })()}
