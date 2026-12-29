@@ -1689,6 +1689,33 @@ export const OVERHAUL_SERVICE_PAGES = {
       routes: ["naivasha-to-nairobi-movers", "naivasha-to-nakuru-movers"],
       estates: []
     },
+    gallery: [
+      {
+        src: "/Images/3ply and 5ply packaging boxes.webp",
+        alt: "Swift Movers packing and wrapping materials in Naivasha: 3-ply and 5-ply boxes, soft cushion roll, corrugated cover and tape",
+        caption: "3-ply & 5-ply boxes with wrapping essentials"
+      },
+      {
+        src: "/Images/Packaging Boxes.webp",
+        alt: "Stacked and sealed 3-ply and 5-ply moving boxes ready for labelling and dispatch",
+        caption: "Sealed moving cartons"
+      },
+      {
+        src: "/Images/packing-boxes.webp",
+        alt: "Flat-packed corrugated cartons alongside an assembled box for household packing",
+        caption: "Flat-pack & assembled cartons"
+      },
+      {
+        src: "/Images/Packing Containers.webp",
+        alt: "Stackable plastic packing containers for household goods and room organization",
+        caption: "Plastic packing containers"
+      },
+      {
+        src: "/Images/Stackable Plastic Storage.webp",
+        alt: "Assorted stackable plastic storage containers for bulky and light household items",
+        caption: "Stackable storage containers"
+      }
+    ],
     image: {
       src: "/Images/Swift Movers Packaging.webp",
       alt: "Swift Relocation Movers team wrapping household items for safe transport in Naivasha"
