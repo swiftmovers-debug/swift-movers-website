@@ -102,9 +102,9 @@ const GALLERY_PHOTOS = [
     caption: "Branded Crew Work Coats"
   },
   {
-    src: "/Images/Swift Movers Packaging.webp",
-    alt: "Cardboard packing box and stretch-wrapped furniture before transit",
-    caption: "Carton & Stretch-Wrap Protection"
+    src: "/Images/3ply and 5ply packaging boxes.webp",
+    alt: "Swift Movers 3-ply and 5-ply boxes, cushion roll, corrugated cover and tape in Naivasha",
+    caption: "3-Ply & 5-Ply Packing Kits"
   },
   {
     src: "/Images/Swift Movers Team Unloading a Truck.webp",
