@@ -45,11 +45,14 @@ export default function NewYearCountdownBanner() {
 
   return (
     <div className="relative overflow-hidden bg-[#1E4976] text-white border-b border-[#FDB913]/40">
-      <style jsx>{`
-        @keyframes swfBadgeGlide {
+      <style>{`
+        @keyframes swfRollIn {
           0% {
             opacity: 0;
-            transform: translate3d(-48px, 0, 0) rotate(-360deg);
+            transform: translate3d(-110px, 0, 0) rotate(-720deg);
+          }
+          18% {
+            opacity: 1;
           }
           100% {
             opacity: 1;
@@ -57,34 +60,35 @@ export default function NewYearCountdownBanner() {
           }
         }
 
-        @keyframes swfCopyReveal {
+        @keyframes swfSlideSettle {
           0% {
             opacity: 0;
-            clip-path: inset(0 100% 0 0);
-            transform: translate3d(-12px, 0, 0);
+            transform: translate3d(-24px, 0, 0);
+          }
+          35% {
+            opacity: 0;
+            transform: translate3d(-24px, 0, 0);
           }
           100% {
             opacity: 1;
-            clip-path: inset(0 0% 0 0);
             transform: translate3d(0, 0, 0);
           }
         }
 
-        .swf-badge-glide {
+        .swf-roll-badge {
           will-change: transform, opacity;
-          animation: swfBadgeGlide 820ms cubic-bezier(0.16, 1, 0.3, 1) both;
+          animation: swfRollIn 1050ms cubic-bezier(0.22, 1, 0.36, 1) both;
         }
 
-        .swf-copy-reveal {
-          will-change: transform, opacity, clip-path;
-          animation: swfCopyReveal 680ms cubic-bezier(0.16, 1, 0.3, 1) 180ms both;
+        .swf-countdown-settle {
+          will-change: transform, opacity;
+          animation: swfSlideSettle 1150ms cubic-bezier(0.22, 1, 0.36, 1) both;
         }
 
         @media (prefers-reduced-motion: reduce) {
-          .swf-badge-glide,
-          .swf-copy-reveal {
+          .swf-roll-badge,
+          .swf-countdown-settle {
             animation: none;
-            clip-path: none;
             transform: none;
             opacity: 1;
           }
@@ -92,7 +96,7 @@ export default function NewYearCountdownBanner() {
       `}</style>
 
       <div className="mx-auto max-w-6xl min-h-[44px] px-4 sm:px-6 py-2 pr-10 flex items-center justify-center gap-2.5 sm:gap-3.5 text-center text-xs sm:text-sm">
-        <span className="swf-badge-glide inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0c1d30] ring-1 ring-[#FDB913]/70 shadow-sm overflow-hidden">
+        <span className="swf-roll-badge inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0c1d30] ring-1 ring-[#FDB913]/70 shadow-sm overflow-hidden">
           <img
             src={logoSrc}
             alt="Swift Relocation Movers 2027 emblem"
@@ -100,7 +104,7 @@ export default function NewYearCountdownBanner() {
           />
         </span>
 
-        <div className="swf-copy-reveal flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+        <div className="swf-countdown-settle flex flex-wrap items-center justify-center gap-2 sm:gap-3">
           {!state ? (
             <span className="whitespace-nowrap font-semibold text-[#FDB913]">
               Countdown to 2027
