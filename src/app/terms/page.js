@@ -25,7 +25,7 @@ export default function Page() {
             </Link>
           </div>
         </div>
-        <InquiryForm id="route-quote=" initialPickup="Naivasha" />
+        <InquiryForm id="route-quote" initialPickup="Naivasha" />
       </main>
       <SiteFooter />
     </div>

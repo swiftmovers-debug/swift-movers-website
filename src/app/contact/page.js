@@ -107,14 +107,14 @@ export default function ContactPage() {
               </div>
 
               <div className="pt-3 border-t border-slate-100 flex flex-wrap gap-3 text-xs font-bold">
-                <Link href="/services" className="text-[#1E4976] hover:text-[#F7941D]">View Services "</Link>
-                <Link href="/about" className="text-[#1E4976] hover:text-[#F7941D]">About Us "</Link>
+                <Link href="/services" className="text-[#1E4976] hover:text-[#F7941D]">View Services</Link>
+                <Link href="/about" className="text-[#1E4976] hover:text-[#F7941D]">About Us</Link>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-7">
-            <InquiryForm id="contact-quote-form=" initialMoveCategory="cross_country" />
+            <InquiryForm id="contact-quote-form" initialMoveCategory="cross_country" />
           </div>
         </section>
       </main>

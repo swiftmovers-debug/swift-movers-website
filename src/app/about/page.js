@@ -166,7 +166,7 @@ export default function AboutPage() {
           </div>
 
           <div className="lg:col-span-7">
-            <InquiryForm id="about-quote-form=" initialMoveCategory="cross_country" />
+            <InquiryForm id="about-quote-form" initialMoveCategory="cross_country" />
           </div>
         </section>
       </main>
