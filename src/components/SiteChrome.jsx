@@ -481,6 +481,7 @@ export function MobileBottomBar({ quoteHref = "/contact" }) {
     : "/contact";
 
   return (
+    <>
     <div
       aria-label="Quick Mobile Actions"
       className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur px-3 py-2 shadow-lg"
@@ -522,5 +523,6 @@ export function MobileBottomBar({ quoteHref = "/contact" }) {
     >
       <MessageCircle className="h-6 w-6 shrink-0" aria-hidden="true" />
     </a>
+    </>
   );
 }
