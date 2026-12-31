@@ -1,4 +1,4 @@
-export const NEW_YEAR_START_MS = new Date("2026-12-29T00:00:00+03:00").getTime();
+export const NEW_YEAR_START_MS = new Date("2027-01-01T00:00:00+03:00").getTime();
 export const NEW_YEAR_END_MS = new Date("2027-01-06T00:00:00+03:00").getTime();
 
 
@@ -7,8 +7,8 @@ export function isNewYearSeason(nowMs = Date.now()) {
 }
 
 export function getBrandLogoSrc(variant = "light", nowMs = Date.now()) {
-  const isNewYearSeason = nowMs >= NEW_YEAR_START_MS && nowMs < NEW_YEAR_END_MS;
-  if (!isNewYearSeason) {
+  const activeSeason = isNewYearSeason(nowMs);
+  if (!activeSeason) {
     return "/Images/Swift Movers Logo.webp";
   }
   if (variant === "dark") {
