@@ -411,32 +411,47 @@ export function SiteFooter() {
               <p className="text-xs text-slate-200">Two-way dispatch across Kenya</p>
             </div>
 
-            <div className="space-y-2 pt-2 border-t border-white/15">
+            <div className="space-y-2.5 pt-2 border-t border-white/15">
               <p className="text-xs font-bold uppercase tracking-wider text-[#FDB913]">Social Profiles</p>
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs font-semibold">
+              <div className="flex flex-wrap items-center gap-2.5">
                 <a
                   href="https://share.google/QugVQnZVMZXYPfFPY"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[44px] items-center text-white underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
+                  aria-label="Google Business Reviews"
+                  title="Google Business Reviews"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-white/10 text-white ring-1 ring-white/15 transition hover:bg-[#FDB913] hover:text-[#0c1d30]"
                 >
-                  Google Business Reviews
+                  <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
+                    <path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81Z" />
+                  </svg>
+                  <span className="sr-only">Google Business Reviews</span>
                 </a>
                 <a
                   href="https://www.facebook.com/swiftmoverslogistics/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[44px] items-center text-white underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
+                  aria-label="Facebook"
+                  title="Facebook"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-white/10 text-white ring-1 ring-white/15 transition hover:bg-[#FDB913] hover:text-[#0c1d30]"
                 >
-                  Facebook
+                  <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
+                    <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.5v3.2h2.8V22h3.2Z" />
+                  </svg>
+                  <span className="sr-only">Facebook</span>
                 </a>
                 <a
                   href="https://www.tiktok.com/@swift.movers.nvs"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[44px] items-center text-white underline decoration-white/35 underline-offset-4 hover:text-[#FDB913]"
+                  aria-label="TikTok"
+                  title="TikTok"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-white/10 text-white ring-1 ring-white/15 transition hover:bg-[#FDB913] hover:text-[#0c1d30]"
                 >
-                  TikTok
+                  <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1Z" />
+                  </svg>
+                  <span className="sr-only">TikTok</span>
                 </a>
               </div>
             </div>
@@ -496,5 +511,16 @@ export function MobileBottomBar({ quoteHref = "/contact" }) {
         </a>
       </div>
     </div>
+
+    <a
+      href={whatsappHref}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Swift Relocation Movers on WhatsApp"
+      title="Chat on WhatsApp"
+      className="hidden md:inline-flex fixed bottom-5 right-5 z-40 h-13 w-13 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg ring-2 ring-white/80 transition hover:scale-105 hover:bg-[#20bd5a] focus:outline-none focus:ring-4 focus:ring-[#25D366]/40"
+    >
+      <MessageCircle className="h-6 w-6 shrink-0" aria-hidden="true" />
+    </a>
   );
 }
