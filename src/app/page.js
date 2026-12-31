@@ -233,7 +233,7 @@ export default function HomePage() {
             </div>
 
       <div className="py-6">
-        <NewYear2027Strip quoteHref="#hero-quote-form" />
+        <NewYear2027Strip quoteHref="#hero-quote-form" fireworks />
       </div>
           </div>
         </section>
