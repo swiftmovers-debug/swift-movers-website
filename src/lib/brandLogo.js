@@ -1,6 +1,11 @@
 const NEW_YEAR_START_MS = new Date("2026-12-29T00:00:00+03:00").getTime();
 const NEW_YEAR_END_MS = new Date("2027-01-04T00:00:00+03:00").getTime();
 
+
+export function isNewYearSeason(nowMs = Date.now()) {
+  return nowMs >= NEW_YEAR_START_MS && nowMs < NEW_YEAR_END_MS;
+}
+
 export function getBrandLogoSrc(variant = "light", nowMs = Date.now()) {
   const isNewYearSeason = nowMs >= NEW_YEAR_START_MS && nowMs < NEW_YEAR_END_MS;
   if (!isNewYearSeason) {

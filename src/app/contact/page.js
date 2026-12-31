@@ -3,6 +3,7 @@ import { PhoneCall, MessageCircle, MapPin, Clock } from "lucide-react";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import HeroWithFloatingQuote from "@/components/HeroWithFloatingQuote";
 import InquiryForm from "@/components/InquiryForm";
+import NewYear2027Strip from "@/components/NewYear2027Strip";
 
 const PHONE_DISPLAY = process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0113 769 913";
 const PHONE_TEL = "tel:+254113769913";
@@ -114,6 +115,9 @@ export default function ContactPage() {
           </div>
 
           <div className="lg:col-span-7">
+            <div className="mb-6">
+              <NewYear2027Strip compact quoteHref="#contact-quote-form" />
+            </div>
             <InquiryForm id="contact-quote-form" initialMoveCategory="cross_country" />
           </div>
         </section>

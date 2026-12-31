@@ -12,6 +12,7 @@ import Link from "next/link";
 import { SiteHeader, SiteFooter } from "@/components/SiteChrome";
 import QuickQuoteDock from "@/components/QuickQuoteDock";
 import InquiryForm from "@/components/InquiryForm";
+import NewYear2027Strip from "@/components/NewYear2027Strip";
 import MoveSlideshow from "@/components/MoveSlideshow";
 import ReviewsSection from "@/components/ReviewsSection";
 import {
@@ -230,6 +231,10 @@ export default function HomePage() {
             <div className="mt-auto w-full">
               <InquiryForm compact id="hero-quote-form" />
             </div>
+
+      <div className="py-6">
+        <NewYear2027Strip quoteHref="#hero-quote-form" />
+      </div>
           </div>
         </section>
 

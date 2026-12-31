@@ -1,12 +1,7 @@
 "use client";
 
 import Link from "next/link";
-
-const FESTIVE_CUTOFF_EAT = new Date("2027-01-04T23:59:59+03:00");
-
-export function isNewYearWindowActive(now = new Date()) {
-  return now <= FESTIVE_CUTOFF_EAT;
-}
+import { isNewYearSeason } from "@/lib/brandLogo";
 
 const JANUARY_SLOTS = [
   { window: "Jan 1-3", status: "Limited / On Request", tone: "bg-amber-400/15 text-[#FDB913] ring-amber-300/30" },
@@ -19,7 +14,7 @@ export default function NewYear2027Strip({
   showSlots = true,
   compact = false,
 }) {
-  if (!isNewYearWindowActive()) return null;
+  if (!isNewYearSeason()) return null;
 
   return (
     <section
