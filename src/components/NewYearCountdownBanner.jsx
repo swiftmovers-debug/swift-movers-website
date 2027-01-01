@@ -126,7 +126,7 @@ export default function NewYearCountdownBanner() {
           <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#0c1d30] ring-1 ring-[#FDB913]/70 shadow-sm overflow-hidden">
             <img
               src={logoSrc}
-              alt=""
+              alt="Swift Relocation Movers Logo"
               className="h-full w-full object-cover scale-110"
             />
           </span>
