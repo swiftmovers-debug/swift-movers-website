@@ -7,9 +7,9 @@ export const SITE_CONFIG = {
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@swiftmovers.co.ke",
   gbpLocation: "Naivasha, Nakuru County, Kenya",
   foundingYear: "2023",
-  yearsExperience: 3,
-  completedMoves: 254,
-  localMoves: 63,
+  yearsExperience: Math.max(1, new Date().getFullYear() - 2023),
+  completedMoves: 259,
+  localMoves: 68,
   estateMoves: {
     greenPark: 7,
     villaView: 23,
